@@ -1,0 +1,23 @@
+---
+layout: default
+---
+{% include portfolio-nav.html %}
+{% assign profile_page = site.pages | where: 'url', '/portfolio/' | first %}
+{% assign portfolio_groups = profile_page.portfolio_groups | default: site.data.portfolio.groups %}
+{% assign active_group = portfolio_groups | where: 'id', page.group_id | first %}
+<header class="page-heading group-page-heading"><a class="back-link" href="{{ '/projects/' | relative_url }}">← 전체 분류</a><h1>{{ active_group.title | escape }}</h1><p>{{ active_group.description | escape }}</p></header>
+<nav class="portfolio-group-tabs" aria-label="프로젝트 분류">
+  {% for group in portfolio_groups %}<a href="{{ group.url | relative_url }}"{% if group.id == page.group_id %} aria-current="page"{% endif %}>{{ group.title | escape }}</a>{% endfor %}
+</nav>
+{% assign entries = site.pages | where_exp: 'entry', 'entry.layout == "portfolio-entry"' | where_exp: 'entry', 'entry.group_id == page.group_id' | sort: 'year' | reverse %}
+<section class="project-browser" data-project-browser aria-label="{{ page.title | escape }} 목록">
+  <div class="project-browser-toolbar"><p data-project-result role="status" aria-live="polite">{{ entries.size }}개 항목</p><label class="project-search" data-project-search-field hidden><span class="visually-hidden">프로젝트 검색</span><input type="search" data-project-search placeholder="제목·기술로 검색" autocomplete="off"></label></div>
+  <div class="project-options">
+  {% for entry in entries %}
+    {% assign parent_entry = entries | where: 'url', entry.parent_url | first %}
+    {% if parent_entry == nil %}{% include portfolio-option.html %}{% endif %}
+  {% endfor %}
+  </div>
+  {% if entries.size == 0 %}<p class="project-empty">등록된 항목이 없습니다.</p>{% endif %}
+  <p class="project-empty" data-project-empty hidden>검색 결과가 없습니다. 다른 검색어를 입력해 주세요.</p>
+</section>

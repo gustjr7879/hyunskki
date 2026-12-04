@@ -1,12 +1,10 @@
-    <nav class="nav">
-        <ul class="list">
-            {% for link in site.data.navigation %}
-				    {% if link.url contains 'http' %}
-				        {% assign domain = '' %}
-				        {% else %}
-				        {% assign domain = site.url %}
-				    {% endif %}
-				    <li class="item"><a class="link" href="{{ domain }}{{ link.url }}" {% if link.url contains 'http' %}target="_blank"{% endif %}>{{ link.title }}</a></li>
-				{% endfor %}
-        </ul>
-    </nav>
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+<header class="site-header site-width">
+  <a class="wordmark" href="{{ '/' | relative_url }}" aria-label="Hyunskki 홈">hyunskki<span class="wordmark-dot">.</span></a>
+  <nav aria-label="주 메뉴">
+    {% for link in site.data.navigation %}
+    <a href="{{ link.url | relative_url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title }}</a>
+    {% endfor %}
+  </nav>
+  <a class="manage-link" href="{{ '/admin/' | relative_url }}"{% if page.url == '/admin/' %} aria-current="page"{% endif %}>관리 <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m14 5 5 5M4 20l4-1L20 7a2.8 2.8 0 0 0-4-4L4 15z"/></svg></a>
+</header>

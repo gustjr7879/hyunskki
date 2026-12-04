@@ -1,0 +1,8 @@
+<article class="post-row" data-search="{{ post.title | append: ' ' | append: post.excerpt | escape }}" data-tags="{{ post.tags | join: ' ' | downcase | escape }}">
+  <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%Y.%m.%d' }}</time>
+  <div class="post-row-body">
+    <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}<span class="row-arrow" aria-hidden="true">↗</span></a></h3>
+    {% if post.excerpt %}<p>{{ post.excerpt | strip_html | truncate: 125 | escape }}</p>{% endif %}
+    <div class="post-tags">{% assign post_tags = post.tags | join: ',' | split: ',' %}{% for tag in post_tags limit: 6 %}{% if tag != 'Blog' and tag != 'jekyll' and tag != 'Github' %}<span>{{ tag | escape }}</span>{% endif %}{% endfor %}</div>
+  </div>
+</article>

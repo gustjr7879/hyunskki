@@ -1,0 +1,18 @@
+---
+layout: default
+---
+{% include portfolio-nav.html %}
+{% assign parent_page = site.pages | where: 'url', page.parent_url | first %}
+{% assign profile_page = site.pages | where: 'url', '/portfolio/' | first %}
+{% assign portfolio_groups = profile_page.portfolio_groups | default: site.data.portfolio.groups %}
+{% assign entry_group = portfolio_groups | where: 'id', page.group_id | first %}
+{% assign parent_url = parent_page.url | default: entry_group.url %}
+{% assign parent_title = parent_page.title | default: entry_group.title %}
+{% if parent_page.layout == 'portfolio-group' %}{% assign parent_title = entry_group.title %}{% endif %}
+<article class="reading-page portfolio-detail">
+  <header class="article-heading"><a class="back-link" href="{{ parent_url | relative_url }}">← {{ parent_title | escape }}</a><h1>{{ page.title | escape }}</h1>{% if page.excerpt != '' %}<p class="article-description">{{ page.excerpt | escape }}</p>{% endif %}<dl class="portfolio-properties">{% if page.year != '' %}<div><dt>일자</dt><dd>{{ page.year | escape }}</dd></div>{% endif %}{% if page.role != '' %}<div><dt>역할</dt><dd>{{ page.role | escape }}</dd></div>{% endif %}{% if page.kind != '' %}<div><dt>종류</dt><dd>{{ page.kind | escape }}</dd></div>{% endif %}{% if page.tags_text != '' %}<div><dt>태그</dt><dd>{{ page.tags_text | escape }}</dd></div>{% endif %}</dl></header>
+  <div class="prose">{{ content }}</div>
+  {% assign child_entries = site.pages | where_exp: 'item', 'item.layout == "portfolio-entry"' | where: 'parent_url', page.url | sort: 'title' %}
+  {% if child_entries.size != 0 %}<section class="related-projects" aria-labelledby="related-projects-heading"><h2 id="related-projects-heading">세부 프로젝트</h2><ul>{% for child in child_entries %}<li><a href="{{ child.url | relative_url }}">{{ child.title | escape }} <span aria-hidden="true">↗</span></a></li>{% endfor %}</ul></section>{% endif %}
+  <footer class="article-footer"><a href="{{ parent_url | relative_url }}">← {{ parent_title | escape }}</a><a href="{{ '/admin/' | relative_url }}?mode=portfolio&amp;edit={{ page.path | url_encode }}">이 항목 수정</a></footer>
+</article>

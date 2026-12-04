@@ -1,10 +1,18 @@
 # Site
-title:          Hyunskki's Blog
+title:          Hyunskki
 bio:            "코딩&연구"
-description:    "Kookmin univ. DMLab"
+description:    "박현석(Park Hyun Seok)의 AI 개발·연구 포트폴리오와 블로그."
 picture:        'assets/img/pic1.png'
 locale:         ko_KR
-url:            https://gustjr7879.github.io/hyunskki
+url:            https://gustjr7879.github.io
+baseurl:        /hyunskki
+notion_url:     https://hyunskki.notion.site
+
+# Browser editor: GitHub verifies the token and repository permissions.
+editor:
+  owner: gustjr7879
+  repo: hyunskki
+  branch: main
 
 # Jekyll
 permalink:      /:title/
@@ -66,7 +74,7 @@ jekyll-mentions:
     base_url: https://github.com
 
 # Exclude list
-exclude: [README.md, Gemfile, Gemfile.lock, node_modules, gulpfile.js, package.json, _site, src, vendor, CNAME, LICENSE, Rakefile]
+exclude: [README.md, DESIGN.md, PRODUCT.md, docs, scripts, tests, .tool-cache, .preview, Gemfile, Gemfile.lock, node_modules, gulpfile.js, package.json, _site, src, vendor, CNAME, LICENSE, Rakefile]
 plugins:
 - jekyll-feed
 - jekyll-sitemap

@@ -1,18 +1,4 @@
-<!DOCTYPE html>
-<html>
-{% include head.html %}
-
-<body>
-    {% include nav.html %}
-    <div class="wrapper">
-        <div class="title">
-            <h1>{{ page.title }}</h1>
-        </div>
-        <div class="article">
-            {{ content }}
-        </div>
-    </div>
-    {% include footer.html %}
-    {% include scripts.html %}
-</body>
-</html>
+---
+layout: default
+---
+<article class="reading-page"><header class="page-heading"><h1>{{ page.title | escape }}</h1></header><div class="prose">{% include article-content.html %}</div></article>

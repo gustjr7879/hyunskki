@@ -1,0 +1,31 @@
+# Hyunskki visual system
+
+A white and blue product-style portfolio and blog. Identity and contacts come first, followed by the full introduction, company experience, skills and education, then grouped projects. The root still offers Portfolio and Blog.
+
+## Visual language
+
+White #ffffff, blue #245ee9, dark text #19283a, secondary text #62748a, rules #e4ebf3 and a restrained pale-blue wash. No scrolling color changes, full-screen scenes or decorative hero artwork. The actual imported project images provide visual context.
+
+Pretendard v1.3.9 uses the dynamic-subset CDN documented by its author, with system sans-serif fallbacks. The old Georgia wordmark and name are removed. A 1120px shell holds a 46px Korean name, 20px English name and 16px introduction. Reading sections use a left label and a right content column. The mobile name is 39px and sections become one column.
+
+Career rows align period, original logo and company/role. Current employment is marked in blue. The latest user statement identifies Woori Investment & Securities as current; its unknown role/start and Shinhan DS's unknown end are not invented. Academic and activity dates use compact tables. Company logos retain their colors and proportions. External logo sources are recorded in docs/LOGO-SOURCES.md; they are not locally downloaded or visually verified.
+
+## Browsing hierarchy
+
+Profile and contact -> project group -> compact choices -> details. Five editable group configurations cover Woori, Shinhan, HDC LABS, personal work and research. Woori has no fabricated projects. The original 33 details remain: research 12, HDC 8, Shinhan 8 including five M365 department children, personal 5.
+
+Group choices use two columns on desktop and one on mobile, mixing text and a small actual project capture. A group representative image may be set explicitly or derived from the first project image. Inner choices use three columns on desktop and two below 900px; below 360px they use one. Full titles remain readable, descriptions are clamped to two lines. Project covers may be changed separately from the body.
+
+Parent-child relationships and all static links work without JavaScript. Local search retains a matching child's parent context. Only the project thumbnail has a slight hover scale; reduced motion removes that transition.
+
+## Editing and persistence
+
+The owner editor includes page blocks, career/logo rows and group settings. Section title/body editing, add/delete/move and Markdown mode are available. Logo and PDF uploads update their own fields rather than inserting body Markdown. Profile names, summary, contacts, company rows, group wording/order/logos/covers and project covers are managed through the website.
+
+The body remains Markdown with level-two section headings. Career and group arrays live in the profile's YAML front matter as JSON-compatible values. One SHA-protected profile save commits body and settings together. Public templates, settings.json, navigation, list labels and sitemap derive from the same profile. No second JSON index save is needed. Current page edits are local drafts until explicitly saved. Asset uploads happen immediately and require a subsequent page save.
+
+Group IDs and paths stay stable. Profile deletion remains blocked; project/post deletion is confirmed and SHA-protected. Authentication uses the existing owner-only GitHub token flow. Imported source archives and 47 original posts are unchanged. The importer preserves a profile with career metadata on later reimports, while imported detail edits still require backups.
+
+## Verification
+
+See docs/VERIFICATION.md for exact tests and environmental limits. Impeccable's installer previously failed with registry EACCES and is not installed. The dependency-free preview is not a Jekyll build. External image/font display, actual responsive layout and live publishing are not established by HTTP and mock tests.

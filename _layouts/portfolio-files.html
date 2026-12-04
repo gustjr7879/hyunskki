@@ -1,0 +1,6 @@
+---
+layout: default
+---
+{% include portfolio-nav.html %}
+<header class="page-heading"><h1>첨부 자료</h1><p>포트폴리오와 논문 원문, 문서 및 데이터베이스 파일.</p></header>
+<ul class="portfolio-files">{% for file in site.data.portfolio.attachments %}<li><a href="{{ file.url | relative_url }}" download="{{ file.name | escape }}">{{ file.name | escape }}</a><span>{{ file.type | upcase }}</span></li>{% endfor %}</ul>

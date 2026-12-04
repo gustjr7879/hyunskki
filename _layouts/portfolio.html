@@ -1,0 +1,32 @@
+---
+layout: default
+---
+{% assign profile_page = site.pages | where: 'url', '/portfolio/' | first %}
+{% assign current_job = profile_page.experience | where: 'current', true | first %}
+{% include portfolio-nav.html %}
+<header class="portfolio-introduction" id="introduction">
+  <div class="introduction-copy">
+    <p class="profile-kicker">PORTFOLIO{% if current_job %}<span>{{ current_job.company | escape }} · 재직 중</span>{% endif %}</p>
+    <h1>{{ profile_page.display_name | escape }}<span>{{ profile_page.english_name | escape }}</span></h1>
+    <p class="introduction-role">{{ profile_page.professional_role | escape }}</p>
+    <p class="introduction-summary">{{ profile_page.excerpt | escape }}</p>
+    <a class="page-edit-link" href="{{ '/admin/' | relative_url }}?mode=portfolio&amp;edit=portfolio%2Findex.md">페이지 편집 <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="introduction-contact" aria-label="연락처">
+    <h2>Contact</h2>
+    <a class="email-link" href="mailto:{{ profile_page.contact_email | escape }}">{{ profile_page.contact_email | escape }}</a>
+    {% if profile_page.contact_phone != '' %}<a class="contact-phone" href="tel:{{ profile_page.contact_phone | replace: '.', '' | replace: ' ', '' | escape }}">{{ profile_page.contact_phone | escape }}</a>{% endif %}
+    <div><a href="{{ profile_page.github_url | escape }}">GitHub <span aria-hidden="true">↗</span></a><a href="{{ profile_page.cv_url | relative_url }}" download>포트폴리오 PDF <span aria-hidden="true">↓</span></a></div>
+  </div>
+</header>
+<section class="profile-details" id="about-details" aria-label="소개·경력·학력">
+  {% assign sections = content | split: '<h2' %}
+  {% for section in sections %}{% if forloop.first %}{{ section }}{% else %}
+    <section class="profile-section"><div class="section-edit-row"><a class="section-edit" href="{{ '/admin/' | relative_url }}?mode=portfolio&amp;edit=portfolio%2Findex.md&amp;block={{ forloop.index }}">섹션 편집</a></div><div class="prose profile-section-content"><h2{{ section }}</div></section>
+    {% if forloop.index == 2 %}{% include profile-experience.html %}{% endif %}
+  {% endif %}{% endfor %}
+</section>
+<section class="portfolio-overview" id="portfolio-groups" aria-labelledby="portfolio-groups-heading">
+  <div class="portfolio-section-heading"><h2 id="portfolio-groups-heading">프로젝트·연구</h2><p>분류를 선택하면 전체 항목을 볼 수 있습니다.</p></div>
+  {% include portfolio-groups.html %}
+</section>

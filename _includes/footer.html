@@ -1,3 +1,5 @@
-    <div class="footer">
-        {{ site.title }} © {{ site.time | date: '%Y' }} <a href="{{ site.url }}/feed.xml" target="_blank"><i class="fa fa-fw fa-feed"></i></a>
-    </div>
+<footer class="site-footer site-width">
+  <span>© {{ site.time | date: '%Y' }} Hyunskki</span>
+  <span class="footer-note">{{ site.bio }}</span>
+  <div><a href="https://github.com/{{ site.github }}" rel="me">GitHub</a><a href="{{ '/feed.xml' | relative_url }}">RSS</a><a href="#top">맨 위로 ↑</a></div>
+</footer>

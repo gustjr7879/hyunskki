@@ -1,0 +1,2247 @@
+{
+  "profile": {
+    "name": "박현석 (Park Hyun Seok)",
+    "korean_name": "박현석",
+    "english_name": "Park Hyun Seok",
+    "role": "AI 개발·연구 · 데이터 사이언스",
+    "email": "20151741@kookmin.ac.kr",
+    "phone": "010.9428.9468",
+    "cv_url": "/assets/notion/b7c558621ed805a7bcf9.pdf",
+    "github": "https://github.com/gustjr7879",
+    "summary": "Agentic AI와 LLM, 시계열 예측, Graph Neural Networks를 연구하고 개발합니다."
+  },
+  "entries": [
+    {
+      "title": "주식분석에이전트",
+      "id": "3b225c5d982c8071978fd180613bd4d0",
+      "url": "/portfolio/projects/3b225c5d982c8071978fd180613bd4d0/",
+      "group": "personal",
+      "category": "개인 프로젝트",
+      "section": "projects",
+      "year": "2026",
+      "excerpt": "지정한 주식에 대해 daily브리핑, 급등락하는 주식에 대한 원인분석, 그리고 왜 오르고 내렸는지 거시/미시 경제적 분석을 통해 답을 해주는 에이전트",
+      "tags_text": "",
+      "role": "",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2026"
+        },
+        {
+          "label": "요약",
+          "value": "지정한 주식에 대해 daily브리핑, 급등락하는 주식에 대한 원인분석, 그리고 왜 오르고 내렸는지 거시/미시 경제적 분석을 통해 답을 해주는 에이전트"
+        }
+      ],
+      "parent_url": "/portfolio/projects/personal/",
+      "parent_title": "개인 프로젝트",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/주식분석에이전트 3b225c5d982c8071978fd180613bd4d0.md"
+    },
+    {
+      "title": "신한캐피탈 Vertical AI Agent",
+      "id": "3e425c5d982c809ba630d40b33d334d3",
+      "url": "/portfolio/projects/3e425c5d982c809ba630d40b33d334d3/",
+      "group": "shinhan",
+      "category": "신한 금융권 AX",
+      "section": "projects",
+      "year": "2026",
+      "excerpt": "",
+      "tags_text": "",
+      "role": "",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2026"
+        }
+      ],
+      "parent_url": "/portfolio/projects/shinhan/",
+      "parent_title": "신한 금융권 AX",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한캐피탈 Vertical AI Agent 3e425c5d982c809ba630d40b33d334d3.md"
+    },
+    {
+      "title": "신한 금융 지주 Redteam Agent",
+      "id": "3ae25c5d982c80bb989dc7d933b83c9c",
+      "url": "/portfolio/projects/3ae25c5d982c80bb989dc7d933b83c9c/",
+      "group": "shinhan",
+      "category": "신한 금융권 AX",
+      "section": "projects",
+      "year": "2026",
+      "excerpt": "경영진 Agent",
+      "tags_text": "",
+      "role": "",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2026"
+        },
+        {
+          "label": "요약",
+          "value": "경영진 Agent"
+        }
+      ],
+      "parent_url": "/portfolio/projects/shinhan/",
+      "parent_title": "신한 금융권 AX",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 Redteam Agent 3ae25c5d982c80bb989dc7d933b83c9c.md"
+    },
+    {
+      "title": "신한 금융 지주 AX (M365)",
+      "id": "33625c5d982c806595c9e0ad316aba2c",
+      "url": "/portfolio/projects/33625c5d982c806595c9e0ad316aba2c/",
+      "group": "shinhan",
+      "category": "신한 금융권 AX",
+      "section": "projects",
+      "year": "2026",
+      "excerpt": "MS365 Copliot studio를 활용한 업무 효율성 강화 AX",
+      "tags_text": "AX, Agentic AI, Large Language Models(LLMs)",
+      "role": "AI Engineer, RM(Relationship Manager)",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2026"
+        },
+        {
+          "label": "요약",
+          "value": "MS365 Copliot studio를 활용한 업무 효율성 강화 AX"
+        },
+        {
+          "label": "태그",
+          "value": "AX, Agentic AI, Large Language Models(LLMs)"
+        },
+        {
+          "label": "역할",
+          "value": "AI Engineer, RM(Relationship Manager)"
+        }
+      ],
+      "parent_url": "/portfolio/projects/shinhan/",
+      "parent_title": "신한 금융권 AX",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365) 33625c5d982c806595c9e0ad316aba2c.md"
+    },
+    {
+      "title": "RAG 성능 개선을 위한 Parser 자동 추천 시스템",
+      "id": "35125c5d982c807b9fd0c11ddb42e458",
+      "url": "/portfolio/projects/35125c5d982c807b9fd0c11ddb42e458/",
+      "group": "personal",
+      "category": "개인 프로젝트",
+      "section": "projects",
+      "year": "2026",
+      "excerpt": "RAG 성능 개선을 위한 Parser 자동 추천 시스템",
+      "tags_text": "Data Augmentation, Large Language Models(LLMs), RAG, VLM",
+      "role": "",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2026"
+        },
+        {
+          "label": "요약",
+          "value": "RAG 성능 개선을 위한 Parser 자동 추천 시스템"
+        },
+        {
+          "label": "태그",
+          "value": "Data Augmentation, Large Language Models(LLMs), RAG, VLM"
+        }
+      ],
+      "parent_url": "/portfolio/projects/personal/",
+      "parent_title": "개인 프로젝트",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/RAG 성능 개선을 위한 Parser 자동 추천 시스템 35125c5d982c807b9fd0c11ddb42e458.md"
+    },
+    {
+      "title": "JOB Agent",
+      "id": "35525c5d982c81ecb5bbed31c8bef741",
+      "url": "/portfolio/projects/35525c5d982c81ecb5bbed31c8bef741/",
+      "group": "personal",
+      "category": "개인 프로젝트",
+      "section": "projects",
+      "year": "2026",
+      "excerpt": "RAG 성능 개선을 위한 Parser 자동 추천 시스템",
+      "tags_text": "Data Augmentation, Large Language Models(LLMs), RAG",
+      "role": "",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2026"
+        },
+        {
+          "label": "요약",
+          "value": "RAG 성능 개선을 위한 Parser 자동 추천 시스템"
+        },
+        {
+          "label": "태그",
+          "value": "Data Augmentation, Large Language Models(LLMs), RAG"
+        }
+      ],
+      "parent_url": "/portfolio/projects/personal/",
+      "parent_title": "개인 프로젝트",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/JOB Agent 35525c5d982c81ecb5bbed31c8bef741.md"
+    },
+    {
+      "title": "HDC AX",
+      "id": "2e625c5d982c80ff80a2d077aa840207",
+      "url": "/portfolio/projects/2e625c5d982c80ff80a2d077aa840207/",
+      "group": "hdc",
+      "category": "HDC랩스 프로젝트",
+      "section": "projects",
+      "year": "2026",
+      "excerpt": "사내 업무 효율성 극대화를 위한 Agent개발",
+      "tags_text": "Large Language Models(LLMs), MCP, RAG, VectorDB",
+      "role": "기획 / 개발",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2026"
+        },
+        {
+          "label": "요약",
+          "value": "사내 업무 효율성 극대화를 위한 Agent개발"
+        },
+        {
+          "label": "태그",
+          "value": "Large Language Models(LLMs), MCP, RAG, VectorDB"
+        },
+        {
+          "label": "역할",
+          "value": "기획 / 개발"
+        }
+      ],
+      "parent_url": "/portfolio/projects/hdc/",
+      "parent_title": "HDC랩스 프로젝트",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/HDC AX 2e625c5d982c80ff80a2d077aa840207.md"
+    },
+    {
+      "title": "HR Agent",
+      "id": "25c25c5d982c80a7b00afa49fb5355bf",
+      "url": "/portfolio/projects/25c25c5d982c80a7b00afa49fb5355bf/",
+      "group": "hdc",
+      "category": "HDC랩스 프로젝트",
+      "section": "projects",
+      "year": "2025-2026",
+      "excerpt": "사내 규정 및 안내문을 빠르게 검색하거나, 프로젝트에 맞는 인재 추천해주는 agent개발",
+      "tags_text": "Agentic AI",
+      "role": "",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2025-2026"
+        },
+        {
+          "label": "요약",
+          "value": "사내 규정 및 안내문을 빠르게 검색하거나, 프로젝트에 맞는 인재 추천해주는 agent개발"
+        },
+        {
+          "label": "태그",
+          "value": "Agentic AI"
+        }
+      ],
+      "parent_url": "/portfolio/projects/hdc/",
+      "parent_title": "HDC랩스 프로젝트",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/HR Agent 25c25c5d982c80a7b00afa49fb5355bf.md"
+    },
+    {
+      "title": "온프레미스 환경 기반 MLOps 파이프라인을 활용한 아파트 시세 예측 및 자동화",
+      "id": "28d25c5d982c806ab85bf8853d989c4a",
+      "url": "/portfolio/research/28d25c5d982c806ab85bf8853d989c4a/",
+      "group": "research",
+      "category": "연구·논문",
+      "section": "research",
+      "year": "2025",
+      "excerpt": "MLOps",
+      "tags_text": "MLOps",
+      "role": "1저자",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2025"
+        },
+        {
+          "label": "요약",
+          "value": "MLOps"
+        },
+        {
+          "label": "태그",
+          "value": "MLOps"
+        },
+        {
+          "label": "역할",
+          "value": "1저자"
+        },
+        {
+          "label": "종류",
+          "value": "한국통신학회 2025 추계"
+        }
+      ],
+      "parent_url": "/portfolio/research/",
+      "parent_title": "연구·논문",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/온프레미스 환경 기반 MLOps 파이프라인을 활용한 아파트 시세 예측 및 자동화 28d25c5d982c806ab85bf8853d989c4a.md"
+    },
+    {
+      "title": "예지보전(회전체 설비)",
+      "id": "21d25c5d982c80999f41c286bbdbe6d7",
+      "url": "/portfolio/projects/21d25c5d982c80999f41c286bbdbe6d7/",
+      "group": "hdc",
+      "category": "HDC랩스 프로젝트",
+      "section": "projects",
+      "year": "2025",
+      "excerpt": "진동 센서 데이터를 통해서 건물의 설비의 수명을 추정하는 인공지능",
+      "tags_text": "PDM, Time Series",
+      "role": "방법론 제안 및 개발",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2025"
+        },
+        {
+          "label": "요약",
+          "value": "진동 센서 데이터를 통해서 건물의 설비의 수명을 추정하는 인공지능"
+        },
+        {
+          "label": "태그",
+          "value": "PDM, Time Series"
+        },
+        {
+          "label": "역할",
+          "value": "방법론 제안 및 개발"
+        }
+      ],
+      "parent_url": "/portfolio/projects/hdc/",
+      "parent_title": "HDC랩스 프로젝트",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/예지보전(회전체 설비) 21d25c5d982c80999f41c286bbdbe6d7.md"
+    },
+    {
+      "title": "산업용 회전체 예지보전을 위한 VAE기반 이상 탐지 및 분류 모델",
+      "id": "28d25c5d982c804b8efce44e4b239398",
+      "url": "/portfolio/research/28d25c5d982c804b8efce44e4b239398/",
+      "group": "research",
+      "category": "연구·논문",
+      "section": "research",
+      "year": "2025",
+      "excerpt": "Data Science, 예지보전",
+      "tags_text": "AutoEncoder (AE), PDM, Time Series",
+      "role": "1저자",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2025"
+        },
+        {
+          "label": "요약",
+          "value": "Data Science, 예지보전"
+        },
+        {
+          "label": "태그",
+          "value": "AutoEncoder (AE), PDM, Time Series"
+        },
+        {
+          "label": "역할",
+          "value": "1저자"
+        },
+        {
+          "label": "종류",
+          "value": "한국통신학회 2025 추계"
+        }
+      ],
+      "parent_url": "/portfolio/research/",
+      "parent_title": "연구·논문",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/산업용 회전체 예지보전을 위한 VAE기반 이상 탐지 및 분류 모델 28d25c5d982c804b8efce44e4b239398.md"
+    },
+    {
+      "title": "부동산 가격 정밀 예측을 위한 후처리 어댑터 연구",
+      "id": "28d25c5d982c80a3870fc81fa3b077fd",
+      "url": "/portfolio/research/28d25c5d982c80a3870fc81fa3b077fd/",
+      "group": "research",
+      "category": "연구·논문",
+      "section": "research",
+      "year": "2025",
+      "excerpt": "Data Science",
+      "tags_text": "Time Series",
+      "role": "1저자",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2025"
+        },
+        {
+          "label": "요약",
+          "value": "Data Science"
+        },
+        {
+          "label": "태그",
+          "value": "Time Series"
+        },
+        {
+          "label": "역할",
+          "value": "1저자"
+        },
+        {
+          "label": "종류",
+          "value": "한국통신학회 2025 추계"
+        }
+      ],
+      "parent_url": "/portfolio/research/",
+      "parent_title": "연구·논문",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/부동산 가격 정밀 예측을 위한 후처리 어댑터 연구 28d25c5d982c80a3870fc81fa3b077fd.md"
+    },
+    {
+      "title": "다국어 SQL 쿼리 생성을 위한 이중 혼합 접근법",
+      "id": "1ef25c5d982c81f58905f17dd2ec7f66",
+      "url": "/portfolio/research/1ef25c5d982c81f58905f17dd2ec7f66/",
+      "group": "research",
+      "category": "연구·논문",
+      "section": "research",
+      "year": "2025",
+      "excerpt": "다국어 SQL 쿼리 생성을 위한 CoT기법 연구",
+      "tags_text": "Chain-of-Thought(CoT), Large Language Models(LLMs), SQL",
+      "role": "2저자",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2025"
+        },
+        {
+          "label": "요약",
+          "value": "다국어 SQL 쿼리 생성을 위한 CoT기법 연구"
+        },
+        {
+          "label": "태그",
+          "value": "Chain-of-Thought(CoT), Large Language Models(LLMs), SQL"
+        },
+        {
+          "label": "역할",
+          "value": "2저자"
+        },
+        {
+          "label": "종류",
+          "value": "KCSE 2025 발표"
+        }
+      ],
+      "parent_url": "/portfolio/research/",
+      "parent_title": "연구·논문",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/다국어 SQL 쿼리 생성을 위한 이중 혼합 접근법 1ef25c5d982c81f58905f17dd2ec7f66.md"
+    },
+    {
+      "title": "개인화 Agent",
+      "id": "1ef25c5d982c80ac8894cb242eaa1745",
+      "url": "/portfolio/projects/1ef25c5d982c80ac8894cb242eaa1745/",
+      "group": "hdc",
+      "category": "HDC랩스 프로젝트",
+      "section": "projects",
+      "year": "2025",
+      "excerpt": "개인의 파일을 업로드하면 벡터 디비에 업로드 후, 추후 유사한 파일과 내용 반환해서 파일 찾는 시간 단축하는 agent",
+      "tags_text": "Agentic AI, Large Language Models(LLMs), MCP, RAG, VectorDB",
+      "role": "방법론 제안, 개발",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2025"
+        },
+        {
+          "label": "요약",
+          "value": "개인의 파일을 업로드하면 벡터 디비에 업로드 후, 추후 유사한 파일과 내용 반환해서 파일 찾는 시간 단축하는 agent"
+        },
+        {
+          "label": "태그",
+          "value": "Agentic AI, Large Language Models(LLMs), MCP, RAG, VectorDB"
+        },
+        {
+          "label": "역할",
+          "value": "방법론 제안, 개발"
+        }
+      ],
+      "parent_url": "/portfolio/projects/hdc/",
+      "parent_title": "HDC랩스 프로젝트",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/개인화 Agent 1ef25c5d982c80ac8894cb242eaa1745.md"
+    },
+    {
+      "title": "REPS 부동산 Agent",
+      "id": "1ef25c5d982c80da99f9d7dd934a669e",
+      "url": "/portfolio/projects/1ef25c5d982c80da99f9d7dd934a669e/",
+      "group": "hdc",
+      "category": "HDC랩스 프로젝트",
+      "section": "projects",
+      "year": "2025",
+      "excerpt": "REPS 서비스의 다양한 메뉴를 자연어로 손쉽게 조회하고 시각화 해주는 Agent ",
+      "tags_text": "Agentic AI, HTML, Large Language Models(LLMs), MCP, RAG",
+      "role": "방법론 제안, 개발",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2025"
+        },
+        {
+          "label": "요약",
+          "value": "REPS 서비스의 다양한 메뉴를 자연어로 손쉽게 조회하고 시각화 해주는 Agent "
+        },
+        {
+          "label": "태그",
+          "value": "Agentic AI, HTML, Large Language Models(LLMs), MCP, RAG"
+        },
+        {
+          "label": "역할",
+          "value": "방법론 제안, 개발"
+        }
+      ],
+      "parent_url": "/portfolio/projects/hdc/",
+      "parent_title": "HDC랩스 프로젝트",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/REPS 부동산 Agent 1ef25c5d982c80da99f9d7dd934a669e.md"
+    },
+    {
+      "title": "NoDAM: Novel Data Augmentation Method for More Accurate Imputation",
+      "id": "1ef25c5d982c8160af9ee1f1fcecadd3",
+      "url": "/portfolio/research/1ef25c5d982c8160af9ee1f1fcecadd3/",
+      "group": "research",
+      "category": "연구·논문",
+      "section": "research",
+      "year": "2025",
+      "excerpt": "Data Augmentation을 통한 Time-Series Imputation 성능 향상 연구",
+      "tags_text": "Data Augmentation, Feature Propagation, Graph, Time Series, Time Series Imputation",
+      "role": "1저자",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2025"
+        },
+        {
+          "label": "요약",
+          "value": "Data Augmentation을 통한 Time-Series Imputation 성능 향상 연구"
+        },
+        {
+          "label": "태그",
+          "value": "Data Augmentation, Feature Propagation, Graph, Time Series, Time Series Imputation"
+        },
+        {
+          "label": "역할",
+          "value": "1저자"
+        },
+        {
+          "label": "종류",
+          "value": "2025 정보통신학회 발표"
+        }
+      ],
+      "parent_url": "/portfolio/research/",
+      "parent_title": "연구·논문",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/NoDAM Novel Data Augmentation Method for More Accu 1ef25c5d982c8160af9ee1f1fcecadd3.md"
+    },
+    {
+      "title": "LLM을 활용한 STT 문맥 기반 할루시네이션 감소 연구",
+      "id": "28d25c5d982c805e8941cd04b2e24d32",
+      "url": "/portfolio/research/28d25c5d982c805e8941cd04b2e24d32/",
+      "group": "research",
+      "category": "연구·논문",
+      "section": "research",
+      "year": "2025",
+      "excerpt": "LLM",
+      "tags_text": "Large Language Models(LLMs), NLP",
+      "role": "1저자",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2025"
+        },
+        {
+          "label": "요약",
+          "value": "LLM"
+        },
+        {
+          "label": "태그",
+          "value": "Large Language Models(LLMs), NLP"
+        },
+        {
+          "label": "역할",
+          "value": "1저자"
+        },
+        {
+          "label": "종류",
+          "value": "한국통신학회 2025 추계"
+        }
+      ],
+      "parent_url": "/portfolio/research/",
+      "parent_title": "연구·논문",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/LLM을 활용한 STT 문맥 기반 할루시네이션 감소 연구 28d25c5d982c805e8941cd04b2e24d32.md"
+    },
+    {
+      "title": "Insite 챗봇",
+      "id": "2d825c5d982c80babee9e68f529b153e",
+      "url": "/portfolio/projects/2d825c5d982c80babee9e68f529b153e/",
+      "group": "hdc",
+      "category": "HDC랩스 프로젝트",
+      "section": "projects",
+      "year": "2025",
+      "excerpt": "건물관리 통합 플랫폼인 Insite의 규정과 메뉴얼을 사용자에게 안내 및 설명하는 RAG 챗봇",
+      "tags_text": "Large Language Models(LLMs), RAG, VLM, VectorDB",
+      "role": "VLM 파이프라인 개발",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2025"
+        },
+        {
+          "label": "요약",
+          "value": "건물관리 통합 플랫폼인 Insite의 규정과 메뉴얼을 사용자에게 안내 및 설명하는 RAG 챗봇"
+        },
+        {
+          "label": "태그",
+          "value": "Large Language Models(LLMs), RAG, VLM, VectorDB"
+        },
+        {
+          "label": "역할",
+          "value": "VLM 파이프라인 개발"
+        }
+      ],
+      "parent_url": "/portfolio/projects/hdc/",
+      "parent_title": "HDC랩스 프로젝트",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/Insite 챗봇 2d825c5d982c80babee9e68f529b153e.md"
+    },
+    {
+      "title": "Development of a Rotating Machinery Predictive Maintenance Deep Learning Model Using Vibration Spectrograms and Swin Transformer",
+      "id": "21d25c5d982c801d8019f20eb9ec373c",
+      "url": "/portfolio/research/21d25c5d982c801d8019f20eb9ec373c/",
+      "group": "research",
+      "category": "연구·논문",
+      "section": "research",
+      "year": "2025",
+      "excerpt": "진동 스펙트로그램과 Swin Transformer 모델을 활용한 회전체 예지보전 딥러닝 모델 개발",
+      "tags_text": "PDM",
+      "role": "1저자",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2025"
+        },
+        {
+          "label": "요약",
+          "value": "진동 스펙트로그램과 Swin Transformer 모델을 활용한 회전체 예지보전 딥러닝 모델 개발"
+        },
+        {
+          "label": "태그",
+          "value": "PDM"
+        },
+        {
+          "label": "역할",
+          "value": "1저자"
+        },
+        {
+          "label": "종류",
+          "value": "APJCRI 2025"
+        }
+      ],
+      "parent_url": "/portfolio/research/",
+      "parent_title": "연구·논문",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/Development of a Rotating Machinery Predictive Mai 21d25c5d982c801d8019f20eb9ec373c.md"
+    },
+    {
+      "title": "CHOP: Chunkwise Context-Preserving Framework for RAG on Multi Documents",
+      "id": "28d25c5d982c8079b388c1e8b25de4d0",
+      "url": "/portfolio/research/28d25c5d982c8079b388c1e8b25de4d0/",
+      "group": "research",
+      "category": "연구·논문",
+      "section": "research",
+      "year": "2025",
+      "excerpt": "RAG,LLM",
+      "tags_text": "Large Language Models(LLMs), NLP, RAG",
+      "role": "1저자",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2025"
+        },
+        {
+          "label": "요약",
+          "value": "RAG,LLM"
+        },
+        {
+          "label": "태그",
+          "value": "Large Language Models(LLMs), NLP, RAG"
+        },
+        {
+          "label": "역할",
+          "value": "1저자"
+        },
+        {
+          "label": "종류",
+          "value": "WSDM 2026 제출"
+        }
+      ],
+      "parent_url": "/portfolio/research/",
+      "parent_title": "연구·논문",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/CHOP Chunkwise Context-Preserving Framework for RA 28d25c5d982c8079b388c1e8b25de4d0.md"
+    },
+    {
+      "title": "부동산 AI 시세 예측",
+      "id": "1ef25c5d982c80d88ed1fbcfc8daeb4d",
+      "url": "/portfolio/projects/1ef25c5d982c80d88ed1fbcfc8daeb4d/",
+      "group": "hdc",
+      "category": "HDC랩스 프로젝트",
+      "section": "projects",
+      "year": "2024-2025",
+      "excerpt": "부동산 시세를 AI로 예측하는 서비스, MLflow를 사용하여 실행, 평가 자동화",
+      "tags_text": "Time Series, Time Series Imputation, 부동산",
+      "role": "개발",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2024-2025"
+        },
+        {
+          "label": "요약",
+          "value": "부동산 시세를 AI로 예측하는 서비스, MLflow를 사용하여 실행, 평가 자동화"
+        },
+        {
+          "label": "태그",
+          "value": "Time Series, Time Series Imputation, 부동산"
+        },
+        {
+          "label": "역할",
+          "value": "개발"
+        }
+      ],
+      "parent_url": "/portfolio/projects/hdc/",
+      "parent_title": "HDC랩스 프로젝트",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/부동산 AI 시세 예측 1ef25c5d982c80d88ed1fbcfc8daeb4d.md"
+    },
+    {
+      "title": "LLM Agentic 부동산 챗봇",
+      "id": "1ef25c5d982c80499049dee7fb938bbe",
+      "url": "/portfolio/projects/1ef25c5d982c80499049dee7fb938bbe/",
+      "group": "hdc",
+      "category": "HDC랩스 프로젝트",
+      "section": "projects",
+      "year": "2024-2025",
+      "excerpt": "원하는 조건의 매물 추천 및 시세 조회 등 부동산 어플로 할 수 있는 모든 것을 채팅으로 간편하게 하는 프로젝트",
+      "tags_text": "Agentic AI, Large Language Models(LLMs), RAG, Recommend System, VectorDB, 부동산",
+      "role": "방법론 제안 및 개발",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2024-2025"
+        },
+        {
+          "label": "요약",
+          "value": "원하는 조건의 매물 추천 및 시세 조회 등 부동산 어플로 할 수 있는 모든 것을 채팅으로 간편하게 하는 프로젝트"
+        },
+        {
+          "label": "태그",
+          "value": "Agentic AI, Large Language Models(LLMs), RAG, Recommend System, VectorDB, 부동산"
+        },
+        {
+          "label": "역할",
+          "value": "방법론 제안 및 개발"
+        }
+      ],
+      "parent_url": "/portfolio/projects/hdc/",
+      "parent_title": "HDC랩스 프로젝트",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/LLM Agentic 부동산 챗봇 1ef25c5d982c80499049dee7fb938bbe.md"
+    },
+    {
+      "title": "T-FOREST: 상호 보완적 결측치 처리를 통한 부동산 시세의 시계열 예측 방법",
+      "id": "1ef25c5d982c80888c13e16fd49f4fc9",
+      "url": "/portfolio/research/1ef25c5d982c80888c13e16fd49f4fc9/",
+      "group": "research",
+      "category": "연구·논문",
+      "section": "research",
+      "year": "2024",
+      "excerpt": "결측치 비율이 높은 부동산 시계열 데이터 보간 방법 연구",
+      "tags_text": "Large Language Models(LLMs), Time Series, Time Series Imputation",
+      "role": "아이디어 제안, 메소드 개발",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2024"
+        },
+        {
+          "label": "요약",
+          "value": "결측치 비율이 높은 부동산 시계열 데이터 보간 방법 연구"
+        },
+        {
+          "label": "태그",
+          "value": "Large Language Models(LLMs), Time Series, Time Series Imputation"
+        },
+        {
+          "label": "역할",
+          "value": "아이디어 제안, 메소드 개발"
+        },
+        {
+          "label": "종류",
+          "value": "KDBC 2024 발표, 우수논문상 수상"
+        }
+      ],
+      "parent_url": "/portfolio/research/",
+      "parent_title": "연구·논문",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/T-FOREST 상호 보완적 결측치 처리를 통한 부동산 시세의 시계열 예측 방법 1ef25c5d982c80888c13e16fd49f4fc9.md"
+    },
+    {
+      "title": "Enhancing Heterophilic Graph Neural Network Performence through Label Propagation in K-Nearest Neighbor Graphs",
+      "id": "1ef25c5d982c817f8fedf33e08213563",
+      "url": "/portfolio/research/1ef25c5d982c817f8fedf33e08213563/",
+      "group": "research",
+      "category": "연구·논문",
+      "section": "research",
+      "year": "2024",
+      "excerpt": "Heterophilic graph에서 GNN모델의 성능 향상 연구",
+      "tags_text": "Graph, Graph AutoEncoder (GAE), Graph Nerual Network (GNN), Heterophilic graphs, Label Propagation",
+      "role": "1저자",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2024"
+        },
+        {
+          "label": "요약",
+          "value": "Heterophilic graph에서 GNN모델의 성능 향상 연구"
+        },
+        {
+          "label": "태그",
+          "value": "Graph, Graph AutoEncoder (GAE), Graph Nerual Network (GNN), Heterophilic graphs, Label Propagation"
+        },
+        {
+          "label": "역할",
+          "value": "1저자"
+        },
+        {
+          "label": "종류",
+          "value": "IEEE Bigcomp 2024 발표"
+        }
+      ],
+      "parent_url": "/portfolio/research/",
+      "parent_title": "연구·논문",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/Enhancing Heterophilic Graph Neural Network Perfor 1ef25c5d982c817f8fedf33e08213563.md"
+    },
+    {
+      "title": "Empowering GNNs in The Absence of Node Features Generating Label-Correlated Node Features using Cumulative Snapshots of Label Propagation",
+      "id": "1ef25c5d982c81f3a1b0dca7fd5209c7",
+      "url": "/portfolio/research/1ef25c5d982c81f3a1b0dca7fd5209c7/",
+      "group": "research",
+      "category": "연구·논문",
+      "section": "research",
+      "year": "2024",
+      "excerpt": "Node Feature가 존재하지 않을 때 Feature 데이터 생성 방법 연구",
+      "tags_text": "AutoEncoder (AE), Data Generation, Graph, Graph Nerual Network (GNN), Label Propagation",
+      "role": "1저자",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2024"
+        },
+        {
+          "label": "요약",
+          "value": "Node Feature가 존재하지 않을 때 Feature 데이터 생성 방법 연구"
+        },
+        {
+          "label": "태그",
+          "value": "AutoEncoder (AE), Data Generation, Graph, Graph Nerual Network (GNN), Label Propagation"
+        },
+        {
+          "label": "역할",
+          "value": "1저자"
+        },
+        {
+          "label": "종류",
+          "value": "석사 학위 논문"
+        }
+      ],
+      "parent_url": "/portfolio/research/",
+      "parent_title": "연구·논문",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/Empowering GNNs in The Absence of Node Features Ge 1ef25c5d982c81f3a1b0dca7fd5209c7.md"
+    },
+    {
+      "title": "AWS 채용공고 분석 및 추천 모델",
+      "id": "1ef25c5d982c80838e4fcce45d4e7df5",
+      "url": "/portfolio/projects/1ef25c5d982c80838e4fcce45d4e7df5/",
+      "group": "personal",
+      "category": "개인 프로젝트",
+      "section": "projects",
+      "year": "2024",
+      "excerpt": "AWS 채용 관련 공고 분석 및 채용 공고 추천 모델 개발",
+      "tags_text": "Crawler, NLP, Recommend System, Word2Vec, k-NN Algorithm",
+      "role": "메소드 개발",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2024"
+        },
+        {
+          "label": "요약",
+          "value": "AWS 채용 관련 공고 분석 및 채용 공고 추천 모델 개발"
+        },
+        {
+          "label": "태그",
+          "value": "Crawler, NLP, Recommend System, Word2Vec, k-NN Algorithm"
+        },
+        {
+          "label": "역할",
+          "value": "메소드 개발"
+        }
+      ],
+      "parent_url": "/portfolio/projects/personal/",
+      "parent_title": "개인 프로젝트",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/AWS 채용공고 분석 및 추천 모델 1ef25c5d982c80838e4fcce45d4e7df5.md"
+    },
+    {
+      "title": "혐오성 댓글 분류기",
+      "id": "1ef25c5d982c810aa7f2e9f788e5ff8d",
+      "url": "/portfolio/projects/1ef25c5d982c810aa7f2e9f788e5ff8d/",
+      "group": "personal",
+      "category": "개인 프로젝트",
+      "section": "projects",
+      "year": "2023",
+      "excerpt": "Kobert fine tuning으로 혐오성 댓글 분류하는 프로젝트",
+      "tags_text": "Data Augmentation, Fine tuning, NLP",
+      "role": "메소드 개발",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2023"
+        },
+        {
+          "label": "요약",
+          "value": "Kobert fine tuning으로 혐오성 댓글 분류하는 프로젝트"
+        },
+        {
+          "label": "태그",
+          "value": "Data Augmentation, Fine tuning, NLP"
+        },
+        {
+          "label": "역할",
+          "value": "메소드 개발"
+        }
+      ],
+      "parent_url": "/portfolio/projects/personal/",
+      "parent_title": "개인 프로젝트",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/혐오성 댓글 분류기 1ef25c5d982c810aa7f2e9f788e5ff8d.md"
+    },
+    {
+      "title": "k-코어 기반 그래프 증강 기법",
+      "id": "1ef25c5d982c814d9549e81bf3ea5435",
+      "url": "/portfolio/research/1ef25c5d982c814d9549e81bf3ea5435/",
+      "group": "research",
+      "category": "연구·논문",
+      "section": "research",
+      "year": "2023",
+      "excerpt": "GNN 모델 성능 향상을 위한 그래프 증강 기법 연구",
+      "tags_text": "Data Augmentation, Graph, Graph Nerual Network (GNN), k-core",
+      "role": "1저자",
+      "properties": [
+        {
+          "label": "일자",
+          "value": "2023"
+        },
+        {
+          "label": "요약",
+          "value": "GNN 모델 성능 향상을 위한 그래프 증강 기법 연구"
+        },
+        {
+          "label": "태그",
+          "value": "Data Augmentation, Graph, Graph Nerual Network (GNN), k-core"
+        },
+        {
+          "label": "역할",
+          "value": "1저자"
+        },
+        {
+          "label": "종류",
+          "value": "국내학회 KCS 2023 발표"
+        }
+      ],
+      "parent_url": "/portfolio/research/",
+      "parent_title": "연구·논문",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/k-코어 기반 그래프 증강 기법 1ef25c5d982c814d9549e81bf3ea5435.md"
+    },
+    {
+      "title": "준법팀 Agent",
+      "id": "38925c5d982c801689b5fb078fb33ae8",
+      "url": "/portfolio/projects/38925c5d982c801689b5fb078fb33ae8/",
+      "group": "shinhan",
+      "category": "신한 금융권 AX",
+      "section": "projects",
+      "year": "",
+      "excerpt": "",
+      "tags_text": "",
+      "role": "",
+      "properties": [],
+      "parent_url": "/portfolio/projects/33625c5d982c806595c9e0ad316aba2c/",
+      "parent_title": "신한 금융 지주 AX (M365)",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/준법팀 Agent 38925c5d982c801689b5fb078fb33ae8.md"
+    },
+    {
+      "title": "재무팀 Agent",
+      "id": "38925c5d982c805c9d6dde8c5219fb80",
+      "url": "/portfolio/projects/38925c5d982c805c9d6dde8c5219fb80/",
+      "group": "shinhan",
+      "category": "신한 금융권 AX",
+      "section": "projects",
+      "year": "",
+      "excerpt": "",
+      "tags_text": "",
+      "role": "",
+      "properties": [],
+      "parent_url": "/portfolio/projects/33625c5d982c806595c9e0ad316aba2c/",
+      "parent_title": "신한 금융 지주 AX (M365)",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/재무팀 Agent 38925c5d982c805c9d6dde8c5219fb80.md"
+    },
+    {
+      "title": "이사회 사무국 agent",
+      "id": "38925c5d982c806cb23bd79a2372d929",
+      "url": "/portfolio/projects/38925c5d982c806cb23bd79a2372d929/",
+      "group": "shinhan",
+      "category": "신한 금융권 AX",
+      "section": "projects",
+      "year": "",
+      "excerpt": "",
+      "tags_text": "",
+      "role": "",
+      "properties": [],
+      "parent_url": "/portfolio/projects/33625c5d982c806595c9e0ad316aba2c/",
+      "parent_title": "신한 금융 지주 AX (M365)",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/이사회 사무국 agent 38925c5d982c806cb23bd79a2372d929.md"
+    },
+    {
+      "title": "내부회계팀 Agent",
+      "id": "38925c5d982c8096bc7de42bca3f829e",
+      "url": "/portfolio/projects/38925c5d982c8096bc7de42bca3f829e/",
+      "group": "shinhan",
+      "category": "신한 금융권 AX",
+      "section": "projects",
+      "year": "",
+      "excerpt": "",
+      "tags_text": "",
+      "role": "",
+      "properties": [],
+      "parent_url": "/portfolio/projects/33625c5d982c806595c9e0ad316aba2c/",
+      "parent_title": "신한 금융 지주 AX (M365)",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/내부회계팀 Agent 38925c5d982c8096bc7de42bca3f829e.md"
+    },
+    {
+      "title": "감사팀 Agent",
+      "id": "38925c5d982c808ab13ad2d4a35ec450",
+      "url": "/portfolio/projects/38925c5d982c808ab13ad2d4a35ec450/",
+      "group": "shinhan",
+      "category": "신한 금융권 AX",
+      "section": "projects",
+      "year": "",
+      "excerpt": "",
+      "tags_text": "",
+      "role": "",
+      "properties": [],
+      "parent_url": "/portfolio/projects/33625c5d982c806595c9e0ad316aba2c/",
+      "parent_title": "신한 금융 지주 AX (M365)",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/감사팀 Agent 38925c5d982c808ab13ad2d4a35ec450.md"
+    }
+  ],
+  "groups": [
+    {
+      "id": "research",
+      "title": "연구·논문",
+      "url": "/portfolio/research/",
+      "description": "GNN, 시계열, LLM과 RAG 연구",
+      "count": 12,
+      "entries": [
+        {
+          "title": "온프레미스 환경 기반 MLOps 파이프라인을 활용한 아파트 시세 예측 및 자동화",
+          "id": "28d25c5d982c806ab85bf8853d989c4a",
+          "url": "/portfolio/research/28d25c5d982c806ab85bf8853d989c4a/",
+          "group": "research",
+          "category": "연구·논문",
+          "section": "research",
+          "year": "2025",
+          "excerpt": "MLOps",
+          "tags_text": "MLOps",
+          "role": "1저자",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2025"
+            },
+            {
+              "label": "요약",
+              "value": "MLOps"
+            },
+            {
+              "label": "태그",
+              "value": "MLOps"
+            },
+            {
+              "label": "역할",
+              "value": "1저자"
+            },
+            {
+              "label": "종류",
+              "value": "한국통신학회 2025 추계"
+            }
+          ],
+          "parent_url": "/portfolio/research/",
+          "parent_title": "연구·논문",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/온프레미스 환경 기반 MLOps 파이프라인을 활용한 아파트 시세 예측 및 자동화 28d25c5d982c806ab85bf8853d989c4a.md"
+        },
+        {
+          "title": "산업용 회전체 예지보전을 위한 VAE기반 이상 탐지 및 분류 모델",
+          "id": "28d25c5d982c804b8efce44e4b239398",
+          "url": "/portfolio/research/28d25c5d982c804b8efce44e4b239398/",
+          "group": "research",
+          "category": "연구·논문",
+          "section": "research",
+          "year": "2025",
+          "excerpt": "Data Science, 예지보전",
+          "tags_text": "AutoEncoder (AE), PDM, Time Series",
+          "role": "1저자",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2025"
+            },
+            {
+              "label": "요약",
+              "value": "Data Science, 예지보전"
+            },
+            {
+              "label": "태그",
+              "value": "AutoEncoder (AE), PDM, Time Series"
+            },
+            {
+              "label": "역할",
+              "value": "1저자"
+            },
+            {
+              "label": "종류",
+              "value": "한국통신학회 2025 추계"
+            }
+          ],
+          "parent_url": "/portfolio/research/",
+          "parent_title": "연구·논문",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/산업용 회전체 예지보전을 위한 VAE기반 이상 탐지 및 분류 모델 28d25c5d982c804b8efce44e4b239398.md"
+        },
+        {
+          "title": "부동산 가격 정밀 예측을 위한 후처리 어댑터 연구",
+          "id": "28d25c5d982c80a3870fc81fa3b077fd",
+          "url": "/portfolio/research/28d25c5d982c80a3870fc81fa3b077fd/",
+          "group": "research",
+          "category": "연구·논문",
+          "section": "research",
+          "year": "2025",
+          "excerpt": "Data Science",
+          "tags_text": "Time Series",
+          "role": "1저자",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2025"
+            },
+            {
+              "label": "요약",
+              "value": "Data Science"
+            },
+            {
+              "label": "태그",
+              "value": "Time Series"
+            },
+            {
+              "label": "역할",
+              "value": "1저자"
+            },
+            {
+              "label": "종류",
+              "value": "한국통신학회 2025 추계"
+            }
+          ],
+          "parent_url": "/portfolio/research/",
+          "parent_title": "연구·논문",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/부동산 가격 정밀 예측을 위한 후처리 어댑터 연구 28d25c5d982c80a3870fc81fa3b077fd.md"
+        },
+        {
+          "title": "다국어 SQL 쿼리 생성을 위한 이중 혼합 접근법",
+          "id": "1ef25c5d982c81f58905f17dd2ec7f66",
+          "url": "/portfolio/research/1ef25c5d982c81f58905f17dd2ec7f66/",
+          "group": "research",
+          "category": "연구·논문",
+          "section": "research",
+          "year": "2025",
+          "excerpt": "다국어 SQL 쿼리 생성을 위한 CoT기법 연구",
+          "tags_text": "Chain-of-Thought(CoT), Large Language Models(LLMs), SQL",
+          "role": "2저자",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2025"
+            },
+            {
+              "label": "요약",
+              "value": "다국어 SQL 쿼리 생성을 위한 CoT기법 연구"
+            },
+            {
+              "label": "태그",
+              "value": "Chain-of-Thought(CoT), Large Language Models(LLMs), SQL"
+            },
+            {
+              "label": "역할",
+              "value": "2저자"
+            },
+            {
+              "label": "종류",
+              "value": "KCSE 2025 발표"
+            }
+          ],
+          "parent_url": "/portfolio/research/",
+          "parent_title": "연구·논문",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/다국어 SQL 쿼리 생성을 위한 이중 혼합 접근법 1ef25c5d982c81f58905f17dd2ec7f66.md"
+        },
+        {
+          "title": "NoDAM: Novel Data Augmentation Method for More Accurate Imputation",
+          "id": "1ef25c5d982c8160af9ee1f1fcecadd3",
+          "url": "/portfolio/research/1ef25c5d982c8160af9ee1f1fcecadd3/",
+          "group": "research",
+          "category": "연구·논문",
+          "section": "research",
+          "year": "2025",
+          "excerpt": "Data Augmentation을 통한 Time-Series Imputation 성능 향상 연구",
+          "tags_text": "Data Augmentation, Feature Propagation, Graph, Time Series, Time Series Imputation",
+          "role": "1저자",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2025"
+            },
+            {
+              "label": "요약",
+              "value": "Data Augmentation을 통한 Time-Series Imputation 성능 향상 연구"
+            },
+            {
+              "label": "태그",
+              "value": "Data Augmentation, Feature Propagation, Graph, Time Series, Time Series Imputation"
+            },
+            {
+              "label": "역할",
+              "value": "1저자"
+            },
+            {
+              "label": "종류",
+              "value": "2025 정보통신학회 발표"
+            }
+          ],
+          "parent_url": "/portfolio/research/",
+          "parent_title": "연구·논문",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/NoDAM Novel Data Augmentation Method for More Accu 1ef25c5d982c8160af9ee1f1fcecadd3.md"
+        },
+        {
+          "title": "LLM을 활용한 STT 문맥 기반 할루시네이션 감소 연구",
+          "id": "28d25c5d982c805e8941cd04b2e24d32",
+          "url": "/portfolio/research/28d25c5d982c805e8941cd04b2e24d32/",
+          "group": "research",
+          "category": "연구·논문",
+          "section": "research",
+          "year": "2025",
+          "excerpt": "LLM",
+          "tags_text": "Large Language Models(LLMs), NLP",
+          "role": "1저자",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2025"
+            },
+            {
+              "label": "요약",
+              "value": "LLM"
+            },
+            {
+              "label": "태그",
+              "value": "Large Language Models(LLMs), NLP"
+            },
+            {
+              "label": "역할",
+              "value": "1저자"
+            },
+            {
+              "label": "종류",
+              "value": "한국통신학회 2025 추계"
+            }
+          ],
+          "parent_url": "/portfolio/research/",
+          "parent_title": "연구·논문",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/LLM을 활용한 STT 문맥 기반 할루시네이션 감소 연구 28d25c5d982c805e8941cd04b2e24d32.md"
+        },
+        {
+          "title": "Development of a Rotating Machinery Predictive Maintenance Deep Learning Model Using Vibration Spectrograms and Swin Transformer",
+          "id": "21d25c5d982c801d8019f20eb9ec373c",
+          "url": "/portfolio/research/21d25c5d982c801d8019f20eb9ec373c/",
+          "group": "research",
+          "category": "연구·논문",
+          "section": "research",
+          "year": "2025",
+          "excerpt": "진동 스펙트로그램과 Swin Transformer 모델을 활용한 회전체 예지보전 딥러닝 모델 개발",
+          "tags_text": "PDM",
+          "role": "1저자",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2025"
+            },
+            {
+              "label": "요약",
+              "value": "진동 스펙트로그램과 Swin Transformer 모델을 활용한 회전체 예지보전 딥러닝 모델 개발"
+            },
+            {
+              "label": "태그",
+              "value": "PDM"
+            },
+            {
+              "label": "역할",
+              "value": "1저자"
+            },
+            {
+              "label": "종류",
+              "value": "APJCRI 2025"
+            }
+          ],
+          "parent_url": "/portfolio/research/",
+          "parent_title": "연구·논문",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/Development of a Rotating Machinery Predictive Mai 21d25c5d982c801d8019f20eb9ec373c.md"
+        },
+        {
+          "title": "CHOP: Chunkwise Context-Preserving Framework for RAG on Multi Documents",
+          "id": "28d25c5d982c8079b388c1e8b25de4d0",
+          "url": "/portfolio/research/28d25c5d982c8079b388c1e8b25de4d0/",
+          "group": "research",
+          "category": "연구·논문",
+          "section": "research",
+          "year": "2025",
+          "excerpt": "RAG,LLM",
+          "tags_text": "Large Language Models(LLMs), NLP, RAG",
+          "role": "1저자",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2025"
+            },
+            {
+              "label": "요약",
+              "value": "RAG,LLM"
+            },
+            {
+              "label": "태그",
+              "value": "Large Language Models(LLMs), NLP, RAG"
+            },
+            {
+              "label": "역할",
+              "value": "1저자"
+            },
+            {
+              "label": "종류",
+              "value": "WSDM 2026 제출"
+            }
+          ],
+          "parent_url": "/portfolio/research/",
+          "parent_title": "연구·논문",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/CHOP Chunkwise Context-Preserving Framework for RA 28d25c5d982c8079b388c1e8b25de4d0.md"
+        },
+        {
+          "title": "T-FOREST: 상호 보완적 결측치 처리를 통한 부동산 시세의 시계열 예측 방법",
+          "id": "1ef25c5d982c80888c13e16fd49f4fc9",
+          "url": "/portfolio/research/1ef25c5d982c80888c13e16fd49f4fc9/",
+          "group": "research",
+          "category": "연구·논문",
+          "section": "research",
+          "year": "2024",
+          "excerpt": "결측치 비율이 높은 부동산 시계열 데이터 보간 방법 연구",
+          "tags_text": "Large Language Models(LLMs), Time Series, Time Series Imputation",
+          "role": "아이디어 제안, 메소드 개발",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2024"
+            },
+            {
+              "label": "요약",
+              "value": "결측치 비율이 높은 부동산 시계열 데이터 보간 방법 연구"
+            },
+            {
+              "label": "태그",
+              "value": "Large Language Models(LLMs), Time Series, Time Series Imputation"
+            },
+            {
+              "label": "역할",
+              "value": "아이디어 제안, 메소드 개발"
+            },
+            {
+              "label": "종류",
+              "value": "KDBC 2024 발표, 우수논문상 수상"
+            }
+          ],
+          "parent_url": "/portfolio/research/",
+          "parent_title": "연구·논문",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/T-FOREST 상호 보완적 결측치 처리를 통한 부동산 시세의 시계열 예측 방법 1ef25c5d982c80888c13e16fd49f4fc9.md"
+        },
+        {
+          "title": "Enhancing Heterophilic Graph Neural Network Performence through Label Propagation in K-Nearest Neighbor Graphs",
+          "id": "1ef25c5d982c817f8fedf33e08213563",
+          "url": "/portfolio/research/1ef25c5d982c817f8fedf33e08213563/",
+          "group": "research",
+          "category": "연구·논문",
+          "section": "research",
+          "year": "2024",
+          "excerpt": "Heterophilic graph에서 GNN모델의 성능 향상 연구",
+          "tags_text": "Graph, Graph AutoEncoder (GAE), Graph Nerual Network (GNN), Heterophilic graphs, Label Propagation",
+          "role": "1저자",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2024"
+            },
+            {
+              "label": "요약",
+              "value": "Heterophilic graph에서 GNN모델의 성능 향상 연구"
+            },
+            {
+              "label": "태그",
+              "value": "Graph, Graph AutoEncoder (GAE), Graph Nerual Network (GNN), Heterophilic graphs, Label Propagation"
+            },
+            {
+              "label": "역할",
+              "value": "1저자"
+            },
+            {
+              "label": "종류",
+              "value": "IEEE Bigcomp 2024 발표"
+            }
+          ],
+          "parent_url": "/portfolio/research/",
+          "parent_title": "연구·논문",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/Enhancing Heterophilic Graph Neural Network Perfor 1ef25c5d982c817f8fedf33e08213563.md"
+        },
+        {
+          "title": "Empowering GNNs in The Absence of Node Features Generating Label-Correlated Node Features using Cumulative Snapshots of Label Propagation",
+          "id": "1ef25c5d982c81f3a1b0dca7fd5209c7",
+          "url": "/portfolio/research/1ef25c5d982c81f3a1b0dca7fd5209c7/",
+          "group": "research",
+          "category": "연구·논문",
+          "section": "research",
+          "year": "2024",
+          "excerpt": "Node Feature가 존재하지 않을 때 Feature 데이터 생성 방법 연구",
+          "tags_text": "AutoEncoder (AE), Data Generation, Graph, Graph Nerual Network (GNN), Label Propagation",
+          "role": "1저자",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2024"
+            },
+            {
+              "label": "요약",
+              "value": "Node Feature가 존재하지 않을 때 Feature 데이터 생성 방법 연구"
+            },
+            {
+              "label": "태그",
+              "value": "AutoEncoder (AE), Data Generation, Graph, Graph Nerual Network (GNN), Label Propagation"
+            },
+            {
+              "label": "역할",
+              "value": "1저자"
+            },
+            {
+              "label": "종류",
+              "value": "석사 학위 논문"
+            }
+          ],
+          "parent_url": "/portfolio/research/",
+          "parent_title": "연구·논문",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/Empowering GNNs in The Absence of Node Features Ge 1ef25c5d982c81f3a1b0dca7fd5209c7.md"
+        },
+        {
+          "title": "k-코어 기반 그래프 증강 기법",
+          "id": "1ef25c5d982c814d9549e81bf3ea5435",
+          "url": "/portfolio/research/1ef25c5d982c814d9549e81bf3ea5435/",
+          "group": "research",
+          "category": "연구·논문",
+          "section": "research",
+          "year": "2023",
+          "excerpt": "GNN 모델 성능 향상을 위한 그래프 증강 기법 연구",
+          "tags_text": "Data Augmentation, Graph, Graph Nerual Network (GNN), k-core",
+          "role": "1저자",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2023"
+            },
+            {
+              "label": "요약",
+              "value": "GNN 모델 성능 향상을 위한 그래프 증강 기법 연구"
+            },
+            {
+              "label": "태그",
+              "value": "Data Augmentation, Graph, Graph Nerual Network (GNN), k-core"
+            },
+            {
+              "label": "역할",
+              "value": "1저자"
+            },
+            {
+              "label": "종류",
+              "value": "국내학회 KCS 2023 발표"
+            }
+          ],
+          "parent_url": "/portfolio/research/",
+          "parent_title": "연구·논문",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/k-코어 기반 그래프 증강 기법 1ef25c5d982c814d9549e81bf3ea5435.md"
+        }
+      ]
+    },
+    {
+      "id": "hdc",
+      "title": "HDC랩스 프로젝트",
+      "url": "/portfolio/projects/hdc/",
+      "description": "부동산 AI, 예지보전과 사내 Agent",
+      "count": 8,
+      "entries": [
+        {
+          "title": "HDC AX",
+          "id": "2e625c5d982c80ff80a2d077aa840207",
+          "url": "/portfolio/projects/2e625c5d982c80ff80a2d077aa840207/",
+          "group": "hdc",
+          "category": "HDC랩스 프로젝트",
+          "section": "projects",
+          "year": "2026",
+          "excerpt": "사내 업무 효율성 극대화를 위한 Agent개발",
+          "tags_text": "Large Language Models(LLMs), MCP, RAG, VectorDB",
+          "role": "기획 / 개발",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2026"
+            },
+            {
+              "label": "요약",
+              "value": "사내 업무 효율성 극대화를 위한 Agent개발"
+            },
+            {
+              "label": "태그",
+              "value": "Large Language Models(LLMs), MCP, RAG, VectorDB"
+            },
+            {
+              "label": "역할",
+              "value": "기획 / 개발"
+            }
+          ],
+          "parent_url": "/portfolio/projects/hdc/",
+          "parent_title": "HDC랩스 프로젝트",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/HDC AX 2e625c5d982c80ff80a2d077aa840207.md"
+        },
+        {
+          "title": "HR Agent",
+          "id": "25c25c5d982c80a7b00afa49fb5355bf",
+          "url": "/portfolio/projects/25c25c5d982c80a7b00afa49fb5355bf/",
+          "group": "hdc",
+          "category": "HDC랩스 프로젝트",
+          "section": "projects",
+          "year": "2025-2026",
+          "excerpt": "사내 규정 및 안내문을 빠르게 검색하거나, 프로젝트에 맞는 인재 추천해주는 agent개발",
+          "tags_text": "Agentic AI",
+          "role": "",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2025-2026"
+            },
+            {
+              "label": "요약",
+              "value": "사내 규정 및 안내문을 빠르게 검색하거나, 프로젝트에 맞는 인재 추천해주는 agent개발"
+            },
+            {
+              "label": "태그",
+              "value": "Agentic AI"
+            }
+          ],
+          "parent_url": "/portfolio/projects/hdc/",
+          "parent_title": "HDC랩스 프로젝트",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/HR Agent 25c25c5d982c80a7b00afa49fb5355bf.md"
+        },
+        {
+          "title": "예지보전(회전체 설비)",
+          "id": "21d25c5d982c80999f41c286bbdbe6d7",
+          "url": "/portfolio/projects/21d25c5d982c80999f41c286bbdbe6d7/",
+          "group": "hdc",
+          "category": "HDC랩스 프로젝트",
+          "section": "projects",
+          "year": "2025",
+          "excerpt": "진동 센서 데이터를 통해서 건물의 설비의 수명을 추정하는 인공지능",
+          "tags_text": "PDM, Time Series",
+          "role": "방법론 제안 및 개발",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2025"
+            },
+            {
+              "label": "요약",
+              "value": "진동 센서 데이터를 통해서 건물의 설비의 수명을 추정하는 인공지능"
+            },
+            {
+              "label": "태그",
+              "value": "PDM, Time Series"
+            },
+            {
+              "label": "역할",
+              "value": "방법론 제안 및 개발"
+            }
+          ],
+          "parent_url": "/portfolio/projects/hdc/",
+          "parent_title": "HDC랩스 프로젝트",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/예지보전(회전체 설비) 21d25c5d982c80999f41c286bbdbe6d7.md"
+        },
+        {
+          "title": "개인화 Agent",
+          "id": "1ef25c5d982c80ac8894cb242eaa1745",
+          "url": "/portfolio/projects/1ef25c5d982c80ac8894cb242eaa1745/",
+          "group": "hdc",
+          "category": "HDC랩스 프로젝트",
+          "section": "projects",
+          "year": "2025",
+          "excerpt": "개인의 파일을 업로드하면 벡터 디비에 업로드 후, 추후 유사한 파일과 내용 반환해서 파일 찾는 시간 단축하는 agent",
+          "tags_text": "Agentic AI, Large Language Models(LLMs), MCP, RAG, VectorDB",
+          "role": "방법론 제안, 개발",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2025"
+            },
+            {
+              "label": "요약",
+              "value": "개인의 파일을 업로드하면 벡터 디비에 업로드 후, 추후 유사한 파일과 내용 반환해서 파일 찾는 시간 단축하는 agent"
+            },
+            {
+              "label": "태그",
+              "value": "Agentic AI, Large Language Models(LLMs), MCP, RAG, VectorDB"
+            },
+            {
+              "label": "역할",
+              "value": "방법론 제안, 개발"
+            }
+          ],
+          "parent_url": "/portfolio/projects/hdc/",
+          "parent_title": "HDC랩스 프로젝트",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/개인화 Agent 1ef25c5d982c80ac8894cb242eaa1745.md"
+        },
+        {
+          "title": "REPS 부동산 Agent",
+          "id": "1ef25c5d982c80da99f9d7dd934a669e",
+          "url": "/portfolio/projects/1ef25c5d982c80da99f9d7dd934a669e/",
+          "group": "hdc",
+          "category": "HDC랩스 프로젝트",
+          "section": "projects",
+          "year": "2025",
+          "excerpt": "REPS 서비스의 다양한 메뉴를 자연어로 손쉽게 조회하고 시각화 해주는 Agent ",
+          "tags_text": "Agentic AI, HTML, Large Language Models(LLMs), MCP, RAG",
+          "role": "방법론 제안, 개발",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2025"
+            },
+            {
+              "label": "요약",
+              "value": "REPS 서비스의 다양한 메뉴를 자연어로 손쉽게 조회하고 시각화 해주는 Agent "
+            },
+            {
+              "label": "태그",
+              "value": "Agentic AI, HTML, Large Language Models(LLMs), MCP, RAG"
+            },
+            {
+              "label": "역할",
+              "value": "방법론 제안, 개발"
+            }
+          ],
+          "parent_url": "/portfolio/projects/hdc/",
+          "parent_title": "HDC랩스 프로젝트",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/REPS 부동산 Agent 1ef25c5d982c80da99f9d7dd934a669e.md"
+        },
+        {
+          "title": "Insite 챗봇",
+          "id": "2d825c5d982c80babee9e68f529b153e",
+          "url": "/portfolio/projects/2d825c5d982c80babee9e68f529b153e/",
+          "group": "hdc",
+          "category": "HDC랩스 프로젝트",
+          "section": "projects",
+          "year": "2025",
+          "excerpt": "건물관리 통합 플랫폼인 Insite의 규정과 메뉴얼을 사용자에게 안내 및 설명하는 RAG 챗봇",
+          "tags_text": "Large Language Models(LLMs), RAG, VLM, VectorDB",
+          "role": "VLM 파이프라인 개발",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2025"
+            },
+            {
+              "label": "요약",
+              "value": "건물관리 통합 플랫폼인 Insite의 규정과 메뉴얼을 사용자에게 안내 및 설명하는 RAG 챗봇"
+            },
+            {
+              "label": "태그",
+              "value": "Large Language Models(LLMs), RAG, VLM, VectorDB"
+            },
+            {
+              "label": "역할",
+              "value": "VLM 파이프라인 개발"
+            }
+          ],
+          "parent_url": "/portfolio/projects/hdc/",
+          "parent_title": "HDC랩스 프로젝트",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/Insite 챗봇 2d825c5d982c80babee9e68f529b153e.md"
+        },
+        {
+          "title": "부동산 AI 시세 예측",
+          "id": "1ef25c5d982c80d88ed1fbcfc8daeb4d",
+          "url": "/portfolio/projects/1ef25c5d982c80d88ed1fbcfc8daeb4d/",
+          "group": "hdc",
+          "category": "HDC랩스 프로젝트",
+          "section": "projects",
+          "year": "2024-2025",
+          "excerpt": "부동산 시세를 AI로 예측하는 서비스, MLflow를 사용하여 실행, 평가 자동화",
+          "tags_text": "Time Series, Time Series Imputation, 부동산",
+          "role": "개발",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2024-2025"
+            },
+            {
+              "label": "요약",
+              "value": "부동산 시세를 AI로 예측하는 서비스, MLflow를 사용하여 실행, 평가 자동화"
+            },
+            {
+              "label": "태그",
+              "value": "Time Series, Time Series Imputation, 부동산"
+            },
+            {
+              "label": "역할",
+              "value": "개발"
+            }
+          ],
+          "parent_url": "/portfolio/projects/hdc/",
+          "parent_title": "HDC랩스 프로젝트",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/부동산 AI 시세 예측 1ef25c5d982c80d88ed1fbcfc8daeb4d.md"
+        },
+        {
+          "title": "LLM Agentic 부동산 챗봇",
+          "id": "1ef25c5d982c80499049dee7fb938bbe",
+          "url": "/portfolio/projects/1ef25c5d982c80499049dee7fb938bbe/",
+          "group": "hdc",
+          "category": "HDC랩스 프로젝트",
+          "section": "projects",
+          "year": "2024-2025",
+          "excerpt": "원하는 조건의 매물 추천 및 시세 조회 등 부동산 어플로 할 수 있는 모든 것을 채팅으로 간편하게 하는 프로젝트",
+          "tags_text": "Agentic AI, Large Language Models(LLMs), RAG, Recommend System, VectorDB, 부동산",
+          "role": "방법론 제안 및 개발",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2024-2025"
+            },
+            {
+              "label": "요약",
+              "value": "원하는 조건의 매물 추천 및 시세 조회 등 부동산 어플로 할 수 있는 모든 것을 채팅으로 간편하게 하는 프로젝트"
+            },
+            {
+              "label": "태그",
+              "value": "Agentic AI, Large Language Models(LLMs), RAG, Recommend System, VectorDB, 부동산"
+            },
+            {
+              "label": "역할",
+              "value": "방법론 제안 및 개발"
+            }
+          ],
+          "parent_url": "/portfolio/projects/hdc/",
+          "parent_title": "HDC랩스 프로젝트",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/LLM Agentic 부동산 챗봇 1ef25c5d982c80499049dee7fb938bbe.md"
+        }
+      ]
+    },
+    {
+      "id": "shinhan",
+      "title": "신한 금융권 AX",
+      "url": "/portfolio/projects/shinhan/",
+      "description": "금융 업무를 지원하는 AI Agent",
+      "count": 8,
+      "entries": [
+        {
+          "title": "신한캐피탈 Vertical AI Agent",
+          "id": "3e425c5d982c809ba630d40b33d334d3",
+          "url": "/portfolio/projects/3e425c5d982c809ba630d40b33d334d3/",
+          "group": "shinhan",
+          "category": "신한 금융권 AX",
+          "section": "projects",
+          "year": "2026",
+          "excerpt": "",
+          "tags_text": "",
+          "role": "",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2026"
+            }
+          ],
+          "parent_url": "/portfolio/projects/shinhan/",
+          "parent_title": "신한 금융권 AX",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한캐피탈 Vertical AI Agent 3e425c5d982c809ba630d40b33d334d3.md"
+        },
+        {
+          "title": "신한 금융 지주 Redteam Agent",
+          "id": "3ae25c5d982c80bb989dc7d933b83c9c",
+          "url": "/portfolio/projects/3ae25c5d982c80bb989dc7d933b83c9c/",
+          "group": "shinhan",
+          "category": "신한 금융권 AX",
+          "section": "projects",
+          "year": "2026",
+          "excerpt": "경영진 Agent",
+          "tags_text": "",
+          "role": "",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2026"
+            },
+            {
+              "label": "요약",
+              "value": "경영진 Agent"
+            }
+          ],
+          "parent_url": "/portfolio/projects/shinhan/",
+          "parent_title": "신한 금융권 AX",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 Redteam Agent 3ae25c5d982c80bb989dc7d933b83c9c.md"
+        },
+        {
+          "title": "신한 금융 지주 AX (M365)",
+          "id": "33625c5d982c806595c9e0ad316aba2c",
+          "url": "/portfolio/projects/33625c5d982c806595c9e0ad316aba2c/",
+          "group": "shinhan",
+          "category": "신한 금융권 AX",
+          "section": "projects",
+          "year": "2026",
+          "excerpt": "MS365 Copliot studio를 활용한 업무 효율성 강화 AX",
+          "tags_text": "AX, Agentic AI, Large Language Models(LLMs)",
+          "role": "AI Engineer, RM(Relationship Manager)",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2026"
+            },
+            {
+              "label": "요약",
+              "value": "MS365 Copliot studio를 활용한 업무 효율성 강화 AX"
+            },
+            {
+              "label": "태그",
+              "value": "AX, Agentic AI, Large Language Models(LLMs)"
+            },
+            {
+              "label": "역할",
+              "value": "AI Engineer, RM(Relationship Manager)"
+            }
+          ],
+          "parent_url": "/portfolio/projects/shinhan/",
+          "parent_title": "신한 금융권 AX",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365) 33625c5d982c806595c9e0ad316aba2c.md"
+        },
+        {
+          "title": "준법팀 Agent",
+          "id": "38925c5d982c801689b5fb078fb33ae8",
+          "url": "/portfolio/projects/38925c5d982c801689b5fb078fb33ae8/",
+          "group": "shinhan",
+          "category": "신한 금융권 AX",
+          "section": "projects",
+          "year": "",
+          "excerpt": "",
+          "tags_text": "",
+          "role": "",
+          "properties": [],
+          "parent_url": "/portfolio/projects/33625c5d982c806595c9e0ad316aba2c/",
+          "parent_title": "신한 금융 지주 AX (M365)",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/준법팀 Agent 38925c5d982c801689b5fb078fb33ae8.md"
+        },
+        {
+          "title": "재무팀 Agent",
+          "id": "38925c5d982c805c9d6dde8c5219fb80",
+          "url": "/portfolio/projects/38925c5d982c805c9d6dde8c5219fb80/",
+          "group": "shinhan",
+          "category": "신한 금융권 AX",
+          "section": "projects",
+          "year": "",
+          "excerpt": "",
+          "tags_text": "",
+          "role": "",
+          "properties": [],
+          "parent_url": "/portfolio/projects/33625c5d982c806595c9e0ad316aba2c/",
+          "parent_title": "신한 금융 지주 AX (M365)",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/재무팀 Agent 38925c5d982c805c9d6dde8c5219fb80.md"
+        },
+        {
+          "title": "이사회 사무국 agent",
+          "id": "38925c5d982c806cb23bd79a2372d929",
+          "url": "/portfolio/projects/38925c5d982c806cb23bd79a2372d929/",
+          "group": "shinhan",
+          "category": "신한 금융권 AX",
+          "section": "projects",
+          "year": "",
+          "excerpt": "",
+          "tags_text": "",
+          "role": "",
+          "properties": [],
+          "parent_url": "/portfolio/projects/33625c5d982c806595c9e0ad316aba2c/",
+          "parent_title": "신한 금융 지주 AX (M365)",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/이사회 사무국 agent 38925c5d982c806cb23bd79a2372d929.md"
+        },
+        {
+          "title": "내부회계팀 Agent",
+          "id": "38925c5d982c8096bc7de42bca3f829e",
+          "url": "/portfolio/projects/38925c5d982c8096bc7de42bca3f829e/",
+          "group": "shinhan",
+          "category": "신한 금융권 AX",
+          "section": "projects",
+          "year": "",
+          "excerpt": "",
+          "tags_text": "",
+          "role": "",
+          "properties": [],
+          "parent_url": "/portfolio/projects/33625c5d982c806595c9e0ad316aba2c/",
+          "parent_title": "신한 금융 지주 AX (M365)",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/내부회계팀 Agent 38925c5d982c8096bc7de42bca3f829e.md"
+        },
+        {
+          "title": "감사팀 Agent",
+          "id": "38925c5d982c808ab13ad2d4a35ec450",
+          "url": "/portfolio/projects/38925c5d982c808ab13ad2d4a35ec450/",
+          "group": "shinhan",
+          "category": "신한 금융권 AX",
+          "section": "projects",
+          "year": "",
+          "excerpt": "",
+          "tags_text": "",
+          "role": "",
+          "properties": [],
+          "parent_url": "/portfolio/projects/33625c5d982c806595c9e0ad316aba2c/",
+          "parent_title": "신한 금융 지주 AX (M365)",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/감사팀 Agent 38925c5d982c808ab13ad2d4a35ec450.md"
+        }
+      ]
+    },
+    {
+      "id": "personal",
+      "title": "개인 프로젝트",
+      "url": "/portfolio/projects/personal/",
+      "description": "직접 기획하고 개발한 서비스와 실험",
+      "count": 5,
+      "entries": [
+        {
+          "title": "주식분석에이전트",
+          "id": "3b225c5d982c8071978fd180613bd4d0",
+          "url": "/portfolio/projects/3b225c5d982c8071978fd180613bd4d0/",
+          "group": "personal",
+          "category": "개인 프로젝트",
+          "section": "projects",
+          "year": "2026",
+          "excerpt": "지정한 주식에 대해 daily브리핑, 급등락하는 주식에 대한 원인분석, 그리고 왜 오르고 내렸는지 거시/미시 경제적 분석을 통해 답을 해주는 에이전트",
+          "tags_text": "",
+          "role": "",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2026"
+            },
+            {
+              "label": "요약",
+              "value": "지정한 주식에 대해 daily브리핑, 급등락하는 주식에 대한 원인분석, 그리고 왜 오르고 내렸는지 거시/미시 경제적 분석을 통해 답을 해주는 에이전트"
+            }
+          ],
+          "parent_url": "/portfolio/projects/personal/",
+          "parent_title": "개인 프로젝트",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/주식분석에이전트 3b225c5d982c8071978fd180613bd4d0.md"
+        },
+        {
+          "title": "RAG 성능 개선을 위한 Parser 자동 추천 시스템",
+          "id": "35125c5d982c807b9fd0c11ddb42e458",
+          "url": "/portfolio/projects/35125c5d982c807b9fd0c11ddb42e458/",
+          "group": "personal",
+          "category": "개인 프로젝트",
+          "section": "projects",
+          "year": "2026",
+          "excerpt": "RAG 성능 개선을 위한 Parser 자동 추천 시스템",
+          "tags_text": "Data Augmentation, Large Language Models(LLMs), RAG, VLM",
+          "role": "",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2026"
+            },
+            {
+              "label": "요약",
+              "value": "RAG 성능 개선을 위한 Parser 자동 추천 시스템"
+            },
+            {
+              "label": "태그",
+              "value": "Data Augmentation, Large Language Models(LLMs), RAG, VLM"
+            }
+          ],
+          "parent_url": "/portfolio/projects/personal/",
+          "parent_title": "개인 프로젝트",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/RAG 성능 개선을 위한 Parser 자동 추천 시스템 35125c5d982c807b9fd0c11ddb42e458.md"
+        },
+        {
+          "title": "JOB Agent",
+          "id": "35525c5d982c81ecb5bbed31c8bef741",
+          "url": "/portfolio/projects/35525c5d982c81ecb5bbed31c8bef741/",
+          "group": "personal",
+          "category": "개인 프로젝트",
+          "section": "projects",
+          "year": "2026",
+          "excerpt": "RAG 성능 개선을 위한 Parser 자동 추천 시스템",
+          "tags_text": "Data Augmentation, Large Language Models(LLMs), RAG",
+          "role": "",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2026"
+            },
+            {
+              "label": "요약",
+              "value": "RAG 성능 개선을 위한 Parser 자동 추천 시스템"
+            },
+            {
+              "label": "태그",
+              "value": "Data Augmentation, Large Language Models(LLMs), RAG"
+            }
+          ],
+          "parent_url": "/portfolio/projects/personal/",
+          "parent_title": "개인 프로젝트",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/JOB Agent 35525c5d982c81ecb5bbed31c8bef741.md"
+        },
+        {
+          "title": "AWS 채용공고 분석 및 추천 모델",
+          "id": "1ef25c5d982c80838e4fcce45d4e7df5",
+          "url": "/portfolio/projects/1ef25c5d982c80838e4fcce45d4e7df5/",
+          "group": "personal",
+          "category": "개인 프로젝트",
+          "section": "projects",
+          "year": "2024",
+          "excerpt": "AWS 채용 관련 공고 분석 및 채용 공고 추천 모델 개발",
+          "tags_text": "Crawler, NLP, Recommend System, Word2Vec, k-NN Algorithm",
+          "role": "메소드 개발",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2024"
+            },
+            {
+              "label": "요약",
+              "value": "AWS 채용 관련 공고 분석 및 채용 공고 추천 모델 개발"
+            },
+            {
+              "label": "태그",
+              "value": "Crawler, NLP, Recommend System, Word2Vec, k-NN Algorithm"
+            },
+            {
+              "label": "역할",
+              "value": "메소드 개발"
+            }
+          ],
+          "parent_url": "/portfolio/projects/personal/",
+          "parent_title": "개인 프로젝트",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/AWS 채용공고 분석 및 추천 모델 1ef25c5d982c80838e4fcce45d4e7df5.md"
+        },
+        {
+          "title": "혐오성 댓글 분류기",
+          "id": "1ef25c5d982c810aa7f2e9f788e5ff8d",
+          "url": "/portfolio/projects/1ef25c5d982c810aa7f2e9f788e5ff8d/",
+          "group": "personal",
+          "category": "개인 프로젝트",
+          "section": "projects",
+          "year": "2023",
+          "excerpt": "Kobert fine tuning으로 혐오성 댓글 분류하는 프로젝트",
+          "tags_text": "Data Augmentation, Fine tuning, NLP",
+          "role": "메소드 개발",
+          "properties": [
+            {
+              "label": "일자",
+              "value": "2023"
+            },
+            {
+              "label": "요약",
+              "value": "Kobert fine tuning으로 혐오성 댓글 분류하는 프로젝트"
+            },
+            {
+              "label": "태그",
+              "value": "Data Augmentation, Fine tuning, NLP"
+            },
+            {
+              "label": "역할",
+              "value": "메소드 개발"
+            }
+          ],
+          "parent_url": "/portfolio/projects/personal/",
+          "parent_title": "개인 프로젝트",
+          "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/혐오성 댓글 분류기 1ef25c5d982c810aa7f2e9f788e5ff8d.md"
+        }
+      ]
+    }
+  ],
+  "attachments": [
+    {
+      "name": "WSDM2026_CHOP.pdf",
+      "url": "/assets/notion/974eabc474f4149c75ef.pdf",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/CHOP Chunkwise Context-Preserving Framework for RA/WSDM2026_CHOP.pdf",
+      "size": 1106589,
+      "sha256": "8508a5dc270fa5f1daf20d7a951a360d1e7703fa89ac4bdbbdfa1ca3f79cbd6f",
+      "type": "pdf"
+    },
+    {
+      "name": "일반투고-박현석.docx",
+      "url": "/assets/notion/b67e49abee8376a65b26.docx",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/Development of a Rotating Machinery Predictive Mai/일반투고-박현석.docx",
+      "size": 2884933,
+      "sha256": "e526dc31870ace1f065c8e6296f0a8aef1cac7fdaa6f5e2d45c4b6f51ee91660",
+      "type": "docx"
+    },
+    {
+      "name": "Empowering_GNNs_in_The_Absence_of_Node_Features_Generating_Label-Correlated_Node_Features_using_Cumulative_Snapshots_of_Label_Propagation(석사_학위_논문).pdf",
+      "url": "/assets/notion/f4b507403cf958e921bb.pdf",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/Empowering GNNs in The Absence of Node Features Ge/Empowering_GNNs_in_The_Absence_of_Node_Features_Generating_Label-Correlated_Node_Features_using_Cumulative_Snapshots_of_Label_Propagation(석사_학위_논문).pdf",
+      "size": 2372430,
+      "sha256": "489d16cbcdbd662caf8c5bdb5939a393dc1ee866832ba88513957781277f2cc3",
+      "type": "pdf"
+    },
+    {
+      "name": "Enhancing_Heterophilic_Graph_Neural_Network.pdf",
+      "url": "/assets/notion/1ce6ce70b8df81b42c63.pdf",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/Enhancing Heterophilic Graph Neural Network Perfor/Enhancing_Heterophilic_Graph_Neural_Network.pdf",
+      "size": 799886,
+      "sha256": "6e1b190bec461ae458c0e0f61dd5a8d41c0c1c11fb377a87f2a6cf6204bc429f",
+      "type": "pdf"
+    },
+    {
+      "name": "k-코어_기반_그래프_증강_기법(KSC2023_발표완료).pdf",
+      "url": "/assets/notion/e4fa479782c66c8d36e7.pdf",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/k-코어 기반 그래프 증강 기법/k-코어_기반_그래프_증강_기법(KSC2023_발표완료).pdf",
+      "size": 379896,
+      "sha256": "368996640221cb884a8e76aaa7756878e30a7e851c9367f06e3a0d297273ce30",
+      "type": "pdf"
+    },
+    {
+      "name": "LLM을_활용한_STT_문맥_기반_할루시네이션_감소_연구.doc",
+      "url": "/assets/notion/8f01c20bf9cb17fa6162.doc",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/LLM을 활용한 STT 문맥 기반 할루시네이션 감소 연구/LLM을_활용한_STT_문맥_기반_할루시네이션_감소_연구.doc",
+      "size": 78848,
+      "sha256": "c3e595a93cebe0bbcbea6e2b9e71db6e27850a0061ba4f229d2df67e28f8db4f",
+      "type": "doc"
+    },
+    {
+      "name": "nodam_최종본.pdf",
+      "url": "/assets/notion/ded5885482e3de892d98.pdf",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/NoDAM Novel Data Augmentation Method for More Accu/nodam_최종본.pdf",
+      "size": 324204,
+      "sha256": "280ad8be31f9e06dc767edaf3bbcc13973d9bbc6510f95024c1f22a9f6ae9339",
+      "type": "pdf"
+    },
+    {
+      "name": "T_FOREST_최종_(1).pdf",
+      "url": "/assets/notion/07fcd096f1cf933a8b56.pdf",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/T-FOREST 상호 보완적 결측치 처리를 통한 부동산 시세의 시계열 예측 방법/T_FOREST_최종_(1).pdf",
+      "size": 418180,
+      "sha256": "dd7a003fc795fb061ca930a3609ad417f52582aa868620ae36c322499a459b78",
+      "type": "pdf"
+    },
+    {
+      "name": "다국어_SQL_질의_생성을_위한_이중_혼합_접근법.pdf",
+      "url": "/assets/notion/f981fcecba2582b348e1.pdf",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/다국어 SQL 쿼리 생성을 위한 이중 혼합 접근법/다국어_SQL_질의_생성을_위한_이중_혼합_접근법.pdf",
+      "size": 383568,
+      "sha256": "d07126274dc11bc01cf8bc789bf8dc070b0c546aa4eae84f67efe6f36635c839",
+      "type": "pdf"
+    },
+    {
+      "name": "어댑터_연구_최종.docx",
+      "url": "/assets/notion/59a1fbe46d01ec74c2c0.docx",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/부동산 가격 정밀 예측을 위한 후처리 어댑터 연구/어댑터_연구_최종.docx",
+      "size": 81504,
+      "sha256": "18543fc10f2e83bc7032488fdf0595bf81bc217d0d0189a66b918cfb76a78d38",
+      "type": "docx"
+    },
+    {
+      "name": "예지보전_연구_2_(1).docx",
+      "url": "/assets/notion/442dab623b2d8c40562e.docx",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/산업용 회전체 예지보전을 위한 VAE기반 이상 탐지 및 분류 모델/예지보전_연구_2_(1).docx",
+      "size": 88470,
+      "sha256": "8f142d50a396a555cc87207d1a3c5c7babff1488f315aafed91c20ccfb3c55eb",
+      "type": "docx"
+    },
+    {
+      "name": "온프레미스_환경_기반_MLOps_파이프라인을_활용한_아파트_시세_예측_및_자동화.docx",
+      "url": "/assets/notion/cf62f087bae4f1303ddf.docx",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/온프레미스 환경 기반 MLOps 파이프라인을 활용한 아파트 시세 예측 및 자동화/온프레미스_환경_기반_MLOps_파이프라인을_활용한_아파트_시세_예측_및_자동화.docx",
+      "size": 70798,
+      "sha256": "85edf006955c0c2781b5df14bcbf075ae4d66d823ff312bb0a66a4c76969506c",
+      "type": "docx"
+    },
+    {
+      "name": "ㅎㅎㅎ (1) 1ef25c5d982c803c8afefcb2deb51457.csv",
+      "url": "/assets/notion/c70eb74a424be5b4af2f.csv",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1) 1ef25c5d982c803c8afefcb2deb51457.csv",
+      "size": 1527,
+      "sha256": "41b01a313c496b8f7dee1c190019e8ae057ae18addcd900e854299a633648f84",
+      "type": "csv"
+    },
+    {
+      "name": "ㅎㅎㅎ (1) 1ef25c5d982c803c8afefcb2deb51457_all.csv",
+      "url": "/assets/notion/95080740d4889b4ed3d3.csv",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1) 1ef25c5d982c803c8afefcb2deb51457_all.csv",
+      "size": 1723,
+      "sha256": "cde78c49d0036664d6f9f7eff30b345bc02a63d79c9eb8dcbe8f401ab33f2326",
+      "type": "csv"
+    },
+    {
+      "name": "ㅎㅎㅎ (2) 33625c5d982c8091b2dcf05d6a630edf.csv",
+      "url": "/assets/notion/ce26edb584a94bb347e6.csv",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2) 33625c5d982c8091b2dcf05d6a630edf.csv",
+      "size": 277,
+      "sha256": "e288beb3a0392161ebf425efa506ec38f3e15cd726cfc4e871b8221957aaf20d",
+      "type": "csv"
+    },
+    {
+      "name": "ㅎㅎㅎ (2) 33625c5d982c8091b2dcf05d6a630edf_all.csv",
+      "url": "/assets/notion/c66c8c0bda8355a0c8f7.csv",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2) 33625c5d982c8091b2dcf05d6a630edf_all.csv",
+      "size": 344,
+      "sha256": "1d5e98bd7598153de4e6f136fb122ece0cba3af6150647cafba52ec975771b9a",
+      "type": "csv"
+    },
+    {
+      "name": "ㅎㅎㅎ (3) 35525c5d982c80d3a9ecdf9f8cd478dd.csv",
+      "url": "/assets/notion/4a191c5a72f4a39151e2.csv",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3) 35525c5d982c80d3a9ecdf9f8cd478dd.csv",
+      "size": 891,
+      "sha256": "b88a95660348d2615979ad5cc51c333d468127d660c44175ed394ae216ceec0f",
+      "type": "csv"
+    },
+    {
+      "name": "ㅎㅎㅎ (3) 35525c5d982c80d3a9ecdf9f8cd478dd_all.csv",
+      "url": "/assets/notion/ebb353e23360f7ea338b.csv",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3) 35525c5d982c80d3a9ecdf9f8cd478dd_all.csv",
+      "size": 957,
+      "sha256": "f0c79449ec18c6c8b0a0aaaa36b1a2ec9f7a1461f2097f9cb52235518b2e3ca0",
+      "type": "csv"
+    },
+    {
+      "name": "ㅎㅎㅎ 1ef25c5d982c802eba4ac35248f458f0.csv",
+      "url": "/assets/notion/fec177f36f54fc1a979e.csv",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ 1ef25c5d982c802eba4ac35248f458f0.csv",
+      "size": 2332,
+      "sha256": "18f7ed4140b1393540771874d081440266d8d5002757e3b0b6bfda913efd8eca",
+      "type": "csv"
+    },
+    {
+      "name": "ㅎㅎㅎ 1ef25c5d982c802eba4ac35248f458f0_all.csv",
+      "url": "/assets/notion/52e35f6245b693a3815d.csv",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ 1ef25c5d982c802eba4ac35248f458f0_all.csv",
+      "size": 2810,
+      "sha256": "b09ec9ad4310a0cecf9a7c3ba5126c1c98a7ad8944a5bd1a7cbe15851a71cdb1",
+      "type": "csv"
+    },
+    {
+      "name": "박현석_포트폴리오.pdf",
+      "url": "/assets/notion/b7c558621ed805a7bcf9.pdf",
+      "source": "박현석 (Park Hyun Seok)/박현석_포트폴리오.pdf",
+      "size": 3996701,
+      "sha256": "a09400ee04f821e5e524cca1c50a88094ad51aae3d4f13bc50f971f49989f9f7",
+      "type": "pdf"
+    }
+  ]
+}

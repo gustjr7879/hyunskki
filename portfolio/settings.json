@@ -1,0 +1,7 @@
+---
+layout: null
+permalink: /portfolio/settings.json
+sitemap: false
+---
+{% assign profile = site.pages | where: 'url', '/portfolio/' | first %}
+{"groups":{{ profile.portfolio_groups | jsonify }}}

@@ -1,0 +1,6 @@
+{% comment %}Keep legacy site.url asset links working without editing the original posts.{% endcomment %}
+{% assign legacy_assets = site.url | append: '/assets/' %}
+{% assign assets_root = '/assets/' | relative_url %}
+{% assign legacy_blog = site.url | append: '/blog/' %}
+{% assign blog_root = '/blog/' | relative_url %}
+{{ content | replace: legacy_assets, assets_root | replace: legacy_blog, blog_root }}

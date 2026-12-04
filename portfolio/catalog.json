@@ -1,0 +1,9 @@
+---
+layout: null
+permalink: /portfolio/catalog.json
+sitemap: false
+---
+[
+{% for item in site.pages %}{% if item.layout == 'portfolio-entry' %}{"path":{{ item.path | jsonify }},"title":{{ item.title | jsonify }}},{% endif %}{% endfor %}
+{"path":"portfolio/index.md","title":"소개 · 프로필"}
+]

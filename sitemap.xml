@@ -6,9 +6,17 @@ layout: null
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd"
         xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url><loc>{{ '/' | absolute_url }}</loc></url>
+    <url><loc>{{ '/portfolio/' | absolute_url }}</loc></url>
+    <url><loc>{{ '/blog/' | absolute_url }}</loc></url>
+    <url><loc>{{ '/projects/' | absolute_url }}</loc></url>
+    <url><loc>{{ '/portfolio/files/' | absolute_url }}</loc></url>
+    {% assign profile_page = site.pages | where: 'url', '/portfolio/' | first %}
+    {% for group in profile_page.portfolio_groups %}<url><loc>{{ group.url | absolute_url }}</loc></url>{% endfor %}
+    {% for entry in site.pages %}{% if entry.layout == 'portfolio-entry' %}<url><loc>{{ entry.url | absolute_url }}</loc></url>{% endif %}{% endfor %}
     {% for post in site.posts %}
     <url>
-        <loc>{{ site.url }}{{ post.url }}</loc>
+        <loc>{{ post.url | absolute_url }}</loc>
         {% if post.lastmod == null %}
         <lastmod>{{ post.date | date_to_xmlschema }}</lastmod>
         {% else %}

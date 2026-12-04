@@ -1,0 +1,6 @@
+﻿이름,일자,요약,태그
+주식분석에이전트,2026,"지정한 주식에 대해 daily브리핑, 급등락하는 주식에 대한 원인분석, 그리고 왜 오르고 내렸는지 거시/미시 경제적 분석을 통해 답을 해주는 에이전트",
+JOB Agent,2026,RAG 성능 개선을 위한 Parser 자동 추천 시스템,"Data Augmentation, Large Language Models(LLMs), RAG"
+RAG 성능 개선을 위한 Parser 자동 추천 시스템,2026,RAG 성능 개선을 위한 Parser 자동 추천 시스템,"Data Augmentation, Large Language Models(LLMs), RAG, VLM"
+혐오성 댓글 분류기,2023,Kobert fine tuning으로 혐오성 댓글 분류하는 프로젝트,"Data Augmentation, Fine tuning, NLP"
+AWS 채용공고 분석 및 추천 모델,2024,AWS 채용 관련 공고 분석 및 채용 공고 추천 모델 개발,"Crawler, NLP, Recommend System, Word2Vec, k-NN Algorithm"

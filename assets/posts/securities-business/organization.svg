@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="696" viewBox="0 0 840 696" role="img" aria-labelledby="title desc"><title id="title">증권사 기능별 예시 조직도</title><desc id="desc">증권사를 IB, 기관영업, S&amp;T, 리테일·WM, PI, 상품개발 기능으로 나눴다. 리서치, ICT, 결제, 자금, 리스크와 준법·감사 기능이 함께 일한다. 실제 조직과 보고선을 재현한 그림은 아니다.</desc><style>text{font-family:Pretendard,"Noto Sans KR","Malgun Gothic",sans-serif;fill:#19283a} .title{font-size:29px;font-weight:700;letter-spacing:-.7px}.sub{font-size:17px;fill:#62748a}.head{font-size:23px;font-weight:700}.body{font-size:18px}.label{font-size:17px;fill:#245ee9}.small{font-size:16px;fill:#62748a}.node{fill:#f3f7fe;stroke:#c6d8fc;stroke-width:1.5}.external{fill:#fff;stroke:#8999ae;stroke-dasharray:5 4;stroke-width:1.5}.support{fill:#fff;stroke:#d5deeb;stroke-width:1.5}.line{fill:none;stroke:#245ee9;stroke-width:2}.rule{fill:none;stroke:#d5deeb;stroke-width:1.5}</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#245ee9" /></marker><marker id="back" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#245ee9" /></marker></defs><rect width="840" height="696" fill="#fff" />
+<text x="24" y="40" class="title" text-anchor="start">증권사 업무를 나누어 보면</text>
+<text x="24" y="73" class="sub" text-anchor="start">설명용 예시 · 실제 부서명, 소속, 보고선과 다를 수 있습니다.</text>
+<rect x="300" y="109" width="240" height="64" rx="10" class="node" />
+<text x="420" y="149" class="head" text-anchor="middle">증권사</text>
+<path d="M420 173 V205 M85 205 H755" class="line" />
+<path d="M85 205 V238" class="line" />
+<rect x="24" y="238" width="122" height="145" rx="10" class="node" />
+<text x="85" y="273" class="body" text-anchor="middle">IB</text>
+<text x="85" y="315" class="small" text-anchor="middle">상장·조달</text>
+<text x="85" y="344" class="small" text-anchor="middle">M&amp;A·PF</text>
+<path d="M219 205 V238" class="line" />
+<rect x="158" y="238" width="122" height="145" rx="10" class="node" />
+<text x="219" y="273" class="body" text-anchor="middle">기관영업</text>
+<text x="219" y="315" class="small" text-anchor="middle">기관 고객</text>
+<text x="219" y="344" class="small" text-anchor="middle">매매·상품</text>
+<path d="M353 205 V238" class="line" />
+<rect x="292" y="238" width="122" height="145" rx="10" class="node" />
+<text x="353" y="273" class="body" text-anchor="middle">S&amp;T</text>
+<text x="353" y="315" class="small" text-anchor="middle">거래·발행</text>
+<text x="353" y="344" class="small" text-anchor="middle">헤지</text>
+<path d="M487 205 V238" class="line" />
+<rect x="426" y="238" width="122" height="145" rx="10" class="node" />
+<text x="487" y="273" class="body" text-anchor="middle">리테일·WM</text>
+<text x="487" y="315" class="small" text-anchor="middle">개인 고객</text>
+<text x="487" y="344" class="small" text-anchor="middle">중개·자산관리</text>
+<path d="M621 205 V238" class="line" />
+<rect x="560" y="238" width="122" height="145" rx="10" class="node" />
+<text x="621" y="273" class="body" text-anchor="middle">PI</text>
+<text x="621" y="315" class="small" text-anchor="middle">자기자본</text>
+<text x="621" y="344" class="small" text-anchor="middle">투자·회수</text>
+<path d="M755 205 V238" class="line" />
+<rect x="694" y="238" width="122" height="145" rx="10" class="node" />
+<text x="755" y="273" class="body" text-anchor="middle">상품개발</text>
+<text x="755" y="315" class="small" text-anchor="middle">상품 구성</text>
+<text x="755" y="344" class="small" text-anchor="middle">기획·공급</text>
+<text x="24" y="420" class="label" text-anchor="start">함께 거래를 완성하는 기능</text>
+<rect x="24" y="440" width="792" height="67" rx="10" class="support" />
+<text x="420" y="480" class="body" text-anchor="middle">리서치   ·   ICT / 디지털   ·   업무 / 결제   ·   자금 / 재무</text>
+<rect x="24" y="525" width="792" height="67" rx="10" class="support" />
+<text x="420" y="565" class="body" text-anchor="middle">리스크관리 / 심사   ·   준법 / 법무   ·   감사</text>
+<text x="24" y="632" class="small" text-anchor="start">상품개발은 여러 조직에 걸쳐 있을 수 있습니다.</text>
+<text x="24" y="660" class="small" text-anchor="start">지원·통제 기능은 별도 묶음으로 표시했으며, 조직의 독립성과 보고체계는 생략했습니다.</text>
+</svg>

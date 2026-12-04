@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="730" viewBox="0 0 840 730" role="img" aria-labelledby="title desc"><title id="title">ELS의 상품기획, S&amp;T, WM과 헤지 연결도</title><desc id="desc">상품기획과 S&amp;T가 조건을 협의하고 S&amp;T가 WM에 상품을 공급한다. WM은 고객에게 상품을 설명하고 청약을 받는다. S&amp;T는 별도로 헤지 시장에서 발행사의 시장 위험을 관리한다. 헤지가 고객의 원금을 보장하는 것은 아니다.</desc><style>text{font-family:Pretendard,"Noto Sans KR","Malgun Gothic",sans-serif;fill:#19283a} .title{font-size:29px;font-weight:700;letter-spacing:-.7px}.sub{font-size:17px;fill:#62748a}.head{font-size:23px;font-weight:700}.body{font-size:18px}.label{font-size:17px;fill:#245ee9}.small{font-size:16px;fill:#62748a}.node{fill:#f3f7fe;stroke:#c6d8fc;stroke-width:1.5}.external{fill:#fff;stroke:#8999ae;stroke-dasharray:5 4;stroke-width:1.5}.support{fill:#fff;stroke:#d5deeb;stroke-width:1.5}.line{fill:none;stroke:#245ee9;stroke-width:2}.rule{fill:none;stroke:#d5deeb;stroke-width:1.5}</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#245ee9" /></marker><marker id="back" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#245ee9" /></marker></defs><rect width="840" height="730" fill="#fff" />
+<text x="24" y="40" class="title" text-anchor="start">ELS: 상품 공급과 헤지는 다른 흐름</text>
+<text x="24" y="73" class="sub" text-anchor="start">같은 증권사가 발행·판매하는 경우의 협업을 단순화한 예시</text>
+<rect x="24" y="142" width="216" height="154" rx="10" class="node" />
+<text x="132" y="183" class="head" text-anchor="middle">상품기획</text>
+<text x="132" y="228" class="small" text-anchor="middle">고객 수요 · 상품 구성</text>
+<text x="132" y="258" class="small" text-anchor="middle">만기 · 상환 조건 검토</text>
+<rect x="312" y="142" width="216" height="154" rx="10" class="node" />
+<text x="420" y="183" class="head" text-anchor="middle">S&amp;T</text>
+<text x="420" y="228" class="small" text-anchor="middle">가격 · 발행 조건 검토</text>
+<text x="420" y="258" class="small" text-anchor="middle">발행 뒤 시장 위험 관리</text>
+<rect x="600" y="142" width="216" height="154" rx="10" class="node" />
+<text x="708" y="183" class="head" text-anchor="middle">WM / 판매 채널</text>
+<text x="708" y="228" class="small" text-anchor="middle">상품과 위험 설명</text>
+<text x="708" y="258" class="small" text-anchor="middle">MTS · 지점에서 청약</text>
+<path d="M250 203 H302" class="line" marker-end="url(#arrow)" marker-start="url(#back)" />
+<text x="276" y="127" class="label" text-anchor="middle">조건 협의</text>
+<path d="M538 203 H590" class="line" marker-end="url(#arrow)" />
+<text x="564" y="127" class="label" text-anchor="middle">상품 공급</text>
+<path d="M420 296 V388" class="line" marker-end="url(#arrow)" />
+<text x="435" y="349" class="label" text-anchor="start">헤지 거래</text>
+<rect x="312" y="398" width="216" height="103" rx="10" class="external" />
+<text x="420" y="441" class="body" text-anchor="middle">선물 · 옵션 등</text>
+<text x="420" y="472" class="small" text-anchor="middle">헤지 시장</text>
+<path d="M708 296 V388" class="line" marker-end="url(#arrow)" />
+<text x="723" y="349" class="label" text-anchor="start">설명 · 청약</text>
+<rect x="600" y="398" width="216" height="103" rx="10" class="external" />
+<text x="708" y="441" class="body" text-anchor="middle">개인 고객</text>
+<text x="708" y="472" class="small" text-anchor="middle">상품 조건에 따른 손익</text>
+<rect x="24" y="549" width="792" height="108" rx="10" class="support" />
+<text x="48" y="586" class="head" text-anchor="start">발행사의 헤지 ≠ 고객의 원금 보장</text>
+<text x="48" y="620" class="body" text-anchor="start">발행사 위험 관리와 투자자의 상환 조건·신용위험을 구분해야 합니다.</text>
+<text x="24" y="699" class="small" text-anchor="start">상품기획의 소속은 회사마다 다르며, 판매사와 발행사가 다른 경우도 있습니다.</text>
+</svg>

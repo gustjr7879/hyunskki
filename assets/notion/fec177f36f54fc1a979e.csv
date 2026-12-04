@@ -1,0 +1,15 @@
+﻿이름,일자,요약,태그
+"CHOP: Chunkwise Context-Preserving Framework
+for RAG on Multi Documents",2025,"RAG,LLM","Large Language Models(LLMs), NLP, RAG"
+LLM을 활용한 STT 문맥 기반 할루시네이션 감소 연구,2025,LLM,"Large Language Models(LLMs), NLP"
+" 다국어 SQL 쿼리 생성을 위한 이중 혼합 접근법",2025,다국어 SQL 쿼리 생성을 위한 CoT기법 연구,"Chain-of-Thought(CoT), Large Language Models(LLMs), SQL"
+산업용 회전체 예지보전을 위한 VAE기반 이상 탐지 및 분류 모델,2025,"Data Science, 예지보전","AutoEncoder (AE), PDM, Time Series"
+부동산 가격 정밀 예측을 위한 후처리 어댑터 연구,2025,Data Science,Time Series
+온프레미스 환경 기반 MLOps 파이프라인을 활용한 아파트 시세 예측 및 자동화,2025,MLOps,MLOps
+NoDAM: Novel Data Augmentation Method for More Accurate Imputation,2025,Data Augmentation을 통한 Time-Series Imputation 성능 향상 연구,"Data Augmentation, Feature Propagation, Graph, Time Series, Time Series Imputation"
+Development of a Rotating Machinery Predictive Maintenance Deep Learning Model Using Vibration Spectrograms and Swin Transformer,2025,진동 스펙트로그램과 Swin Transformer 모델을 활용한 회전체 예지보전 딥러닝 모델 개발,PDM
+"T-FOREST: 상호 보완적 결측치 처리를 통한
+부동산 시세의 시계열 예측 방법",2024,결측치 비율이 높은 부동산 시계열 데이터 보간 방법 연구,"Large Language Models(LLMs), Time Series, Time Series Imputation"
+Empowering GNNs in The Absence of Node Features Generating Label-Correlated Node Features using Cumulative Snapshots of Label Propagation,2024,Node Feature가 존재하지 않을 때 Feature 데이터 생성 방법 연구,"AutoEncoder (AE), Data Generation, Graph, Graph Nerual Network (GNN), Label Propagation"
+Enhancing Heterophilic Graph Neural Network Performence through Label Propagation in K-Nearest Neighbor Graphs,2024,Heterophilic graph에서 GNN모델의 성능 향상 연구,"Graph, Graph AutoEncoder (GAE), Graph Nerual Network (GNN), Heterophilic graphs, Label Propagation"
+k-코어 기반 그래프 증강 기법,2023,GNN 모델 성능 향상을 위한 그래프 증강 기법 연구,"Data Augmentation, Graph, Graph Nerual Network (GNN), k-core"

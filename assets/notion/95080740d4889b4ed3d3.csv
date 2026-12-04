@@ -1,0 +1,9 @@
+﻿이름,Date,역할,요약,일자,종류,태그
+LLM Agentic 부동산 챗봇,,방법론 제안 및 개발,원하는 조건의 매물 추천 및 시세 조회 등 부동산 어플로 할 수 있는 모든 것을 채팅으로 간편하게 하는 프로젝트,2024-2025,,"Agentic AI, Large Language Models(LLMs), RAG, Recommend System, VectorDB, 부동산"
+개인화 Agent,,"방법론 제안, 개발","개인의 파일을 업로드하면 벡터 디비에 업로드 후, 추후 유사한 파일과 내용 반환해서 파일 찾는 시간 단축하는 agent",2025,,"Agentic AI, Large Language Models(LLMs), MCP, RAG, VectorDB"
+REPS 부동산 Agent,,"방법론 제안, 개발","REPS 서비스의 다양한 메뉴를 자연어로 손쉽게 조회하고 시각화 해주는 Agent ",2025,,"Agentic AI, HTML, Large Language Models(LLMs), MCP, RAG"
+부동산 AI 시세 예측,,개발,"부동산 시세를 AI로 예측하는 서비스, MLflow를 사용하여 실행, 평가 자동화",2024-2025,,"Time Series, Time Series Imputation, 부동산"
+예지보전(회전체 설비),,방법론 제안 및 개발,진동 센서 데이터를 통해서 건물의 설비의 수명을 추정하는 인공지능,2025,,"PDM, Time Series"
+HR Agent,,,"사내 규정 및 안내문을 빠르게 검색하거나, 프로젝트에 맞는 인재 추천해주는 agent개발",2025-2026,,Agentic AI
+Insite 챗봇,,VLM 파이프라인 개발,건물관리 통합 플랫폼인 Insite의 규정과 메뉴얼을 사용자에게 안내 및 설명하는 RAG 챗봇,2025,,"Large Language Models(LLMs), RAG, VLM, VectorDB"
+HDC AX,,기획 / 개발,사내 업무 효율성 극대화를 위한 Agent개발,2026,,"Large Language Models(LLMs), MCP, RAG, VectorDB"

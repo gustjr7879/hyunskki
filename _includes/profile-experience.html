@@ -1,0 +1,12 @@
+{% if profile_page.experience.size != 0 %}
+<section class="profile-experience" id="experience" aria-labelledby="experience-heading">
+  <div class="profile-section-label"><h2 id="experience-heading">경력</h2><a class="section-edit" href="{{ '/admin/' | relative_url }}?mode=portfolio&amp;edit=portfolio%2Findex.md&amp;panel=experience">편집</a></div>
+  <div class="experience-list">{% for job in profile_page.experience %}
+    <article class="experience-row">
+      <div class="experience-logo">{% if job.logo_url != '' %}<img data-logo src="{% if job.logo_url contains 'https://' %}{{ job.logo_url | escape }}{% else %}{{ job.logo_url | relative_url }}{% endif %}" alt="{{ job.company | escape }} 로고" loading="lazy">{% endif %}</div>
+      <div class="experience-copy"><div class="experience-company"><h3>{% if job.website != '' %}<a href="{{ job.website | escape }}" target="_blank" rel="noopener noreferrer">{{ job.company | escape }}</a>{% else %}{{ job.company | escape }}{% endif %}</h3>{% if job.current %}<span class="current-badge">재직 중</span>{% endif %}</div>{% if job.role != '' %}<p>{{ job.role | escape }}</p>{% endif %}{% if job.description != '' %}<p class="experience-description">{{ job.description | escape }}</p>{% endif %}</div>
+      <p class="experience-period">{% if job.period != '' %}{{ job.period | escape }}{% else %}{% if job.current %}현재{% endif %}{% endif %}</p>
+    </article>
+  {% endfor %}</div>
+</section>
+{% endif %}

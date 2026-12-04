@@ -1,0 +1,19 @@
+---
+layout: default
+---
+{% assign profile_page = site.pages | where: 'url', '/portfolio/' | first %}
+{% assign profile_name = profile_page.display_name %}
+{% assign profile_english = profile_page.english_name %}
+{% assign profile_role = profile_page.professional_role %}
+{% assign profile_email = profile_page.contact_email %}
+{% assign profile_github = profile_page.github_url %}
+{% assign profile_cv = profile_page.cv_url %}
+<section class="landing-intro">
+  <h1>{{ profile_name | escape }}<span>{{ profile_english | escape }}</span></h1>
+  <p>{{ profile_role | escape }}</p>
+</section>
+<div class="destination-list" aria-label="둘러볼 공간 선택">
+  <a class="destination" href="{{ '/portfolio/' | relative_url }}"><div><h2>포트폴리오</h2><p>소개와 경력, 직접 만든 프로젝트와 연구.</p></div><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+  <a class="destination" href="{{ '/blog/' | relative_url }}"><div><h2>블로그</h2><p>코딩하고 공부하며 남긴 기록.</p></div><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+</div>
+<div class="landing-contact"><a href="{{ profile_github | escape }}">GitHub</a><a href="mailto:{{ profile_email | escape }}">Email</a><a href="{{ profile_cv | relative_url }}" download>포트폴리오 PDF</a></div>

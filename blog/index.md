@@ -1,5 +1,5 @@
 ---
 layout: post-index
-title: All Posts
-excerpt: "A List of Posts"
+title: 블로그
+excerpt: "코딩과 연구의 기록."
 ---

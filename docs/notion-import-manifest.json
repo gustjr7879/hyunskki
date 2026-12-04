@@ -1,0 +1,1150 @@
+{
+  "source_directory": "C:\\Users\\woori\\Desktop\\ExportBlock-431dc759-2ebe-4b25-8707-637b641a2dc4",
+  "source_files": 117,
+  "markdown_files": 38,
+  "markdown_sources": [
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/CHOP Chunkwise Context-Preserving Framework for RA 28d25c5d982c8079b388c1e8b25de4d0.md",
+      "sha256": "6c0327dee4df418b181d85ea666ef96ca2722d96a9a07669e4941e86be45638e"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/Development of a Rotating Machinery Predictive Mai 21d25c5d982c801d8019f20eb9ec373c.md",
+      "sha256": "70ac08aa39fbc8acf002945ac26984ff87aa095b29b6d04ae41fffa255956dca"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/Empowering GNNs in The Absence of Node Features Ge 1ef25c5d982c81f3a1b0dca7fd5209c7.md",
+      "sha256": "46885d1a6fcdc8811f85314b172598df14881a79a3d4eb19c018f4874fd4827c"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/Enhancing Heterophilic Graph Neural Network Perfor 1ef25c5d982c817f8fedf33e08213563.md",
+      "sha256": "99285e860646593e2ca8e2e2f01c04c9096b68ce760eb93c5e4d7a2205729f93"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/k-코어 기반 그래프 증강 기법 1ef25c5d982c814d9549e81bf3ea5435.md",
+      "sha256": "6d975d9b6059c8e4c0e6a94ec06e5b46aff50962921e733031f89a88bb7b3ede"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/LLM을 활용한 STT 문맥 기반 할루시네이션 감소 연구 28d25c5d982c805e8941cd04b2e24d32.md",
+      "sha256": "45cc1a87dae1acff1d9d4df49603f288a0b7053cce2504e7f6d93404ec35e02f"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/NoDAM Novel Data Augmentation Method for More Accu 1ef25c5d982c8160af9ee1f1fcecadd3.md",
+      "sha256": "c6f9e82a7af89a3c912bc702679101cb30e8e9d394498341bff188a62db5f350"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/T-FOREST 상호 보완적 결측치 처리를 통한 부동산 시세의 시계열 예측 방법 1ef25c5d982c80888c13e16fd49f4fc9.md",
+      "sha256": "e6cadfb4fe158564d0f9bc9ce35016ecfd7b8156d550d53761a0b25ac6d10b08"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/Untitled 1ef25c5d982c80d7b289cc0a3243f30d.md",
+      "sha256": "e32829173fc7683eafff2a2cba02e126e7e6cd2a2cc8cfec2b67fd91ee152a8f"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/다국어 SQL 쿼리 생성을 위한 이중 혼합 접근법 1ef25c5d982c81f58905f17dd2ec7f66.md",
+      "sha256": "42c8d33a1a763e1a6dd76dca9d8d0a8a3229083278d7de48156e065cb152edb5"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/부동산 가격 정밀 예측을 위한 후처리 어댑터 연구 28d25c5d982c80a3870fc81fa3b077fd.md",
+      "sha256": "4765b89f0af484e408ae306aacb21e6fd91b07221cd7575a913ba01ce3c966e1"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/산업용 회전체 예지보전을 위한 VAE기반 이상 탐지 및 분류 모델 28d25c5d982c804b8efce44e4b239398.md",
+      "sha256": "d246e1503e27843e4b5fc4a0de50927bf3df4177a113cd6080e6d469fa8e5c1f"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/온프레미스 환경 기반 MLOps 파이프라인을 활용한 아파트 시세 예측 및 자동화 28d25c5d982c806ab85bf8853d989c4a.md",
+      "sha256": "dec47efaa6fe18484069f335da78a52812110804454333996cc65fb8945e90e5"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/HDC AX 2e625c5d982c80ff80a2d077aa840207.md",
+      "sha256": "d8e6757d626f01c15ea08ce7945a775dbc1cf65caa49affba2fd5f11ab508565"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/HR Agent 25c25c5d982c80a7b00afa49fb5355bf.md",
+      "sha256": "f469796205b0faa98562b0977a2880aaaa8425a47f5cebf00b10118e886aa1f9"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/Insite 챗봇 2d825c5d982c80babee9e68f529b153e.md",
+      "sha256": "1ce1e1ca188733c44d9979ea9d6551ad27721e892f4d9e3176550f17dbb6c364"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/LLM Agentic 부동산 챗봇 1ef25c5d982c80499049dee7fb938bbe.md",
+      "sha256": "d324aa70696dfe943949cfb281d35b1c6921f8d47d5989990207a70d991e5b1f"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/REPS 부동산 Agent 1ef25c5d982c80da99f9d7dd934a669e.md",
+      "sha256": "36aaa477f947ac39fa6576484887b0ccb07a4eefa9b2738c65c24656f89cf329"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/Untitled 1ef25c5d982c813da607eebc3fa5021a.md",
+      "sha256": "e32829173fc7683eafff2a2cba02e126e7e6cd2a2cc8cfec2b67fd91ee152a8f"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/개인화 Agent 1ef25c5d982c80ac8894cb242eaa1745.md",
+      "sha256": "4e4d042ce97eb803c52d59d1d3ad0cfc905552f26bdb6e80d76048c925998b69"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/부동산 AI 시세 예측 1ef25c5d982c80d88ed1fbcfc8daeb4d.md",
+      "sha256": "3ffdc9c26abb67c0978d8f11cab014f05e9d38e262a3c98d7ebf93c30faf9978"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/예지보전(회전체 설비) 21d25c5d982c80999f41c286bbdbe6d7.md",
+      "sha256": "6cfe7e6276e1d7bd8ac42dee184437e769ea32ca9ea267430b3d7b2263979f26"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/Untitled 33625c5d982c81158d99f43af320478a.md",
+      "sha256": "e32829173fc7683eafff2a2cba02e126e7e6cd2a2cc8cfec2b67fd91ee152a8f"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/감사팀 Agent 38925c5d982c808ab13ad2d4a35ec450.md",
+      "sha256": "7f2be3d71be4dcd2bbde440f75a8a573351bd3dd7249f541b85c3a26c9582ae0"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/내부회계팀 Agent 38925c5d982c8096bc7de42bca3f829e.md",
+      "sha256": "79452b4d24467c6870df88f57d9863bb18a4f3db0bcc3c2a20bcbdc8b032c954"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/이사회 사무국 agent 38925c5d982c806cb23bd79a2372d929.md",
+      "sha256": "c696e1ac2c50d34986c70b983a72d68b8c59371e7ce9d2527e715255ae0f15e3"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/재무팀 Agent 38925c5d982c805c9d6dde8c5219fb80.md",
+      "sha256": "36802bea7c540338cb67da5e11e201644d47047f2ee335417a9ead2301052f89"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/준법팀 Agent 38925c5d982c801689b5fb078fb33ae8.md",
+      "sha256": "dd005993e7d87db9cafea9e6f0341870211042805f0b6130b48ac07afbd32c68"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365) 33625c5d982c806595c9e0ad316aba2c.md",
+      "sha256": "0977a27bec1b603da708192b063ba08e97195e2774b005cdf7fea5193685a5ed"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 Redteam Agent 3ae25c5d982c80bb989dc7d933b83c9c.md",
+      "sha256": "2c9737c4edd3f8ef85d9dae0d1e05a207f026cc5ff2fd38152d44c5059572410"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한캐피탈 Vertical AI Agent 3e425c5d982c809ba630d40b33d334d3.md",
+      "sha256": "f22e9f63488d6a9a311f1397bfd48eb7b32a3d7109b54eb4c4a952ce6c6a4acf"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/AWS 채용공고 분석 및 추천 모델 1ef25c5d982c80838e4fcce45d4e7df5.md",
+      "sha256": "b9421a924397303997828f10b97af3920c12757e093050fc320bec1e18e7f7f5"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/JOB Agent 35525c5d982c81ecb5bbed31c8bef741.md",
+      "sha256": "0294eb66d7ec52a33bde839e38878c1aa695d34512f0f06cd7e8322c62aeb7fe"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/RAG 성능 개선을 위한 Parser 자동 추천 시스템 35125c5d982c807b9fd0c11ddb42e458.md",
+      "sha256": "6e3b02ec36b61fb1ede2f98aa4dfac52953215aa6416e54c37a4780e3ad512a9"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/Untitled 35525c5d982c81d694ecf2e35b319913.md",
+      "sha256": "e32829173fc7683eafff2a2cba02e126e7e6cd2a2cc8cfec2b67fd91ee152a8f"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/주식분석에이전트 3b225c5d982c8071978fd180613bd4d0.md",
+      "sha256": "39a4343d2b2c2feec72cf73510b162fbfa2c0e6e18b90a83664fd8c107264e61"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/혐오성 댓글 분류기 1ef25c5d982c810aa7f2e9f788e5ff8d.md",
+      "sha256": "41d5823e7f861f413b7ae3b0625a0adb7d64a36927fa622003d37acf1ba93f32"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok) 60fff41fc93e410a90bf3a641495a981.md",
+      "sha256": "8fe8caac0db2aba7c4e0aae76a65ad26dc072364b912dbb3ed2843e32c7ce320"
+    }
+  ],
+  "profile_pages": 1,
+  "detail_pages": 33,
+  "empty_pages": [
+    "박현석 (Park Hyun Seok)\\ㅎㅎㅎ\\Untitled 1ef25c5d982c80d7b289cc0a3243f30d.md",
+    "박현석 (Park Hyun Seok)\\ㅎㅎㅎ (1)\\Untitled 1ef25c5d982c813da607eebc3fa5021a.md",
+    "박현석 (Park Hyun Seok)\\ㅎㅎㅎ (2)\\Untitled 33625c5d982c81158d99f43af320478a.md",
+    "박현석 (Park Hyun Seok)\\ㅎㅎㅎ (3)\\Untitled 35525c5d982c81d694ecf2e35b319913.md"
+  ],
+  "assets": [
+    {
+      "name": "image.png",
+      "url": "/assets/notion/c3f00a888eeab1648c46.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/CHOP Chunkwise Context-Preserving Framework for RA/image.png",
+      "size": 696746,
+      "sha256": "ddfbc110f8fbb2e3371d78723d8fb064b2c6540ae26d1f288228eecc9dccec85",
+      "type": "png"
+    },
+    {
+      "name": "WSDM2026_CHOP.pdf",
+      "url": "/assets/notion/974eabc474f4149c75ef.pdf",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/CHOP Chunkwise Context-Preserving Framework for RA/WSDM2026_CHOP.pdf",
+      "size": 1106589,
+      "sha256": "8508a5dc270fa5f1daf20d7a951a360d1e7703fa89ac4bdbbdfa1ca3f79cbd6f",
+      "type": "pdf"
+    },
+    {
+      "name": "image.png",
+      "url": "/assets/notion/18b66b3d0ccad30380e7.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/Development of a Rotating Machinery Predictive Mai/image.png",
+      "size": 418633,
+      "sha256": "80de257fcde8686234223b97f7d264976db3d2dd20a20541d62eee3d82ef4086",
+      "type": "png"
+    },
+    {
+      "name": "일반투고-박현석.docx",
+      "url": "/assets/notion/b67e49abee8376a65b26.docx",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/Development of a Rotating Machinery Predictive Mai/일반투고-박현석.docx",
+      "size": 2884933,
+      "sha256": "e526dc31870ace1f065c8e6296f0a8aef1cac7fdaa6f5e2d45c4b6f51ee91660",
+      "type": "docx"
+    },
+    {
+      "name": "Empowering_GNNs_in_The_Absence_of_Node_Features_Generating_Label-Correlated_Node_Features_using_Cumulative_Snapshots_of_Label_Propagation(석사_학위_논문).pdf",
+      "url": "/assets/notion/f4b507403cf958e921bb.pdf",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/Empowering GNNs in The Absence of Node Features Ge/Empowering_GNNs_in_The_Absence_of_Node_Features_Generating_Label-Correlated_Node_Features_using_Cumulative_Snapshots_of_Label_Propagation(석사_학위_논문).pdf",
+      "size": 2372430,
+      "sha256": "489d16cbcdbd662caf8c5bdb5939a393dc1ee866832ba88513957781277f2cc3",
+      "type": "pdf"
+    },
+    {
+      "name": "스크린샷_2025-03-04_오전_8.29.13.png",
+      "url": "/assets/notion/4bda059399d48af7ac0b.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/Empowering GNNs in The Absence of Node Features Ge/스크린샷_2025-03-04_오전_8.29.13.png",
+      "size": 115304,
+      "sha256": "b64bee574505fd648a58cb7891e386e5adee188691d8bad38f25d27130148d45",
+      "type": "png"
+    },
+    {
+      "name": "Enhancing_Heterophilic_Graph_Neural_Network.pdf",
+      "url": "/assets/notion/1ce6ce70b8df81b42c63.pdf",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/Enhancing Heterophilic Graph Neural Network Perfor/Enhancing_Heterophilic_Graph_Neural_Network.pdf",
+      "size": 799886,
+      "sha256": "6e1b190bec461ae458c0e0f61dd5a8d41c0c1c11fb377a87f2a6cf6204bc429f",
+      "type": "pdf"
+    },
+    {
+      "name": "스크린샷_2025-03-04_오전_8.29.46.png",
+      "url": "/assets/notion/421d70b5dbf02682c241.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/Enhancing Heterophilic Graph Neural Network Perfor/스크린샷_2025-03-04_오전_8.29.46.png",
+      "size": 241671,
+      "sha256": "de5bac2f9c5cb1d9f13545af7cdbcd35ada48976b9221ca7ffd83a2d12f76924",
+      "type": "png"
+    },
+    {
+      "name": "k-코어_기반_그래프_증강_기법(KSC2023_발표완료).pdf",
+      "url": "/assets/notion/e4fa479782c66c8d36e7.pdf",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/k-코어 기반 그래프 증강 기법/k-코어_기반_그래프_증강_기법(KSC2023_발표완료).pdf",
+      "size": 379896,
+      "sha256": "368996640221cb884a8e76aaa7756878e30a7e851c9367f06e3a0d297273ce30",
+      "type": "pdf"
+    },
+    {
+      "name": "스크린샷_2025-03-04_오전_8.30.11.png",
+      "url": "/assets/notion/9d92031c86dc02a8db91.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/k-코어 기반 그래프 증강 기법/스크린샷_2025-03-04_오전_8.30.11.png",
+      "size": 173105,
+      "sha256": "f668f03a5d60803bd6bdcae1d18f724431d43f823291adcf8a0c78e65e4ee72c",
+      "type": "png"
+    },
+    {
+      "name": "image.png",
+      "url": "/assets/notion/dd0abcafb5f0f72b8691.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/LLM을 활용한 STT 문맥 기반 할루시네이션 감소 연구/image.png",
+      "size": 256178,
+      "sha256": "dd56b4f5dfb22b7d7039bcf6a4afc05934047ffdd3c660e277f0de6d1a5bb1d2",
+      "type": "png"
+    },
+    {
+      "name": "LLM을_활용한_STT_문맥_기반_할루시네이션_감소_연구.doc",
+      "url": "/assets/notion/8f01c20bf9cb17fa6162.doc",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/LLM을 활용한 STT 문맥 기반 할루시네이션 감소 연구/LLM을_활용한_STT_문맥_기반_할루시네이션_감소_연구.doc",
+      "size": 78848,
+      "sha256": "c3e595a93cebe0bbcbea6e2b9e71db6e27850a0061ba4f229d2df67e28f8db4f",
+      "type": "doc"
+    },
+    {
+      "name": "%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2025-01-07_14-45-40.png",
+      "url": "/assets/notion/11042ccf8c2fefd95db8.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/NoDAM Novel Data Augmentation Method for More Accu/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2025-01-07_14-45-40.png",
+      "size": 78398,
+      "sha256": "b411bf73624621fe93fd8635cbd870af1ffb53bc2e21354ca976b42166b761b4",
+      "type": "png"
+    },
+    {
+      "name": "%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2025-01-07_14-46-04.png",
+      "url": "/assets/notion/55eea8c3468f3b6e51da.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/NoDAM Novel Data Augmentation Method for More Accu/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2025-01-07_14-46-04.png",
+      "size": 113671,
+      "sha256": "b2189282e6657ff10bf3144856f2dc0fbd7d9a5bd1963e0e0173ca5ba6361187",
+      "type": "png"
+    },
+    {
+      "name": "nodam_최종본.pdf",
+      "url": "/assets/notion/ded5885482e3de892d98.pdf",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/NoDAM Novel Data Augmentation Method for More Accu/nodam_최종본.pdf",
+      "size": 324204,
+      "sha256": "280ad8be31f9e06dc767edaf3bbcc13973d9bbc6510f95024c1f22a9f6ae9339",
+      "type": "pdf"
+    },
+    {
+      "name": "image 1.png",
+      "url": "/assets/notion/63def858ba2053c25e67.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/T-FOREST 상호 보완적 결측치 처리를 통한 부동산 시세의 시계열 예측 방법/image 1.png",
+      "size": 327183,
+      "sha256": "1e6a64c76468396a976139c2fcc4899b6a8f6bd5f79d716e65b78a5453931f1b",
+      "type": "png"
+    },
+    {
+      "name": "image.png",
+      "url": "/assets/notion/ad066da5150994ffaa27.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/T-FOREST 상호 보완적 결측치 처리를 통한 부동산 시세의 시계열 예측 방법/image.png",
+      "size": 135182,
+      "sha256": "97e78185e7e8ca4f522f0a04367e17b735dad1147f6b62702e96f2d8225e7abd",
+      "type": "png"
+    },
+    {
+      "name": "T_FOREST_최종_(1).pdf",
+      "url": "/assets/notion/07fcd096f1cf933a8b56.pdf",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/T-FOREST 상호 보완적 결측치 처리를 통한 부동산 시세의 시계열 예측 방법/T_FOREST_최종_(1).pdf",
+      "size": 418180,
+      "sha256": "dd7a003fc795fb061ca930a3609ad417f52582aa868620ae36c322499a459b78",
+      "type": "pdf"
+    },
+    {
+      "name": "%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2025-01-07_14-57-23.png",
+      "url": "/assets/notion/4c39784e91f1b9098b60.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/다국어 SQL 쿼리 생성을 위한 이중 혼합 접근법/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2025-01-07_14-57-23.png",
+      "size": 126686,
+      "sha256": "f7fd012fef069c654e3f1dbb9b5598a1f838418f634276b6d21dbbd8d0a1d37b",
+      "type": "png"
+    },
+    {
+      "name": "%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2025-01-07_15-00-10.png",
+      "url": "/assets/notion/d96a57149cbdacb68e07.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/다국어 SQL 쿼리 생성을 위한 이중 혼합 접근법/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2025-01-07_15-00-10.png",
+      "size": 120024,
+      "sha256": "fdf40592b97b569524166eafb6a26551a79078080700d67812b6229024eaa80b",
+      "type": "png"
+    },
+    {
+      "name": "다국어_SQL_질의_생성을_위한_이중_혼합_접근법.pdf",
+      "url": "/assets/notion/f981fcecba2582b348e1.pdf",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/다국어 SQL 쿼리 생성을 위한 이중 혼합 접근법/다국어_SQL_질의_생성을_위한_이중_혼합_접근법.pdf",
+      "size": 383568,
+      "sha256": "d07126274dc11bc01cf8bc789bf8dc070b0c546aa4eae84f67efe6f36635c839",
+      "type": "pdf"
+    },
+    {
+      "name": "image.png",
+      "url": "/assets/notion/4b9e93c9e95e54f79009.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/부동산 가격 정밀 예측을 위한 후처리 어댑터 연구/image.png",
+      "size": 208998,
+      "sha256": "ce7f2d6dede1d11f95084906ed3df3f735aa5d0fa78b29aeaed983662c3b8170",
+      "type": "png"
+    },
+    {
+      "name": "어댑터_연구_최종.docx",
+      "url": "/assets/notion/59a1fbe46d01ec74c2c0.docx",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/부동산 가격 정밀 예측을 위한 후처리 어댑터 연구/어댑터_연구_최종.docx",
+      "size": 81504,
+      "sha256": "18543fc10f2e83bc7032488fdf0595bf81bc217d0d0189a66b918cfb76a78d38",
+      "type": "docx"
+    },
+    {
+      "name": "image.png",
+      "url": "/assets/notion/a4a2e6c6b22014decf51.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/산업용 회전체 예지보전을 위한 VAE기반 이상 탐지 및 분류 모델/image.png",
+      "size": 133796,
+      "sha256": "f86fbf0fda59ec2aa25db1b5240347d189da6d21116230153da25b7051e526bc",
+      "type": "png"
+    },
+    {
+      "name": "예지보전_연구_2_(1).docx",
+      "url": "/assets/notion/442dab623b2d8c40562e.docx",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/산업용 회전체 예지보전을 위한 VAE기반 이상 탐지 및 분류 모델/예지보전_연구_2_(1).docx",
+      "size": 88470,
+      "sha256": "8f142d50a396a555cc87207d1a3c5c7babff1488f315aafed91c20ccfb3c55eb",
+      "type": "docx"
+    },
+    {
+      "name": "image.png",
+      "url": "/assets/notion/a26a4517d8126f08a42d.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/온프레미스 환경 기반 MLOps 파이프라인을 활용한 아파트 시세 예측 및 자동화/image.png",
+      "size": 238005,
+      "sha256": "0833f5074d89e8cdf0c47885274e5a3a481fa96e16df5a1085a1c5a2ebc86db8",
+      "type": "png"
+    },
+    {
+      "name": "온프레미스_환경_기반_MLOps_파이프라인을_활용한_아파트_시세_예측_및_자동화.docx",
+      "url": "/assets/notion/cf62f087bae4f1303ddf.docx",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/온프레미스 환경 기반 MLOps 파이프라인을 활용한 아파트 시세 예측 및 자동화/온프레미스_환경_기반_MLOps_파이프라인을_활용한_아파트_시세_예측_및_자동화.docx",
+      "size": 70798,
+      "sha256": "85edf006955c0c2781b5df14bcbf075ae4d66d823ff312bb0a66a4c76969506c",
+      "type": "docx"
+    },
+    {
+      "name": "image.png",
+      "url": "/assets/notion/613c05e3886b004d7a57.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/HDC AX/image.png",
+      "size": 154587,
+      "sha256": "1cc38863279c74fdc57f807b8034a9673ad2bf505c455424027a84c30cdfeb2f",
+      "type": "png"
+    },
+    {
+      "name": "image 1.png",
+      "url": "/assets/notion/bef66cca893fe554c02e.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/HR Agent/image 1.png",
+      "size": 389686,
+      "sha256": "6568f3b92bc6fdedd0e31d4e5d234950002ebf9e84de318d42816a3581c33f83",
+      "type": "png"
+    },
+    {
+      "name": "image 2.png",
+      "url": "/assets/notion/11f5db9eb10076d7f23d.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/HR Agent/image 2.png",
+      "size": 295050,
+      "sha256": "b50bd76c0fcb070485a35ede1d158807dbbd027af86d9e31cb2833e501a952fa",
+      "type": "png"
+    },
+    {
+      "name": "image.png",
+      "url": "/assets/notion/82fdfef36ef007616be8.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/HR Agent/image.png",
+      "size": 753681,
+      "sha256": "3608d3de71aef63a42e8ca55789a94d8dd711b49a1a201b4e023d05fc2201a77",
+      "type": "png"
+    },
+    {
+      "name": "image.png",
+      "url": "/assets/notion/18b5a0ce36228fff1809.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/Insite 챗봇/image.png",
+      "size": 59953,
+      "sha256": "57fa44e3911a342d4af13da00f0f72d2109efad30226c23ed30485a09f50cf6b",
+      "type": "png"
+    },
+    {
+      "name": "image 1.png",
+      "url": "/assets/notion/e059a712388e80b6db9d.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/LLM Agentic 부동산 챗봇/image 1.png",
+      "size": 315767,
+      "sha256": "6dc08103514fb1b45766461c8858a1947ba8fc7e89a1511de55e596701c1010c",
+      "type": "png"
+    },
+    {
+      "name": "image 2.png",
+      "url": "/assets/notion/4bed1aed8532c088ff4f.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/LLM Agentic 부동산 챗봇/image 2.png",
+      "size": 346339,
+      "sha256": "2fc6ae21601605213a9f83a027af6af8f65b612f8745e19e1cb79ecbcf84253d",
+      "type": "png"
+    },
+    {
+      "name": "image 3.png",
+      "url": "/assets/notion/fa2e0be76f2f8d1d8893.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/LLM Agentic 부동산 챗봇/image 3.png",
+      "size": 250331,
+      "sha256": "bfca20dea9b6104cc5297bc663b53457f6861fedaf234d7c93bc8944cf989ec9",
+      "type": "png"
+    },
+    {
+      "name": "image.png",
+      "url": "/assets/notion/56795017a6ea606a916e.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/LLM Agentic 부동산 챗봇/image.png",
+      "size": 202647,
+      "sha256": "a31a3c878bed6537a869b5b3857714b8130cfe61eeb32e2adff7dddaeeb53b2e",
+      "type": "png"
+    },
+    {
+      "name": "image.png",
+      "url": "/assets/notion/aa48f4bc056fd37e0de8.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/REPS 부동산 Agent/image.png",
+      "size": 391808,
+      "sha256": "656eb63b6ff5d71f22a4fdc37ca263a94de31a615047e5de660c6456247cb480",
+      "type": "png"
+    },
+    {
+      "name": "image 1.png",
+      "url": "/assets/notion/18cd5372732b47ee17bc.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/개인화 Agent/image 1.png",
+      "size": 548397,
+      "sha256": "2b0461498f14dbdad23dd5e15ed3d9d73097dd0977f642bf9c8471932d2409b5",
+      "type": "png"
+    },
+    {
+      "name": "image.png",
+      "url": "/assets/notion/7c8f0cad29f212de9651.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/개인화 Agent/image.png",
+      "size": 244772,
+      "sha256": "a12fa17e833d1128a6f736ecd9a476844d7fa49bbe6ab0fab1d662974e986063",
+      "type": "png"
+    },
+    {
+      "name": "image.png",
+      "url": "/assets/notion/fe2a4d9c1b01be6fca80.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/부동산 AI 시세 예측/image.png",
+      "size": 394173,
+      "sha256": "5f918db0a0c769dbdae8944f1afe0a45575f875d798def6bf070e4ced3d2d1ab",
+      "type": "png"
+    },
+    {
+      "name": "image 1.png",
+      "url": "/assets/notion/6783bae299d46c675af0.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/예지보전(회전체 설비)/image 1.png",
+      "size": 1742277,
+      "sha256": "633e2f3fa86ccf569f801daffbde8dcdab759fd4ff502a8824adba4904bdc462",
+      "type": "png"
+    },
+    {
+      "name": "image.png",
+      "url": "/assets/notion/dbdd693427955e4dbab2.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/예지보전(회전체 설비)/image.png",
+      "size": 1036967,
+      "sha256": "8a31a5425d0effd70b4267c4375e23c731a31918e9a7059bb1b54353ca9428a1",
+      "type": "png"
+    },
+    {
+      "name": "ㅎㅎㅎ (1) 1ef25c5d982c803c8afefcb2deb51457.csv",
+      "url": "/assets/notion/c70eb74a424be5b4af2f.csv",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1) 1ef25c5d982c803c8afefcb2deb51457.csv",
+      "size": 1527,
+      "sha256": "41b01a313c496b8f7dee1c190019e8ae057ae18addcd900e854299a633648f84",
+      "type": "csv"
+    },
+    {
+      "name": "ㅎㅎㅎ (1) 1ef25c5d982c803c8afefcb2deb51457_all.csv",
+      "url": "/assets/notion/95080740d4889b4ed3d3.csv",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1) 1ef25c5d982c803c8afefcb2deb51457_all.csv",
+      "size": 1723,
+      "sha256": "cde78c49d0036664d6f9f7eff30b345bc02a63d79c9eb8dcbe8f401ab33f2326",
+      "type": "csv"
+    },
+    {
+      "name": "image.png",
+      "url": "/assets/notion/cbf732b6895db9d9908b.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/image.png",
+      "size": 142196,
+      "sha256": "94eb464b3b6b2ae48f785bfd4146de289298918f162bcbf42255749e06fa38ce",
+      "type": "png"
+    },
+    {
+      "name": "image 1.png",
+      "url": "/assets/notion/55ac018f5aa509ae38b1.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/감사팀 Agent/image 1.png",
+      "size": 375129,
+      "sha256": "1ae3c3f7f6fb5804aa335e4a442e9b709854ee60cbbc8e103ee4d8442d171b01",
+      "type": "png"
+    },
+    {
+      "name": "image.png",
+      "url": "/assets/notion/532368a4c46e617e1cad.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/감사팀 Agent/image.png",
+      "size": 219735,
+      "sha256": "013f816deb73dc2e16931d71d4766f60eaffe38dc9bd8c4b872151c9b886a9d1",
+      "type": "png"
+    },
+    {
+      "name": "image.png",
+      "url": "/assets/notion/7d8b5b62fa8072065f45.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/내부회계팀 Agent/image.png",
+      "size": 276775,
+      "sha256": "ef4367ba5d7b6181c8ab1e2a938e92e7ca669a3f8c2a2957ab1db62439aec597",
+      "type": "png"
+    },
+    {
+      "name": "image.png",
+      "url": "/assets/notion/2dca26229f2b0facdb17.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/이사회 사무국 agent/image.png",
+      "size": 264059,
+      "sha256": "95363dee58eb3568062063877fcc15fc94047cc3b0f2cba54dcd9ffdb0c25a2d",
+      "type": "png"
+    },
+    {
+      "name": "image.png",
+      "url": "/assets/notion/7e62aaacbe299e8f03ce.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/재무팀 Agent/image.png",
+      "size": 222300,
+      "sha256": "1fe8fd6057857fb399af600d4b3a4030ddce4b9a861e21394b50c3ff96e09d59",
+      "type": "png"
+    },
+    {
+      "name": "image.png",
+      "url": "/assets/notion/1c2c85ae923f5ae2486b.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/준법팀 Agent/image.png",
+      "size": 238563,
+      "sha256": "94765f674fc82cbb61daea69fc8c38cdbc76d1b34592d91f4ed986426c808226",
+      "type": "png"
+    },
+    {
+      "name": "image.png",
+      "url": "/assets/notion/eaa3a041f56594e8897d.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 Redteam Agent/image.png",
+      "size": 1665423,
+      "sha256": "17d2aff1295f9ebbc9d829223e1e316eea2880c8550e2ad168aa006a695f10c5",
+      "type": "png"
+    },
+    {
+      "name": "image 1.png",
+      "url": "/assets/notion/5681a7e5b09c4afe0c46.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한캐피탈 Vertical AI Agent/image 1.png",
+      "size": 169214,
+      "sha256": "5d6f852d915677d73344f853cd8efbb99b86ed2ea1ab0e81aa2622f6c277319d",
+      "type": "png"
+    },
+    {
+      "name": "image.png",
+      "url": "/assets/notion/40de622f1b4e055dc65f.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한캐피탈 Vertical AI Agent/image.png",
+      "size": 124830,
+      "sha256": "ed34aba9404988a781d8cca126bb712d84c418827f84b1139fdd8c564649d02f",
+      "type": "png"
+    },
+    {
+      "name": "ㅎㅎㅎ (2) 33625c5d982c8091b2dcf05d6a630edf.csv",
+      "url": "/assets/notion/ce26edb584a94bb347e6.csv",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2) 33625c5d982c8091b2dcf05d6a630edf.csv",
+      "size": 277,
+      "sha256": "e288beb3a0392161ebf425efa506ec38f3e15cd726cfc4e871b8221957aaf20d",
+      "type": "csv"
+    },
+    {
+      "name": "ㅎㅎㅎ (2) 33625c5d982c8091b2dcf05d6a630edf_all.csv",
+      "url": "/assets/notion/c66c8c0bda8355a0c8f7.csv",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2) 33625c5d982c8091b2dcf05d6a630edf_all.csv",
+      "size": 344,
+      "sha256": "1d5e98bd7598153de4e6f136fb122ece0cba3af6150647cafba52ec975771b9a",
+      "type": "csv"
+    },
+    {
+      "name": "unnamed.png",
+      "url": "/assets/notion/2d0e9915e6f2625426d7.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/AWS 채용공고 분석 및 추천 모델/unnamed.png",
+      "size": 109497,
+      "sha256": "aaea2294a059f2461e0bf0940aa46c6d51d498b6edf77dbbf8cdf045876b18b3",
+      "type": "png"
+    },
+    {
+      "name": "image 1.png",
+      "url": "/assets/notion/5d0ccead1d45aa69daf5.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/JOB Agent/image 1.png",
+      "size": 43826,
+      "sha256": "82423c904b940806e1df0001307517aa952a9b9ef1856be5f860ec12e1930ee8",
+      "type": "png"
+    },
+    {
+      "name": "image 2.png",
+      "url": "/assets/notion/e011bba4f647cbc502be.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/JOB Agent/image 2.png",
+      "size": 51576,
+      "sha256": "5a1e38f421bd76515cfda736057533e49afee74f2beaf0a85843041cf1669125",
+      "type": "png"
+    },
+    {
+      "name": "image 3.png",
+      "url": "/assets/notion/aec1cf7bc74c43a91264.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/JOB Agent/image 3.png",
+      "size": 81210,
+      "sha256": "947539e782663ead39b648deb07ceda15766c9bab9defdb64c188ae702f1e963",
+      "type": "png"
+    },
+    {
+      "name": "image 4.png",
+      "url": "/assets/notion/8f90cb5b30be6656d884.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/JOB Agent/image 4.png",
+      "size": 163454,
+      "sha256": "7c489e89be975ecee19d8282a8dfd8730dc39ea4e8a1ad22885fc4b3f4b93d22",
+      "type": "png"
+    },
+    {
+      "name": "image 5.png",
+      "url": "/assets/notion/1d58850e4efc032483bb.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/JOB Agent/image 5.png",
+      "size": 127272,
+      "sha256": "2e4e0f91b1a1216efa36e94f5f60b5f686fd33323365bb7b48f417774bd32b5e",
+      "type": "png"
+    },
+    {
+      "name": "image 6.png",
+      "url": "/assets/notion/f79ee992f98c47190f49.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/JOB Agent/image 6.png",
+      "size": 135275,
+      "sha256": "ef64d01f49a08225c47560fe14ca22ba49f0e5a33b8a2ad8453a9fc3b8a9f006",
+      "type": "png"
+    },
+    {
+      "name": "image 7.png",
+      "url": "/assets/notion/76ac7259725cb9d03529.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/JOB Agent/image 7.png",
+      "size": 187177,
+      "sha256": "ce243c312121d827b209467e27c7e143b4951a620b809ab01d6849cedafc7696",
+      "type": "png"
+    },
+    {
+      "name": "image.png",
+      "url": "/assets/notion/d626e6efd7a2499a7ced.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/JOB Agent/image.png",
+      "size": 93168,
+      "sha256": "76e39683d837ebdd3add13d542aea705862a1c5a43dc7f652719def5fb1c69bb",
+      "type": "png"
+    },
+    {
+      "name": "image 1.png",
+      "url": "/assets/notion/2edcd1f3e8293c7e6166.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/RAG 성능 개선을 위한 Parser 자동 추천 시스템/image 1.png",
+      "size": 31740,
+      "sha256": "298ff9c66b740230b559d940ecf059c69b06154480aabcc4d0ca5f21401fae51",
+      "type": "png"
+    },
+    {
+      "name": "image 2.png",
+      "url": "/assets/notion/abb59d291a0fcbe2508a.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/RAG 성능 개선을 위한 Parser 자동 추천 시스템/image 2.png",
+      "size": 29251,
+      "sha256": "74f4020505e7960f4a685c618e4f94a97a9c316e1b846ff9eb346fb76c45f15b",
+      "type": "png"
+    },
+    {
+      "name": "image 3.png",
+      "url": "/assets/notion/582870e36abcb0561acb.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/RAG 성능 개선을 위한 Parser 자동 추천 시스템/image 3.png",
+      "size": 89795,
+      "sha256": "d43d634d8fb2e60a38369c19c1ff9bd7b6b47234994ea3827e961b7e93317515",
+      "type": "png"
+    },
+    {
+      "name": "image 4.png",
+      "url": "/assets/notion/42ae0eb29203f5c9136e.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/RAG 성능 개선을 위한 Parser 자동 추천 시스템/image 4.png",
+      "size": 48803,
+      "sha256": "51cd9ea50ff24a8c072aca37c4a78e28df2119256d03a46f1c67f5bdcaac3301",
+      "type": "png"
+    },
+    {
+      "name": "image 5.png",
+      "url": "/assets/notion/311ff0d47d9d95fc7206.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/RAG 성능 개선을 위한 Parser 자동 추천 시스템/image 5.png",
+      "size": 72097,
+      "sha256": "59697c881e28de56dea12b0a38c7ab58ad902c6cb3fb784065ca3412b743efe5",
+      "type": "png"
+    },
+    {
+      "name": "image 6.png",
+      "url": "/assets/notion/49f673038580c76ebb0c.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/RAG 성능 개선을 위한 Parser 자동 추천 시스템/image 6.png",
+      "size": 35579,
+      "sha256": "7953d173d0db86b6d5746ae7fd7a3c99e6da9d535bab9537cd781ad46219ca37",
+      "type": "png"
+    },
+    {
+      "name": "image.png",
+      "url": "/assets/notion/dbff390ad1c1f469485c.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/RAG 성능 개선을 위한 Parser 자동 추천 시스템/image.png",
+      "size": 80389,
+      "sha256": "c9cb2a96c3b9cb9a23b1caaee93d37c6de2a3d192ed2ccbbddcb89bcf50fe85e",
+      "type": "png"
+    },
+    {
+      "name": "image.png",
+      "url": "/assets/notion/f3ce4d40c2bc34614db4.png",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/주식분석에이전트/image.png",
+      "size": 295157,
+      "sha256": "9caadbed0a99ccf727e7a5d9a33d91a6caa6becc435abe080a9edd9ee48b7584",
+      "type": "png"
+    },
+    {
+      "name": "0406_SKT_%E1%84%8B%E1%85%A1%E1%86%A8%E1%84%89%E1%85%A5%E1%86%BC%E1%84%83%E1%85%A2%E1%86%BA%E1%84%80%E1%85%B3%E1%86%AF%E1%84%8F%E1%85%A1%E1%86%AF%E1%84%85%E1%85%A5%E1%86%B7_detail_02.jpg",
+      "url": "/assets/notion/dae142b9ef53f3983bac.jpg",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/혐오성 댓글 분류기/0406_SKT_%E1%84%8B%E1%85%A1%E1%86%A8%E1%84%89%E1%85%A5%E1%86%BC%E1%84%83%E1%85%A2%E1%86%BA%E1%84%80%E1%85%B3%E1%86%AF%E1%84%8F%E1%85%A1%E1%86%AF%E1%84%85%E1%85%A5%E1%86%B7_detail_02.jpg",
+      "size": 240886,
+      "sha256": "b4c4319f1e209f8969aed94b1cc3bf0baffe3246c65c4b80ce2d175513a21efa",
+      "type": "jpg"
+    },
+    {
+      "name": "ㅎㅎㅎ (3) 35525c5d982c80d3a9ecdf9f8cd478dd.csv",
+      "url": "/assets/notion/4a191c5a72f4a39151e2.csv",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3) 35525c5d982c80d3a9ecdf9f8cd478dd.csv",
+      "size": 891,
+      "sha256": "b88a95660348d2615979ad5cc51c333d468127d660c44175ed394ae216ceec0f",
+      "type": "csv"
+    },
+    {
+      "name": "ㅎㅎㅎ (3) 35525c5d982c80d3a9ecdf9f8cd478dd_all.csv",
+      "url": "/assets/notion/ebb353e23360f7ea338b.csv",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3) 35525c5d982c80d3a9ecdf9f8cd478dd_all.csv",
+      "size": 957,
+      "sha256": "f0c79449ec18c6c8b0a0aaaa36b1a2ec9f7a1461f2097f9cb52235518b2e3ca0",
+      "type": "csv"
+    },
+    {
+      "name": "ㅎㅎㅎ 1ef25c5d982c802eba4ac35248f458f0.csv",
+      "url": "/assets/notion/fec177f36f54fc1a979e.csv",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ 1ef25c5d982c802eba4ac35248f458f0.csv",
+      "size": 2332,
+      "sha256": "18f7ed4140b1393540771874d081440266d8d5002757e3b0b6bfda913efd8eca",
+      "type": "csv"
+    },
+    {
+      "name": "ㅎㅎㅎ 1ef25c5d982c802eba4ac35248f458f0_all.csv",
+      "url": "/assets/notion/52e35f6245b693a3815d.csv",
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ 1ef25c5d982c802eba4ac35248f458f0_all.csv",
+      "size": 2810,
+      "sha256": "b09ec9ad4310a0cecf9a7c3ba5126c1c98a7ad8944a5bd1a7cbe15851a71cdb1",
+      "type": "csv"
+    },
+    {
+      "name": "박현석_포트폴리오.pdf",
+      "url": "/assets/notion/b7c558621ed805a7bcf9.pdf",
+      "source": "박현석 (Park Hyun Seok)/박현석_포트폴리오.pdf",
+      "size": 3996701,
+      "sha256": "a09400ee04f821e5e524cca1c50a88094ad51aae3d4f13bc50f971f49989f9f7",
+      "type": "pdf"
+    }
+  ],
+  "missing_links": [],
+  "rewritten_links": [
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/CHOP Chunkwise Context-Preserving Framework for RA 28d25c5d982c8079b388c1e8b25de4d0.md",
+      "destination": "/assets/notion/c3f00a888eeab1648c46.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/CHOP Chunkwise Context-Preserving Framework for RA 28d25c5d982c8079b388c1e8b25de4d0.md",
+      "destination": "/assets/notion/974eabc474f4149c75ef.pdf"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/Development of a Rotating Machinery Predictive Mai 21d25c5d982c801d8019f20eb9ec373c.md",
+      "destination": "/assets/notion/18b66b3d0ccad30380e7.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/Development of a Rotating Machinery Predictive Mai 21d25c5d982c801d8019f20eb9ec373c.md",
+      "destination": "/assets/notion/b67e49abee8376a65b26.docx"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/Empowering GNNs in The Absence of Node Features Ge 1ef25c5d982c81f3a1b0dca7fd5209c7.md",
+      "destination": "/assets/notion/4bda059399d48af7ac0b.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/Empowering GNNs in The Absence of Node Features Ge 1ef25c5d982c81f3a1b0dca7fd5209c7.md",
+      "destination": "/assets/notion/f4b507403cf958e921bb.pdf"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/Enhancing Heterophilic Graph Neural Network Perfor 1ef25c5d982c817f8fedf33e08213563.md",
+      "destination": "/assets/notion/421d70b5dbf02682c241.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/Enhancing Heterophilic Graph Neural Network Perfor 1ef25c5d982c817f8fedf33e08213563.md",
+      "destination": "/assets/notion/1ce6ce70b8df81b42c63.pdf"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/k-코어 기반 그래프 증강 기법 1ef25c5d982c814d9549e81bf3ea5435.md",
+      "destination": "/assets/notion/9d92031c86dc02a8db91.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/k-코어 기반 그래프 증강 기법 1ef25c5d982c814d9549e81bf3ea5435.md",
+      "destination": "/assets/notion/e4fa479782c66c8d36e7.pdf"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/LLM을 활용한 STT 문맥 기반 할루시네이션 감소 연구 28d25c5d982c805e8941cd04b2e24d32.md",
+      "destination": "/assets/notion/dd0abcafb5f0f72b8691.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/LLM을 활용한 STT 문맥 기반 할루시네이션 감소 연구 28d25c5d982c805e8941cd04b2e24d32.md",
+      "destination": "/assets/notion/8f01c20bf9cb17fa6162.doc"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/NoDAM Novel Data Augmentation Method for More Accu 1ef25c5d982c8160af9ee1f1fcecadd3.md",
+      "destination": "/assets/notion/11042ccf8c2fefd95db8.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/NoDAM Novel Data Augmentation Method for More Accu 1ef25c5d982c8160af9ee1f1fcecadd3.md",
+      "destination": "/assets/notion/55eea8c3468f3b6e51da.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/NoDAM Novel Data Augmentation Method for More Accu 1ef25c5d982c8160af9ee1f1fcecadd3.md",
+      "destination": "/assets/notion/ded5885482e3de892d98.pdf"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/T-FOREST 상호 보완적 결측치 처리를 통한 부동산 시세의 시계열 예측 방법 1ef25c5d982c80888c13e16fd49f4fc9.md",
+      "destination": "/assets/notion/ad066da5150994ffaa27.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/T-FOREST 상호 보완적 결측치 처리를 통한 부동산 시세의 시계열 예측 방법 1ef25c5d982c80888c13e16fd49f4fc9.md",
+      "destination": "/assets/notion/63def858ba2053c25e67.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/T-FOREST 상호 보완적 결측치 처리를 통한 부동산 시세의 시계열 예측 방법 1ef25c5d982c80888c13e16fd49f4fc9.md",
+      "destination": "/assets/notion/07fcd096f1cf933a8b56.pdf"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/다국어 SQL 쿼리 생성을 위한 이중 혼합 접근법 1ef25c5d982c81f58905f17dd2ec7f66.md",
+      "destination": "/assets/notion/4c39784e91f1b9098b60.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/다국어 SQL 쿼리 생성을 위한 이중 혼합 접근법 1ef25c5d982c81f58905f17dd2ec7f66.md",
+      "destination": "/assets/notion/d96a57149cbdacb68e07.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/다국어 SQL 쿼리 생성을 위한 이중 혼합 접근법 1ef25c5d982c81f58905f17dd2ec7f66.md",
+      "destination": "/assets/notion/f981fcecba2582b348e1.pdf"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/부동산 가격 정밀 예측을 위한 후처리 어댑터 연구 28d25c5d982c80a3870fc81fa3b077fd.md",
+      "destination": "/assets/notion/4b9e93c9e95e54f79009.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/부동산 가격 정밀 예측을 위한 후처리 어댑터 연구 28d25c5d982c80a3870fc81fa3b077fd.md",
+      "destination": "/assets/notion/59a1fbe46d01ec74c2c0.docx"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/산업용 회전체 예지보전을 위한 VAE기반 이상 탐지 및 분류 모델 28d25c5d982c804b8efce44e4b239398.md",
+      "destination": "/assets/notion/a4a2e6c6b22014decf51.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/산업용 회전체 예지보전을 위한 VAE기반 이상 탐지 및 분류 모델 28d25c5d982c804b8efce44e4b239398.md",
+      "destination": "/assets/notion/442dab623b2d8c40562e.docx"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/온프레미스 환경 기반 MLOps 파이프라인을 활용한 아파트 시세 예측 및 자동화 28d25c5d982c806ab85bf8853d989c4a.md",
+      "destination": "/assets/notion/a26a4517d8126f08a42d.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ/온프레미스 환경 기반 MLOps 파이프라인을 활용한 아파트 시세 예측 및 자동화 28d25c5d982c806ab85bf8853d989c4a.md",
+      "destination": "/assets/notion/cf62f087bae4f1303ddf.docx"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/HDC AX 2e625c5d982c80ff80a2d077aa840207.md",
+      "destination": "/assets/notion/613c05e3886b004d7a57.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/HR Agent 25c25c5d982c80a7b00afa49fb5355bf.md",
+      "destination": "/assets/notion/82fdfef36ef007616be8.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/HR Agent 25c25c5d982c80a7b00afa49fb5355bf.md",
+      "destination": "/assets/notion/bef66cca893fe554c02e.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/HR Agent 25c25c5d982c80a7b00afa49fb5355bf.md",
+      "destination": "/assets/notion/11f5db9eb10076d7f23d.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/Insite 챗봇 2d825c5d982c80babee9e68f529b153e.md",
+      "destination": "/assets/notion/18b5a0ce36228fff1809.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/LLM Agentic 부동산 챗봇 1ef25c5d982c80499049dee7fb938bbe.md",
+      "destination": "/assets/notion/56795017a6ea606a916e.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/LLM Agentic 부동산 챗봇 1ef25c5d982c80499049dee7fb938bbe.md",
+      "destination": "/assets/notion/e059a712388e80b6db9d.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/LLM Agentic 부동산 챗봇 1ef25c5d982c80499049dee7fb938bbe.md",
+      "destination": "/assets/notion/4bed1aed8532c088ff4f.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/LLM Agentic 부동산 챗봇 1ef25c5d982c80499049dee7fb938bbe.md",
+      "destination": "/assets/notion/fa2e0be76f2f8d1d8893.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/REPS 부동산 Agent 1ef25c5d982c80da99f9d7dd934a669e.md",
+      "destination": "/assets/notion/aa48f4bc056fd37e0de8.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/개인화 Agent 1ef25c5d982c80ac8894cb242eaa1745.md",
+      "destination": "/assets/notion/7c8f0cad29f212de9651.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/개인화 Agent 1ef25c5d982c80ac8894cb242eaa1745.md",
+      "destination": "/assets/notion/18cd5372732b47ee17bc.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/부동산 AI 시세 예측 1ef25c5d982c80d88ed1fbcfc8daeb4d.md",
+      "destination": "/assets/notion/fe2a4d9c1b01be6fca80.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/예지보전(회전체 설비) 21d25c5d982c80999f41c286bbdbe6d7.md",
+      "destination": "/assets/notion/dbdd693427955e4dbab2.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (1)/예지보전(회전체 설비) 21d25c5d982c80999f41c286bbdbe6d7.md",
+      "destination": "/assets/notion/6783bae299d46c675af0.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/감사팀 Agent 38925c5d982c808ab13ad2d4a35ec450.md",
+      "destination": "/assets/notion/532368a4c46e617e1cad.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/감사팀 Agent 38925c5d982c808ab13ad2d4a35ec450.md",
+      "destination": "/assets/notion/55ac018f5aa509ae38b1.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/내부회계팀 Agent 38925c5d982c8096bc7de42bca3f829e.md",
+      "destination": "/assets/notion/7d8b5b62fa8072065f45.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/이사회 사무국 agent 38925c5d982c806cb23bd79a2372d929.md",
+      "destination": "/assets/notion/2dca26229f2b0facdb17.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/재무팀 Agent 38925c5d982c805c9d6dde8c5219fb80.md",
+      "destination": "/assets/notion/7e62aaacbe299e8f03ce.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365)/준법팀 Agent 38925c5d982c801689b5fb078fb33ae8.md",
+      "destination": "/assets/notion/1c2c85ae923f5ae2486b.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365) 33625c5d982c806595c9e0ad316aba2c.md",
+      "destination": "/assets/notion/cbf732b6895db9d9908b.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365) 33625c5d982c806595c9e0ad316aba2c.md",
+      "destination": "/portfolio/projects/38925c5d982c808ab13ad2d4a35ec450/"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365) 33625c5d982c806595c9e0ad316aba2c.md",
+      "destination": "/portfolio/projects/38925c5d982c805c9d6dde8c5219fb80/"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365) 33625c5d982c806595c9e0ad316aba2c.md",
+      "destination": "/portfolio/projects/38925c5d982c801689b5fb078fb33ae8/"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365) 33625c5d982c806595c9e0ad316aba2c.md",
+      "destination": "/portfolio/projects/38925c5d982c806cb23bd79a2372d929/"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 AX (M365) 33625c5d982c806595c9e0ad316aba2c.md",
+      "destination": "/portfolio/projects/38925c5d982c8096bc7de42bca3f829e/"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한 금융 지주 Redteam Agent 3ae25c5d982c80bb989dc7d933b83c9c.md",
+      "destination": "/assets/notion/eaa3a041f56594e8897d.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한캐피탈 Vertical AI Agent 3e425c5d982c809ba630d40b33d334d3.md",
+      "destination": "/assets/notion/40de622f1b4e055dc65f.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (2)/신한캐피탈 Vertical AI Agent 3e425c5d982c809ba630d40b33d334d3.md",
+      "destination": "/assets/notion/5681a7e5b09c4afe0c46.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/AWS 채용공고 분석 및 추천 모델 1ef25c5d982c80838e4fcce45d4e7df5.md",
+      "destination": "/assets/notion/2d0e9915e6f2625426d7.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/JOB Agent 35525c5d982c81ecb5bbed31c8bef741.md",
+      "destination": "/assets/notion/d626e6efd7a2499a7ced.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/JOB Agent 35525c5d982c81ecb5bbed31c8bef741.md",
+      "destination": "/assets/notion/d626e6efd7a2499a7ced.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/JOB Agent 35525c5d982c81ecb5bbed31c8bef741.md",
+      "destination": "/assets/notion/5d0ccead1d45aa69daf5.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/JOB Agent 35525c5d982c81ecb5bbed31c8bef741.md",
+      "destination": "/assets/notion/e011bba4f647cbc502be.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/JOB Agent 35525c5d982c81ecb5bbed31c8bef741.md",
+      "destination": "/assets/notion/aec1cf7bc74c43a91264.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/JOB Agent 35525c5d982c81ecb5bbed31c8bef741.md",
+      "destination": "/assets/notion/8f90cb5b30be6656d884.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/JOB Agent 35525c5d982c81ecb5bbed31c8bef741.md",
+      "destination": "/assets/notion/1d58850e4efc032483bb.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/JOB Agent 35525c5d982c81ecb5bbed31c8bef741.md",
+      "destination": "/assets/notion/f79ee992f98c47190f49.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/JOB Agent 35525c5d982c81ecb5bbed31c8bef741.md",
+      "destination": "/assets/notion/76ac7259725cb9d03529.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/RAG 성능 개선을 위한 Parser 자동 추천 시스템 35125c5d982c807b9fd0c11ddb42e458.md",
+      "destination": "/assets/notion/dbff390ad1c1f469485c.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/RAG 성능 개선을 위한 Parser 자동 추천 시스템 35125c5d982c807b9fd0c11ddb42e458.md",
+      "destination": "/assets/notion/dbff390ad1c1f469485c.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/RAG 성능 개선을 위한 Parser 자동 추천 시스템 35125c5d982c807b9fd0c11ddb42e458.md",
+      "destination": "/assets/notion/2edcd1f3e8293c7e6166.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/RAG 성능 개선을 위한 Parser 자동 추천 시스템 35125c5d982c807b9fd0c11ddb42e458.md",
+      "destination": "/assets/notion/abb59d291a0fcbe2508a.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/RAG 성능 개선을 위한 Parser 자동 추천 시스템 35125c5d982c807b9fd0c11ddb42e458.md",
+      "destination": "/assets/notion/582870e36abcb0561acb.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/RAG 성능 개선을 위한 Parser 자동 추천 시스템 35125c5d982c807b9fd0c11ddb42e458.md",
+      "destination": "/assets/notion/42ae0eb29203f5c9136e.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/RAG 성능 개선을 위한 Parser 자동 추천 시스템 35125c5d982c807b9fd0c11ddb42e458.md",
+      "destination": "/assets/notion/311ff0d47d9d95fc7206.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/RAG 성능 개선을 위한 Parser 자동 추천 시스템 35125c5d982c807b9fd0c11ddb42e458.md",
+      "destination": "/assets/notion/49f673038580c76ebb0c.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/주식분석에이전트 3b225c5d982c8071978fd180613bd4d0.md",
+      "destination": "/assets/notion/f3ce4d40c2bc34614db4.png"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok)/ㅎㅎㅎ (3)/혐오성 댓글 분류기 1ef25c5d982c810aa7f2e9f788e5ff8d.md",
+      "destination": "/assets/notion/dae142b9ef53f3983bac.jpg"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok) 60fff41fc93e410a90bf3a641495a981.md",
+      "destination": "/assets/notion/b7c558621ed805a7bcf9.pdf"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok) 60fff41fc93e410a90bf3a641495a981.md",
+      "destination": "/portfolio/research/"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok) 60fff41fc93e410a90bf3a641495a981.md",
+      "destination": "/portfolio/projects/hdc/"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok) 60fff41fc93e410a90bf3a641495a981.md",
+      "destination": "/portfolio/projects/shinhan/"
+    },
+    {
+      "source": "박현석 (Park Hyun Seok) 60fff41fc93e410a90bf3a641495a981.md",
+      "destination": "/portfolio/projects/personal/"
+    }
+  ],
+  "groups": [
+    {
+      "title": "연구·논문",
+      "count": 12
+    },
+    {
+      "title": "HDC랩스 프로젝트",
+      "count": 8
+    },
+    {
+      "title": "신한 금융권 AX",
+      "count": 8
+    },
+    {
+      "title": "개인 프로젝트",
+      "count": 5
+    }
+  ]
+}

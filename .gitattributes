@@ -1,0 +1,3 @@
+# Keep the imported source archive and attachments byte-for-byte on checkout.
+docs/notion-source/** -text
+assets/notion/** -text

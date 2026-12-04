@@ -1,0 +1,16 @@
+<div class="portfolio-groups">
+  {% assign profile_page = site.pages | where: 'url', '/portfolio/' | first %}
+  {% assign portfolio_groups = profile_page.portfolio_groups | default: site.data.portfolio.groups %}
+  {% for group in portfolio_groups %}
+  {% assign group_entries = site.pages | where_exp: 'item', 'item.layout == "portfolio-entry"' | where_exp: 'item', 'item.group_id == group.id' %}
+  {% assign group_work = group_entries | where_exp: 'item', 'item.cover_image != ""' | first %}
+  {% assign group_cover = group.cover_image | default: group_work.cover_image %}
+  <a class="portfolio-group-choice" href="{{ group.url | relative_url }}">
+    <div class="group-choice-copy">
+    {% if group.logo_url and group.logo_url != '' %}<div class="group-logo"><img data-logo src="{% if group.logo_url contains 'https://' %}{{ group.logo_url | escape }}{% else %}{{ group.logo_url | relative_url }}{% endif %}" alt="{{ group.title | escape }} 로고" loading="lazy"></div>{% endif %}
+    <div class="group-choice-heading"><h3>{{ group.title | escape }}</h3><span class="group-count">{{ group_entries.size }}개</span></div>
+    <p>{{ group.description | escape }}</p><span class="group-choice-action">목록 보기 <span aria-hidden="true">→</span></span></div>
+    {% if group_cover and group_cover != '' %}<div class="group-cover"><img src="{% if group_cover contains 'https://' %}{{ group_cover | escape }}{% else %}{{ group_cover | relative_url }}{% endif %}" alt="{{ group.title | escape }} 프로젝트 화면" loading="lazy"></div>{% endif %}
+  </a>
+  {% endfor %}
+</div>

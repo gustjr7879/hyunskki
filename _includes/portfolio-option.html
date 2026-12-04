@@ -1,0 +1,11 @@
+{% assign children = entries | where: 'parent_url', entry.url %}
+<article class="project-option" data-project-option data-tags="{{ entry.tags_text | escape }}">
+  <a class="project-option-link" href="{{ entry.url | relative_url }}">
+    {% if entry.cover_image and entry.cover_image != '' %}<div class="project-option-image"><img src="{% if entry.cover_image contains 'https://' %}{{ entry.cover_image | escape }}{% else %}{{ entry.cover_image | relative_url }}{% endif %}" alt="{{ entry.title | escape }} 화면" loading="lazy"></div>{% endif %}
+    <div class="project-option-meta"><span>{{ entry.year | escape }}</span><span aria-hidden="true">↗</span></div>
+    <h2>{{ entry.title | escape }}</h2>
+    {% if entry.excerpt != '' %}<p>{{ entry.excerpt | escape }}</p>{% endif %}
+    {% if entry.kind != '' %}<span class="project-kind">{{ entry.kind | escape }}</span>{% endif %}
+  </a>
+  {% if children.size != 0 %}<nav class="project-children" aria-label="{{ entry.title | escape }} 세부 프로젝트"><p>세부 프로젝트 · {{ children.size }}</p><ul>{% for child in children %}<li><a href="{{ child.url | relative_url }}" data-tags="{{ child.tags_text | escape }}">{{ child.title | escape }} <span aria-hidden="true">↗</span></a></li>{% endfor %}</ul></nav>{% endif %}
+</article>
