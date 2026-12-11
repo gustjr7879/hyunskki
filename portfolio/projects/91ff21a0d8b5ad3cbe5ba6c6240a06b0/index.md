@@ -9,9 +9,14 @@ year: ""
 role: "개발"
 kind: "사내 프로젝트"
 tags_text: "Dagster, Cube, Semantic Layer, MCP, LLM, AI Analyst"
-cover_image: ""
+cover_image: "/assets/uploads/1796975860355-3c8693e1-bd23-4f5e-bbe7-592334da8365.png"
 featured: false
+category: "우리투자증권"
+last_modified_at: "2026-12-11T07:57:48.451Z"
 ---
+
+![스크린샷 2026-12-11 165715.png](/hyunskki/assets/uploads/1796975860355-3c8693e1-bd23-4f5e-bbe7-592334da8365.png)
+
 ## 프로젝트 개요
 
 증권업 데이터를 수집·적재·정제해 데이터 마트를 만드는 파이프라인을 구축했습니다. 데이터 마트 위에 semantic layer를 연결하고, Agent가 데이터를 조회할 수 있도록 MCP로 제공했습니다. 이를 바탕으로 데이터 탐색과 분석을 지원하는 AI Analyst를 개발해 내부에 제공했습니다.
