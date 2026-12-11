@@ -197,22 +197,37 @@
   }
   function fromBase64(encoded) { return new TextDecoder().decode(Uint8Array.from(atob(encoded.replace(/\s/g, '')), (c) => c.charCodeAt(0))); }
   class GitHubClient {
-    constructor({ owner, repo, branch, fetchImpl = globalThis.fetch }) { Object.assign(this, { owner, repo, branch, fetchImpl }); this.token = ''; this.user = null; }
+    constructor({ owner, repo, branch, fetchImpl = globalThis.fetch }) {
+      Object.assign(this, { owner, repo, branch });
+      // Browser fetch requires its global receiver even when stored on a client.
+      this.fetchImpl = fetchImpl.bind(globalThis);
+      this.token = ''; this.user = null;
+    }
     get prefix() { return `/repos/${encodeURIComponent(this.owner)}/${encodeURIComponent(this.repo)}`; }
     async request(path, options = {}) {
       if (!this.token) throw new Error('먼저 GitHub 계정으로 로그인해 주세요.');
       const controller = new AbortController(); const timer = setTimeout(() => controller.abort(), 20000);
       try {
-        const response = await this.fetchImpl(`https://api.github.com${path}`, { ...options, cache: 'no-store', signal: controller.signal, headers: { Accept: 'application/vnd.github+json', Authorization: `Bearer ${this.token}`, 'X-GitHub-Api-Version': '2022-11-28', ...(options.body ? { 'Content-Type': 'application/json' } : {}) } });
+        let response;
+        try {
+          response = await this.fetchImpl(`https://api.github.com${path}`, { ...options, cache: 'no-store', signal: controller.signal, headers: { Accept: 'application/vnd.github+json', Authorization: `Bearer ${this.token}`, 'X-GitHub-Api-Version': '2022-11-28', ...(options.body ? { 'Content-Type': 'application/json' } : {}) } });
+        } catch (error) {
+          if (error.name === 'AbortError') throw Object.assign(new Error('GitHub 응답 시간이 초과되었습니다. 글은 편집기에 남아 있습니다. 저장소의 반영 여부를 확인한 뒤 다시 시도해 주세요.'), { code: 'GITHUB_TIMEOUT' });
+          if (error instanceof TypeError) {
+            if (/illegal invocation|incorrect this|incompatible receiver/i.test(error.message)) throw Object.assign(new Error('브라우저 요청 처리 중 오류가 발생했습니다. 페이지를 강력 새로고침한 뒤 다시 로그인해 주세요. 작성 내용은 편집기에 남아 있습니다.'), { code: 'GITHUB_CLIENT_ERROR' });
+            throw Object.assign(new Error('GitHub API 요청을 완료하지 못했습니다. 연결 차단 또는 브라우저 오류일 수 있으며, 토큰 인증 결과는 아직 확인되지 않았습니다. 작성 내용은 편집기에 남아 있습니다.'), { code: 'GITHUB_NETWORK_ERROR' });
+          }
+          throw error;
+        }
         if (!response.ok) {
           const messages = { 401: '토큰이 만료되었거나 올바르지 않습니다. 다시 로그인해 주세요.', 403: '저장소 접근이 거부되었습니다. 토큰의 저장소 선택과 Contents: Read and write 권한, API 사용 한도를 확인해 주세요.', 404: '저장소 또는 글을 찾을 수 없습니다. 토큰의 저장소 접근 권한도 확인해 주세요.', 409: '다른 곳에서 글이 변경되었습니다. 현재 글을 .md로 내려받은 뒤 최신 글을 다시 열어 주세요.', 422: '저장할 수 없습니다. 파일 이름, 날짜와 브랜치 보호 규칙을 확인해 주세요.' };
           const error = new Error(messages[response.status] || `GitHub 요청에 실패했습니다 (${response.status}). 잠시 후 다시 시도해 주세요.`); error.status = response.status; throw error;
         }
-        return response.status === 204 ? null : await response.json();
-      } catch (error) {
-        if (error.name === 'AbortError') throw new Error('GitHub 응답 시간이 초과되었습니다. 글은 편집기에 남아 있습니다. 저장소의 반영 여부를 확인한 뒤 다시 시도해 주세요.');
-        if (error instanceof TypeError) throw new Error('GitHub에 연결할 수 없습니다. 인터넷 연결을 확인해 주세요. 글은 편집기에 남아 있습니다.');
-        throw error;
+        try { return response.status === 204 ? null : await response.json(); }
+        catch (error) {
+          if (error.name === 'AbortError') throw Object.assign(new Error('GitHub 응답 시간이 초과되었습니다. 글은 편집기에 남아 있습니다. 저장소의 반영 여부를 확인한 뒤 다시 시도해 주세요.'), { code: 'GITHUB_TIMEOUT' });
+          throw Object.assign(new Error('GitHub 응답을 읽을 수 없습니다. 잠시 후 다시 시도해 주세요. 작성 내용은 편집기에 남아 있습니다.'), { code: 'GITHUB_RESPONSE_ERROR' });
+        }
       } finally { clearTimeout(timer); }
     }
     async login(token) {

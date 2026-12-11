@@ -3,6 +3,7 @@ const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
+const vm = require('node:vm');
 const C = require('../assets/js/editor-core.js');
 const response = (status, value) => ({ ok: status >= 200 && status < 300, status, json: async () => value });
 function clientFor(responses) {
@@ -52,6 +53,38 @@ test('only the configured owner with repository push permission can connect', as
   assert.equal(wrong.client.token, ''); assert.equal(wrong.calls.length, 1);
   const readOnly = clientFor([[200, { login: 'owner' }], [200, { permissions: { push: false } }]]);
   await assert.rejects(readOnly.client.login('secret'), /쓰기 권한/); assert.equal(readOnly.client.token, '');
+});
+test('browser default fetch receives the global object during owner login', async () => {
+  const context = vm.createContext({ AbortController, setTimeout, clearTimeout });
+  vm.runInContext(`
+    globalThis.requests = [];
+    globalThis.fetch = async function (url, options) {
+      if (this !== globalThis) throw new TypeError("Failed to execute 'fetch' on 'Window': Illegal invocation");
+      requests.push({ url, authorization: options.headers.Authorization });
+      return { ok: true, status: 200, json: async () => url.endsWith('/user') ? { login: 'owner' } : { permissions: { push: true } } };
+    };
+  `, context);
+  vm.runInContext(fs.readFileSync(require.resolve('../assets/js/editor-core.js'), 'utf8'), context);
+  const user = await vm.runInContext(`new BlogEditor.GitHubClient({ owner: 'owner', repo: 'blog', branch: 'main' }).login('fake-token')`, context);
+  assert.equal(user.login, 'owner');
+  assert.equal(context.requests.length, 2);
+  assert.equal(context.requests[0].url, 'https://api.github.com/user');
+  assert.equal(context.requests[1].url, 'https://api.github.com/repos/owner/blog');
+  assert.ok(context.requests.every(request => request.authorization === 'Bearer fake-token'));
+});
+test('authentication, request and response failures remain distinct and clear the token', async () => {
+  const unauthorized = clientFor([[401, {}]]).client;
+  await assert.rejects(unauthorized.login('fake-token'), error => error.status === 401 && /토큰/.test(error.message));
+  assert.equal(unauthorized.token, '');
+  for (const [fetchImpl, code] of [
+    [async () => { throw new TypeError('Failed to fetch'); }, 'GITHUB_NETWORK_ERROR'],
+    [async () => { throw new TypeError('Illegal invocation'); }, 'GITHUB_CLIENT_ERROR'],
+    [async () => ({ ok: true, status: 200, json: async () => { throw new TypeError('Response decode failed'); } }), 'GITHUB_RESPONSE_ERROR']
+  ]) {
+    const client = new C.GitHubClient({ owner: 'owner', repo: 'blog', branch: 'main', fetchImpl });
+    await assert.rejects(client.login('fake-token'), error => error.code === code && !error.message.includes('fake-token'));
+    assert.equal(client.token, ''); assert.equal(client.user, null);
+  }
 });
 test('create and edit use the selected branch, base64 and SHA; logout clears credentials', async () => {
   const { client, calls } = clientFor([[200, { login: 'OWNER' }], [200, { permissions: { push: true } }], [404, {}], [201, { content: { sha: 'new' } }], [200, { content: { sha: 'updated' } }]]);
