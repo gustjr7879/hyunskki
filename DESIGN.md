@@ -12,13 +12,13 @@ Career rows align period, original logo and company/role. Current employment is 
 
 ## Browsing hierarchy
 
-Landing choices are fully clickable bordered cards with persistent blue action labels and arrows. Hover and keyboard focus add a stronger border, shadow and slight lift. Header navigation uses outlined pill links and a filled current-page state. The header can grow when navigation wraps on narrow screens.
+Landing choices are fully clickable bordered cards with persistent blue action labels and arrows. Buttons and navigation have 2px corners, while interactive project cards have 3px corners. Hover and keyboard focus strengthen borders and underline action text. Cards use white backgrounds without floating shadows or lift animations. Header navigation uses rectangular outlined links and a filled current-page state. The header can grow when navigation wraps on narrow screens. References: [IBM Carbon button specifications](https://carbondesignsystem.com/components/button/style/) and [GOV.UK buttons](https://design-system.service.gov.uk/components/button/).
 
 Profile and contact -> project group -> compact choices -> details. Five editable group configurations cover Woori, Shinhan, HDC LABS, personal work and research. Woori has four owner-described projects: data mart / AI Analyst, ontology, organizational / work knowledge map Agent, and research Agent. Dates and performance metrics were not supplied and are omitted. The original 33 details remain: research 12, HDC 8, Shinhan 8 including five M365 department children, personal 5.
 
 Group choices use two columns on desktop and one on mobile, mixing text and a small actual project capture. A group representative image may be set explicitly or derived from the first project image. Inner choices use three columns on desktop and two below 900px; below 360px they use one. Full titles remain readable, descriptions are clamped to two lines. Project covers may be changed separately from the body.
 
-Parent-child relationships and all static links work without JavaScript. Local search retains a matching child's parent context. Project thumbnails have a slight hover scale, and landing cards have a slight lift. Reduced motion removes the animation and landing transforms.
+Parent-child relationships and all static links work without JavaScript. Local search retains a matching child's parent context. Project thumbnails have a slight hover scale; reduced motion removes the transition. Landing cards remain stationary in all interaction states.
 
 ## Editing and persistence
 

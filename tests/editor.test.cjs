@@ -86,6 +86,29 @@ test('authentication, request and response failures remain distinct and clear th
     assert.equal(client.token, ''); assert.equal(client.user, null);
   }
 });
+test('browser requests keep preflight headers minimal and anonymous checks never send the token', async () => {
+  const calls = [], stages = [];
+  const client = new C.GitHubClient({ owner: 'owner', repo: 'blog', branch: 'main', fetchImpl: async (url, options) => {
+    calls.push({ url, options });
+    for (const name of Object.keys(options.headers || {})) assert.ok(['Accept', 'Authorization', 'Content-Type'].includes(name));
+    return response(200, url.endsWith('/user') ? { login: 'owner' } : { permissions: { push: true } });
+  } });
+  await client.login('fake-token', { onProgress: stage => stages.push(stage) });
+  assert.deepEqual(stages, ['account', 'repository']);
+  assert.equal(calls[0].options.credentials, 'omit'); assert.equal(calls[0].options.mode, 'cors');
+  assert.deepEqual(await client.checkConnection(), { reachable: true, status: 200 });
+  assert.equal(calls.at(-1).url, 'https://api.github.com/zen');
+  assert.equal(calls.at(-1).options.headers, undefined);
+  assert.equal(client.token, 'fake-token'); assert.equal(client.user.login, 'owner');
+});
+test('hidden characters in a pasted token are rejected before sending a request', async () => {
+  const { client, calls } = clientFor([]);
+  for (const token of ['fake token', 'fake\ntoken', 'fake\u200btoken']) {
+    await assert.rejects(client.login(token), error => error.code === 'GITHUB_TOKEN_FORMAT' && error.stage === 'input' && !error.message.includes(token));
+    assert.equal(client.token, '');
+  }
+  assert.equal(calls.length, 0);
+});
 test('create and edit use the selected branch, base64 and SHA; logout clears credentials', async () => {
   const { client, calls } = clientFor([[200, { login: 'OWNER' }], [200, { permissions: { push: true } }], [404, {}], [201, { content: { sha: 'new' } }], [200, { content: { sha: 'updated' } }]]);
   await client.login('secret'); await client.write('_posts/2026-12-03-연구.md', C.toBase64('본문'));

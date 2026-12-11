@@ -4,6 +4,7 @@
   if (!root) return;
   const C = window.BlogEditor;
   const $ = (id) => document.getElementById(id);
+  const editorVersion = '20261211-auth-diagnostics';
   const fields = { title: $('post-title'), excerpt: $('post-excerpt'), tags: $('post-tags'), date: $('post-date'), slug: $('post-slug'), body: $('post-body') };
   const extraFields = { group_id: $('portfolio-group'), year: $('portfolio-year'), role: $('portfolio-role'), kind: $('portfolio-kind'), cover_image: $('portfolio-cover_image'), featured: $('portfolio-featured'), ...Object.fromEntries(C.profileKeys.map((key) => [key, $(`portfolio-${key}`)])) };
   const params = new URLSearchParams(location.search);
@@ -169,12 +170,33 @@
     quote: () => insert('\n> ', '\n', '인용문'), list: () => insert('\n- ', '\n', '목록 항목'),
     link: () => insert('[', '](https://example.com)', '링크 이름'), code: () => insert('\n```python\n', '\n```\n', '# 코드를 입력하세요')
   };
+  async function showConnectionCheck(failure = null) {
+    const result = $('connection-result'); result.hidden = false;
+    result.textContent = '이 페이지에서 GitHub API에 연결할 수 있는지 확인하는 중…';
+    const check = await client.checkConnection();
+    const lines = [`관리자 버전: ${editorVersion}`];
+    if (failure) lines.push(`실패 단계: ${failure.stage === 'repository' ? '저장소 권한 확인' : '계정 확인'} · ${failure.code || 'UNKNOWN'}`);
+    if (check.reachable) {
+      lines.push(`토큰 없는 API 요청: 응답 수신 (HTTP ${check.status})`);
+      if (failure) lines.push('기본 API는 응답하지만 로그인 요청은 완료되지 않았습니다. 브라우저 Console의 api.github.com 관련 오류를 확인해 주세요. 토큰과 요청 헤더는 공유하지 마세요.');
+    } else {
+      lines.push(`토큰 없는 API 요청: 응답 미수신 (${check.code})`);
+      lines.push('API 직접 열기는 되는데 이 검사가 실패하면, 관리자 페이지에서 보내는 요청이 차단되는지 브라우저 Console에서 확인해야 합니다.');
+    }
+    result.textContent = lines.join('\n');
+  }
+  $('check-connection').addEventListener('click', async () => {
+    if (busy) return;
+    setBusy(true);
+    try { await showConnectionCheck(); } finally { setBusy(false); }
+  });
   $('login-form').addEventListener('submit', async (event) => {
     event.preventDefault(); if (busy) return;
     const token = $('github-token').value; $('github-token').value = '';
+    $('connection-result').hidden = true;
     setBusy(true); message('계정과 저장소 권한을 확인하는 중…', 'info', 'login-message');
     try {
-      const user = await client.login(token);
+      const user = await client.login(token, { onProgress: stage => message(stage === 'account' ? '1/2 · GitHub 계정을 확인하는 중…' : '2/2 · 저장소 쓰기 권한을 확인하는 중…', 'info', 'login-message') });
       $('account-state').textContent = `${user.login} · 연결됨`;
       $('logout').hidden = false; $('reload-posts').hidden = false;
       updateContext();
@@ -190,6 +212,7 @@
       $('auth-summary').textContent = 'GitHub 계정으로 연결'; posts = []; renderPosts();
       $('posts-hint').textContent = '로그인하면 기존 글을 불러옵니다.';
       message(error.message, 'error', 'login-message');
+      if (['GITHUB_NETWORK_ERROR', 'GITHUB_TIMEOUT', 'GITHUB_CLIENT_ERROR'].includes(error.code)) await showConnectionCheck(error);
     }
     finally { setBusy(false); }
   });

@@ -210,7 +210,8 @@
       try {
         let response;
         try {
-          response = await this.fetchImpl(`https://api.github.com${path}`, { ...options, cache: 'no-store', signal: controller.signal, headers: { Accept: 'application/vnd.github+json', Authorization: `Bearer ${this.token}`, 'X-GitHub-Api-Version': '2022-11-28', ...(options.body ? { 'Content-Type': 'application/json' } : {}) } });
+          // Keep browser preflight headers minimal: no optional API-version header.
+          response = await this.fetchImpl(`https://api.github.com${path}`, { ...options, mode: 'cors', credentials: 'omit', cache: 'no-store', signal: controller.signal, headers: { Accept: 'application/vnd.github+json', Authorization: `Bearer ${this.token}`, ...(options.body ? { 'Content-Type': 'application/json' } : {}) } });
         } catch (error) {
           if (error.name === 'AbortError') throw Object.assign(new Error('GitHub 응답 시간이 초과되었습니다. 글은 편집기에 남아 있습니다. 저장소의 반영 여부를 확인한 뒤 다시 시도해 주세요.'), { code: 'GITHUB_TIMEOUT' });
           if (error instanceof TypeError) {
@@ -230,15 +231,31 @@
         }
       } finally { clearTimeout(timer); }
     }
-    async login(token) {
-      this.logout(); this.token = token.trim();
+    async checkConnection() {
+      const controller = new AbortController(); const timer = setTimeout(() => controller.abort(), 8000);
       try {
+        // Deliberately omit all authentication headers, even when already logged in.
+        const response = await this.fetchImpl('https://api.github.com/zen', { mode: 'cors', credentials: 'omit', cache: 'no-store', signal: controller.signal });
+        return { reachable: true, status: response.status };
+      } catch (error) {
+        return { reachable: false, code: error.name === 'AbortError' ? 'GITHUB_TIMEOUT' : 'GITHUB_NETWORK_ERROR' };
+      } finally { clearTimeout(timer); }
+    }
+    async login(token, { onProgress = () => {} } = {}) {
+      this.logout();
+      const value = String(token || '').trim();
+      if (!value || !/^[\x21-\x7e]+$/.test(value)) throw Object.assign(new Error('토큰 안에 공백·줄바꿈·숨은 문자가 있거나 값이 비어 있습니다. 토큰 문자열만 다시 붙여넣어 주세요.'), { code: 'GITHUB_TOKEN_FORMAT', stage: 'input' });
+      this.token = value;
+      let stage = 'account';
+      try {
+        onProgress(stage);
         const user = await this.request('/user');
         if (user.login.toLowerCase() !== this.owner.toLowerCase()) throw new Error(`${this.owner} 계정으로만 글을 관리할 수 있습니다.`);
+        stage = 'repository'; onProgress(stage);
         const repo = await this.request(this.prefix);
         if (!repo.permissions?.push) throw new Error('이 계정에 저장소 쓰기 권한이 없습니다. 토큰 권한을 확인해 주세요.');
         this.user = user; return user;
-      } catch (error) { this.logout(); throw error; }
+      } catch (error) { error.stage = stage; this.logout(); throw error; }
     }
     logout() { this.token = ''; this.user = null; }
     contentPath(path) { return `${this.prefix}/contents/${path.split('/').map(encodeURIComponent).join('/')}`; }

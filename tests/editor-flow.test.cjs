@@ -28,6 +28,7 @@ function harness(responses, options = {}) {
   const storage = new Map(); const calls = []; let schedule = 0;
   const fetchImpl = async (url, options) => {
     calls.push({ url, ...options }); const next = responses.shift(); assert.ok(next, `Unexpected request: ${url}`);
+    if (next instanceof Error) throw next;
     return { status: next[0], ok: next[0] >= 200 && next[0] < 300, json: async () => next[1] };
   };
   const context = {
@@ -65,6 +66,19 @@ test('actual UI handlers format Markdown, authenticate, publish and clear the sa
   assert.equal(e['publish-post'].disabled, false); assert.match(e['editor-message'].textContent, /저장했습니다/);
   assert.ok([...h.storage.values()].every((text) => !text.includes('fake-token')));
   assert.equal(JSON.parse([...h.storage.values()][0]).new, undefined);
+});
+test('failed login shows its stage and an anonymous connectivity result without exposing the token', async () => {
+  const h = harness([new TypeError('Failed to fetch'), [200, {}]]); const e = h.elements;
+  e['github-token'].value = 'fake-token'; await e['login-form'].fire('submit');
+  assert.equal(e['editor-workspace'].hidden, true);
+  assert.equal(e['connection-result'].hidden, false);
+  assert.match(e['connection-result'].textContent, /계정 확인/);
+  assert.match(e['connection-result'].textContent, /HTTP 200/);
+  assert.match(e['connection-result'].textContent, /20261211-auth-diagnostics/);
+  assert.ok(!e['connection-result'].textContent.includes('fake-token'));
+  assert.equal(h.calls.length, 2); assert.ok(h.calls[1].url.endsWith('/zen'));
+  assert.equal(h.calls[1].headers, undefined); assert.equal(e['github-token'].value, '');
+  assert.equal(e['login-button'].disabled, false);
 });
 test('logged-out publish is blocked; stale edit keeps the body, draft and original SHA', async () => {
   const original = '---\nlayout: post\ntitle: Existing\ndate: 2022-12-01\n---\nOld body';
