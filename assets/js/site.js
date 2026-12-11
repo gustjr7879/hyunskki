@@ -4,6 +4,7 @@ document.querySelectorAll('[data-logo]').forEach(img => {
   const hide = () => { img.hidden = true; };
   img.addEventListener('error', hide);
   if (img.complete && !img.naturalWidth) hide();
+  if (window.LogoImages) window.LogoImages.prepare(img);
 });
 // Project browsing is a local filter; normal links work without JavaScript.
 (() => {

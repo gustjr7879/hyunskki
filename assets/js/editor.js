@@ -14,7 +14,7 @@
   const storageKey = `hyunskki:drafts:${root.dataset.owner}/${root.dataset.repo}`;
   let state = { path: '', sha: '', original: '' };
   let busy = false, dirty = false, slugEdited = false, posts = [], timer;
-  let blockMode = true, imageTarget = null, groupsFromRepository = false;
+  let blockMode = true, imageTarget = null, imageIsLogo = false, groupsFromRepository = false;
   let activeGroups = Object.entries(C.portfolioGroups).map(([id, group]) => ({ id, ...group, description: '', logo_url: '' }));
   let pageModel = { experience: [], portfolio_groups: activeGroups };
   const pageEditor = new window.PageEditor.Editor({ element: $('profile-page-editor'), baseurl: root.dataset.baseurl, onUpload: requestImage, onChange: () => {
@@ -31,7 +31,16 @@
     return isPortfolio() ? C.serializePortfolioDocument({ ...data, original: state.original, path: currentPath(), newEntry: !state.sha }) : C.serializeDocument({ ...data, original: state.original, newPost: !state.path });
   }
   function draftID() { return state.path || (isPortfolio() ? 'portfolio:new' : 'new'); }
+  function updateAccess() {
+    const authenticated = !!client.user;
+    $('editor-workspace').hidden = !authenticated;
+    $('editor-workspace').inert = !authenticated;
+    $('login-required').hidden = authenticated;
+    $('logout').hidden = !authenticated;
+    $('reload-posts').hidden = !authenticated;
+  }
   function updateContext() {
+    updateAccess();
     const profile = isPortfolio() && state.path === 'portfolio/index.md';
     $('content-type').value = contentType;
     $('blog-date-field').hidden = isPortfolio(); $('blog-slug-field').hidden = isPortfolio();
@@ -175,7 +184,8 @@
       const edit = new URLSearchParams(location.search).get('edit');
       if (edit && !state.path && !dirty) await openPost(edit);
     } catch (error) {
-      $('account-state').textContent = '로그인 전 · 이 기기에 작성'; $('logout').hidden = true; $('reload-posts').hidden = true;
+      client.logout(); updateAccess();
+      $('account-state').textContent = '관리자 로그인 필요';
       $('delete-post').hidden = true;
       $('auth-summary').textContent = 'GitHub 계정으로 연결'; posts = []; renderPosts();
       $('posts-hint').textContent = '로그인하면 기존 글을 불러옵니다.';
@@ -184,12 +194,14 @@
     finally { setBusy(false); }
   });
   $('logout').addEventListener('click', () => {
+    saveDraft();
     client.logout(); posts = []; renderPosts();
-    $('account-state').textContent = '로그인 전 · 이 기기에 작성'; $('logout').hidden = true; $('reload-posts').hidden = true;
+    updateAccess();
+    $('account-state').textContent = '관리자 로그인 필요';
     $('delete-post').hidden = true;
     $('posts-hint').textContent = '로그인하면 기존 글을 불러옵니다.';
     $('auth-summary').textContent = 'GitHub 계정으로 연결'; $('auth-panel').open = true;
-    message('로그아웃했습니다. 작성 중인 글은 편집기에 남아 있습니다.');
+    message('로그아웃했습니다. 편집기는 다시 로그인하면 표시됩니다.', 'info', 'login-message');
   });
   $('new-post').addEventListener('click', () => { if (allowSwitch()) { loadFields({}); message(''); history.replaceState(null, '', `${location.pathname}?mode=${contentType}`); fields.title.focus(); } });
   $('content-type').addEventListener('change', async () => {
@@ -218,6 +230,7 @@
     root.querySelectorAll('button[data-mode]').forEach((item) => item.setAttribute('aria-pressed', String(item === button))); preview();
   }));
   document.addEventListener('keydown', (event) => {
+    if (!client.user) return;
     if (!(event.ctrlKey || event.metaKey) || busy) return;
     const key = event.key.toLowerCase();
     if (key === 's') { event.preventDefault(); saveDraft(); }
@@ -265,21 +278,23 @@
       changed(); message('새 글로 가져왔습니다. 제목과 발행일을 확인한 뒤 발행해 주세요.');
     } catch { message('파일을 읽지 못했습니다. UTF-8 마크다운 파일인지 확인해 주세요.', 'error'); }
   });
-  function requestImage(target = null) {
+  function requestImage(target = null, { logo = false } = {}) {
     if (!client.user) { message('이미지를 업로드하려면 먼저 GitHub 계정으로 로그인해 주세요.', 'error'); $('auth-panel').open = true; return; }
-    imageTarget = target;
+    imageTarget = target; imageIsLogo = logo;
     $('image-file').click();
   }
   $('upload-image').addEventListener('click', () => requestImage());
   $('upload-cover').addEventListener('click', () => requestImage(url => { extraFields.cover_image.value = url; changed(); }));
   $('image-file').addEventListener('change', async (event) => {
-    const file = event.target.files[0]; event.target.value = ''; const target = imageTarget; imageTarget = null; if (!file) return;
+    const file = event.target.files[0]; event.target.value = ''; const target = imageTarget, logo = imageIsLogo; imageTarget = null; imageIsLogo = false; if (!file) return;
+    if (!client.user || busy) return;
     const extensions = { 'image/png': 'png', 'image/jpeg': 'jpg', 'image/gif': 'gif', 'image/webp': 'webp' };
     if (!extensions[file.type] || file.size > 5 * 1024 * 1024 || !file.size) { message('PNG, JPG, GIF, WebP 파일을 선택해 주세요. 최대 크기는 5MB입니다.', 'error'); return; }
-    const path = `assets/uploads/${Date.now()}-${crypto.randomUUID()}.${extensions[file.type]}`;
+    const path = `assets/uploads/${Date.now()}-${crypto.randomUUID()}.${logo ? 'png' : extensions[file.type]}`;
     setBusy(true); message('이미지를 업로드하는 중…');
     try {
-      await client.write(path, C.bytesToBase64(new Uint8Array(await file.arrayBuffer())));
+      const upload = logo ? await window.LogoImages.normalizeFile(file) : file;
+      await client.write(path, C.bytesToBase64(new Uint8Array(await upload.arrayBuffer())));
       if (target) target('/' + path);
       else insert(`\n![`, `](${root.dataset.baseurl}/${path})\n`, file.name.replace(/[\[\]\n]/g, ''));
       message('이미지를 업로드했습니다. 페이지도 저장해 주세요.');
@@ -302,7 +317,7 @@
   });
   $('publish-post').addEventListener('click', async () => {
     if (busy) return;
-    if (!client.user) { message('블로그에 발행하려면 먼저 GitHub 계정으로 로그인해 주세요. 로그인 전에도 작성과 .md 내려받기는 가능합니다.', 'error'); $('auth-panel').open = true; $('github-token').focus(); return; }
+    if (!client.user) { message('편집하려면 먼저 관리자 계정으로 로그인해 주세요.', 'error', 'login-message'); $('auth-panel').open = true; $('github-token').focus(); return; }
     if (!fields.title.value.trim() || !fields.body.value.trim()) { message('제목과 본문을 입력해 주세요.', 'error'); return; }
     if (!isPortfolio() && (!/^\d{4}-\d{2}-\d{2}$/.test(fields.date.value) || !fields.date.validity.valid || fields.date.value > today())) { message('발행일을 오늘 또는 이전 날짜로 지정해 주세요.', 'error'); return; }
     if (!isPortfolio() && !state.path && (!fields.slug.value || C.slugify(fields.slug.value) !== fields.slug.value)) { message('파일 이름에는 한글·영문·숫자·하이픈을 사용할 수 있습니다.', 'error'); return; }

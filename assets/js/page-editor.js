@@ -57,9 +57,10 @@
       const wrapper = this.node('div', 'page-editor-logo');
       if (item[key]) {
         const img = this.node('img'); img.src = item[key].startsWith('/assets/') ? this.baseurl + item[key] : item[key]; img.alt = item.company || item.title || label; wrapper.append(img);
+        if (key === 'logo_url' && root.LogoImages) root.LogoImages.prepare(img);
       }
       wrapper.append(this.field(label, item[key], value => { item[key] = value; }));
-      wrapper.append(this.button('이미지 업로드', () => this.onUpload(url => { item[key] = url; this.emit(); this.render(); })));
+      wrapper.append(this.button('이미지 업로드', () => this.onUpload(url => { item[key] = url; this.emit(); this.render(); }, { logo: key === 'logo_url' })));
       return wrapper;
     }
     ordering(items, index, name, removable = true) {
@@ -86,6 +87,13 @@
         for (const [label, before, after, placeholder] of [['굵게', '**', '**', '내용'], ['목록', '\n- ', '', '항목'], ['링크', '[', '](https://example.com)', '링크 이름']]) {
           formats.append(this.button(label, () => { const start = input.selectionStart, end = input.selectionEnd; input.setRangeText(before + (input.value.slice(start, end) || placeholder) + after, start, end, 'end'); input.focus(); change(); }));
         }
+        formats.append(this.button('이미지 첨부', () => {
+          const start = input.selectionStart, end = input.selectionEnd;
+          this.onUpload(url => {
+            input.setRangeText(`\n![이미지](${this.baseurl}${url})\n`, start, end, 'end');
+            input.focus(); change();
+          });
+        }));
         input.addEventListener('keydown', event => {
           if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'b') { event.preventDefault(); formats.children[0].click(); }
         });

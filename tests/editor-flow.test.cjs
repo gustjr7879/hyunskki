@@ -38,7 +38,7 @@ function harness(responses, options = {}) {
     URL, URLSearchParams, Blob, TextEncoder, Date, crypto: globalThis.crypto,
     setTimeout: () => ++schedule, clearTimeout() {}, confirm: () => true
   };
-  context.window = { BlogEditor: { ...C, GitHubClient: class extends C.GitHubClient { constructor(opts) { super({ ...opts, fetchImpl }); } } }, addEventListener() {}, confirm: () => true };
+  context.window = { BlogEditor: { ...C, GitHubClient: class extends C.GitHubClient { constructor(opts) { super({ ...opts, fetchImpl }); } } }, LogoImages: { normalizeFile: async file => file }, addEventListener() {}, confirm: () => true };
   context.BlogEditor = context.window.BlogEditor;
   vm.runInNewContext(fs.readFileSync(require.resolve('../assets/js/page-editor.js'), 'utf8'), context);
   context.window.PageEditor = context.PageEditor;
@@ -71,7 +71,7 @@ test('logged-out publish is blocked; stale edit keeps the body, draft and origin
   const path = '_posts/2022-12-01-existing.md';
   const h = harness([[200, { login: 'owner' }], [200, { permissions: { push: true } }], [200, [{ type: 'file', name: '2022-12-01-existing.md', path }]], [200, { content: C.toBase64(original), encoding: 'base64', sha: 'stale' }], [409, {}]]);
   const e = h.elements;
-  await e['publish-post'].click(); assert.equal(h.calls.length, 0); assert.match(e['editor-message'].textContent, /로그인/);
+  await e['publish-post'].click(); assert.equal(h.calls.length, 0); assert.match(e['login-message'].textContent, /로그인/);
   e['github-token'].value = 'fake-token'; await e['login-form'].fire('submit');
   await e['editor-posts'].children[0].click();
   e['post-body'].value = 'My unsaved revision'; await e['post-body'].fire('input');
@@ -164,7 +164,9 @@ test('logo and PDF uploads update their fields without inserting Markdown or pub
   e['github-token'].value = 'fake'; await e['login-form'].fire('submit');
   await control(e['profile-page-editor'], '경력·로고').click(); await control(e['profile-page-editor'], '이미지 업로드').click();
   const file = { name: 'logo.png', type: 'image/png', size: 3, arrayBuffer: async () => new Uint8Array([1, 2, 3]).buffer };
+  let normalized = 0; h.window.LogoImages.normalizeFile = async image => { normalized++; return image; };
   await e['image-file'].fire('change', { target: { files: [file], value: '' } });
+  assert.equal(normalized, 1);
   assert.match(labeled(e['profile-page-editor'], '로고 주소').value, /^\/assets\/uploads\/.*\.png$/);
   await e['upload-cv'].click(); await e['cv-file'].fire('change', { target: { files: [{ ...file, name: 'cv.pdf', type: 'application/pdf' }], value: '' } });
   assert.match(e['portfolio-cv_url'].value, /^\/assets\/uploads\/.*\.pdf$/);
@@ -172,4 +174,37 @@ test('logo and PDF uploads update their fields without inserting Markdown or pub
   await e['publish-post'].click();
   const saved = C.parsePortfolioDocument(C.fromBase64(JSON.parse(h.calls.filter(call => call.method === 'PUT').at(-1).body).content));
   assert.match(saved.experience[0].logo_url, /\.png$/); assert.match(saved.cv_url, /\.pdf$/);
+});
+
+test('editor is hidden until owner and write permission checks succeed, then hides again on logout', async () => {
+  const h = harness([[200, { login: 'someone-else' }], [200, { login: 'owner' }], [200, { permissions: { push: false } }], [200, { login: 'owner' }], [200, { permissions: { push: true } }], [200, []]]);
+  const e = h.elements;
+  assert.equal(e['editor-workspace'].hidden, true); assert.equal(e['editor-workspace'].inert, true);
+  for (let attempt = 0; attempt < 2; attempt++) {
+    e['github-token'].value = 'fake'; await e['login-form'].fire('submit');
+    assert.equal(e['editor-workspace'].hidden, true); assert.equal(e['login-required'].hidden, false);
+  }
+  e['github-token'].value = 'fake'; await e['login-form'].fire('submit');
+  assert.equal(e['editor-workspace'].hidden, false); assert.equal(e['editor-workspace'].inert, false);
+  e['post-body'].value = 'Keep my draft'; await e['post-body'].fire('input');
+  await e['logout'].click();
+  assert.equal(e['editor-workspace'].hidden, true); assert.equal(e['editor-workspace'].inert, true);
+  assert.equal(e['github-token'].value, ''); assert.match([...h.storage.values()][0], /Keep my draft/);
+  const calls = h.calls.length; await e['publish-post'].click(); assert.equal(h.calls.length, calls);
+});
+
+test('section image upload inserts Markdown at the selection and persists only on page save', async () => {
+  const fixture = profileResponses([[404, {}], [201, { content: { sha: 'image' } }], [200, { content: { sha: 'saved' } }]]);
+  const h = harness(fixture.responses, { search: '?mode=portfolio&edit=portfolio/index.md' }); const e = h.elements;
+  e['github-token'].value = 'fake'; await e['login-form'].fire('submit');
+  const input = walk(e['profile-page-editor']).find(item => item.className === 'page-edit-block-body');
+  input.setSelectionRange(input.value.length, input.value.length);
+  await control(e['profile-page-editor'], '이미지 첨부').click();
+  const file = { name: 'project.png', type: 'image/png', size: 3, arrayBuffer: async () => new Uint8Array([1, 2, 3]).buffer };
+  await e['image-file'].fire('change', { target: { files: [file], value: '' } });
+  assert.equal(h.calls.filter(call => call.method === 'PUT').length, 1);
+  assert.match(e['post-body'].value, /!\[이미지\]\(\/hyunskki\/assets\/uploads\/[^)]+\.png\)/);
+  await e['publish-post'].click();
+  const saved = C.parsePortfolioDocument(C.fromBase64(JSON.parse(h.calls.filter(call => call.method === 'PUT').at(-1).body).content));
+  assert.match(saved.body, /!\[이미지\]/);
 });

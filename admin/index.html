@@ -6,8 +6,8 @@ noindex: true
 sitemap: false
 ---
 <section id="blog-editor" data-owner="{{ site.editor.owner | escape }}" data-repo="{{ site.editor.repo | escape }}" data-branch="{{ site.editor.branch | escape }}" data-baseurl="{{ site.baseurl | escape }}" data-siteurl="{{ '/' | absolute_url | escape }}">
-  <header class="page-heading admin-heading"><h1>콘텐츠 관리</h1><div class="session-state"><span id="account-state">로그인 전 · 이 기기에 작성</span> <button type="button" id="logout" class="button-quiet" hidden>로그아웃</button></div></header>
-  <label class="content-switch"><span>관리할 공간</span><select id="content-type"><option value="blog">블로그</option><option value="portfolio">포트폴리오</option></select></label>
+  <header class="page-heading admin-heading"><h1>콘텐츠 관리</h1><div class="session-state"><span id="account-state">관리자 로그인 필요</span> <button type="button" id="logout" class="button-quiet" hidden>로그아웃</button></div></header>
+  <p id="login-required" class="editor-hint">관리자 로그인 후 글·포트폴리오 편집과 이미지 첨부를 사용할 수 있습니다.</p>
   <noscript><p class="admin-noscript">편집기를 사용하려면 JavaScript를 켜 주세요.</p></noscript>
   <details class="auth-panel" id="auth-panel" open>
     <summary id="auth-summary">GitHub 계정으로 연결</summary>
@@ -18,6 +18,8 @@ sitemap: false
     <p class="auth-help" id="auth-help"><strong>{{ site.editor.owner }}</strong> 계정의 <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">Fine-grained 토큰</a>을 사용합니다. <strong>{{ site.editor.repo }}</strong> 저장소만 선택하고 <strong>Contents → Read and write</strong>를 허용해 주세요. 토큰은 현재 화면에서만 사용하며 저장하지 않습니다. 새로고침하면 다시 연결해야 합니다.</p>
     <p id="login-message" class="editor-message" role="status" aria-live="polite"></p>
   </details>
+  <div id="editor-workspace" hidden inert>
+  <label class="content-switch"><span>관리할 공간</span><select id="content-type"><option value="blog">블로그</option><option value="portfolio">포트폴리오</option></select></label>
   <div id="draft-recovery" class="draft-recovery" hidden><span>이 기기에 저장된 임시 글이 있습니다.</span><button class="button" type="button" id="restore-draft">이어서 쓰기</button><button class="button-quiet" type="button" id="discard-draft">임시 글 지우기</button></div>
   <div class="editor-shell">
     <aside class="editor-sidebar" aria-label="내 글">
@@ -88,6 +90,7 @@ sitemap: false
       <input type="file" id="image-file" accept="image/png,image/jpeg,image/gif,image/webp" hidden>
       <input type="file" id="cv-file" accept="application/pdf,.pdf" hidden>
     </div>
+  </div>
   </div>
 </section>
 <script src="{{ '/assets/js/editor-core.js' | relative_url }}" defer></script>

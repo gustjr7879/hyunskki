@@ -9,6 +9,6 @@ layout: default
     <div class="article-meta"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%Y.%m.%d' }}</time><span>Hyunskki</span>{% if page.last_modified_at %}<span>수정 {{ page.last_modified_at | date: '%Y.%m.%d' }}</span>{% endif %}</div>
   </header>
   <div class="prose">{% include article-content.html %}</div>
-  <footer class="article-footer"><a href="{{ '/blog/' | relative_url }}">← 글 목록</a><a class="text-link" href="{{ '/admin/' | relative_url }}?edit={{ page.path | url_encode }}">이 글 수정</a></footer>
+  <footer class="article-footer"><a href="{{ '/blog/' | relative_url }}">← 글 목록</a></footer>
   {% if page.previous.url %}<aside class="next-reading"><p>이전 기록</p><a href="{{ page.previous.url | relative_url }}">{{ page.previous.title | escape }} <span aria-hidden="true">↗</span></a></aside>{% endif %}
 </article>

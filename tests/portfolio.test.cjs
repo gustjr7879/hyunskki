@@ -27,7 +27,9 @@ test('portfolio groups, every imported detail page and their actual local links 
   const server = createServer(); server.listen(0, '127.0.0.1'); await once(server, 'listening');
   t.after(() => { server.closeAllConnections(); server.close(); });
   const origin = `http://127.0.0.1:${server.address().port}`;
-  const pages = ['/portfolio/', '/portfolio/projects/woori/', '/portfolio/files/', ...portfolio.groups.map(group => group.url), ...portfolio.entries.map(entry => entry.url)];
+  const woori = fs.readdirSync(path.join(root, 'portfolio/projects')).filter(id => /^[a-f0-9]{32}$/.test(id)).map(id => ({ ...C.parsePortfolioDocument(fs.readFileSync(path.join(root, 'portfolio/projects', id, 'index.md'), 'utf8')), url: `/portfolio/projects/${id}/` })).filter(entry => entry.group_id === 'woori');
+  assert.equal(woori.length, 4);
+  const pages = ['/portfolio/', '/portfolio/projects/woori/', '/portfolio/files/', ...portfolio.groups.map(group => group.url), ...portfolio.entries.map(entry => entry.url), ...woori.map(entry => entry.url)];
   const checked = new Set();
   for (const route of pages) {
     const response = await fetch(origin + '/hyunskki' + route); const html = await response.text();
@@ -40,7 +42,10 @@ test('portfolio groups, every imported detail page and their actual local links 
       assert.doesNotMatch(html, /data-scene|data-reveal|data-story|사람과 일|이어서 이야기해요/);
       assert.doesNotMatch(html, /현재는.*신한DS.*근무중/);
     }
-    if (route === '/portfolio/projects/woori/') { assert.match(html, /등록된 항목이 없습니다/); assert.ok(!html.includes('class="project-option"')); }
+    if (route === '/portfolio/projects/woori/') {
+      assert.doesNotMatch(html, /등록된 항목이 없습니다/); assert.equal((html.match(/class="project-option"/g) || []).length, 4);
+      for (const entry of woori) assert.ok(html.includes(entry.title));
+    }
     const group = portfolio.groups.find(group => group.url === route);
     if (group) {
       const links = [...html.matchAll(/href="([^"?]+)"/g)].map(match => match[1]);
@@ -51,7 +56,7 @@ test('portfolio groups, every imported detail page and their actual local links 
         assert.match(html, /세부 프로젝트 · 5/);
       }
     }
-    if (portfolio.entries.some(entry => entry.url === route)) assert.ok(html.includes('edit=' + encodeURIComponent(route.slice(1) + 'index.md')));
+    assert.doesNotMatch(html, /[?&](?:amp;)?edit=|페이지 편집|섹션 편집|이 항목 수정/);
     for (const match of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
       const url = new URL(match[1].replace(/&amp;/g, '&'), response.url);
       if (url.origin !== origin || url.hash || url.pathname.endsWith('/feed.xml')) continue;

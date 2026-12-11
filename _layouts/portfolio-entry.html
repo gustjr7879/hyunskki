@@ -14,5 +14,5 @@ layout: default
   <div class="prose">{{ content }}</div>
   {% assign child_entries = site.pages | where_exp: 'item', 'item.layout == "portfolio-entry"' | where: 'parent_url', page.url | sort: 'title' %}
   {% if child_entries.size != 0 %}<section class="related-projects" aria-labelledby="related-projects-heading"><h2 id="related-projects-heading">세부 프로젝트</h2><ul>{% for child in child_entries %}<li><a href="{{ child.url | relative_url }}">{{ child.title | escape }} <span aria-hidden="true">↗</span></a></li>{% endfor %}</ul></section>{% endif %}
-  <footer class="article-footer"><a href="{{ parent_url | relative_url }}">← {{ parent_title | escape }}</a><a href="{{ '/admin/' | relative_url }}?mode=portfolio&amp;edit={{ page.path | url_encode }}">이 항목 수정</a></footer>
+  <footer class="article-footer"><a href="{{ parent_url | relative_url }}">← {{ parent_title | escape }}</a></footer>
 </article>
