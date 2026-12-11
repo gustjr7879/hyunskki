@@ -6,17 +6,19 @@ A white and blue product-style portfolio and blog. Identity and contacts come fi
 
 White #ffffff, blue #245ee9, dark text #19283a, secondary text #62748a, rules #e4ebf3 and a restrained pale-blue wash. No scrolling color changes, full-screen scenes or decorative hero artwork. The actual imported project images provide visual context.
 
-Pretendard v1.3.9 uses the dynamic-subset CDN documented by its author, with system sans-serif fallbacks. The hyunskki. wordmark is 34px on desktop and 30px on mobile. A 1120px shell holds a 46px Korean name, 20px English name and 16px introduction. Reading sections use a left label and a right content column. The mobile name is 39px and sections become one column.
+Pretendard v1.3.9 uses the dynamic-subset CDN documented by its author, with system sans-serif fallbacks. The hyunskki. wordmark is 32px on desktop and 28px on mobile. A 1120px shell holds a 46px Korean name, 20px English name and 16px introduction. Reading sections use a left label and a right content column. The mobile name is 39px and sections become one column.
 
-Career rows align period, original logo and company/role. Current employment is marked in blue. The latest user statement identifies Woori Investment & Securities as current; its unknown role/start and Shinhan DS's unknown end are not invented. Academic and activity dates use compact tables. Company logos retain their colors and proportions in 156 x 40px slots, with images bounded to 144 x 32px. Woori is enlarged in both career rows and project groups to a 176 x 48px slot with a 176 x 40px image. White and transparent image margins are cropped at logo upload and, where CORS permits, on public display. External logo sources are recorded in docs/LOGO-SOURCES.md; they are not locally downloaded or visually verified.
+Career rows align period, original logo and company/role. Current employment is marked in blue. The latest user statement identifies Woori Investment & Securities as current; its unknown role/start and Shinhan DS's unknown end are not invented. Academic and activity dates use compact tables. Company logos retain their colors and proportions in 156 x 40px slots, with images bounded to 144 x 32px. Woori is enlarged in both career rows and project groups to a 208 x 56px slot with a 208 x 48px image; career logo columns reserve 208px. White and transparent image margins are cropped at logo upload and, where CORS permits, on public display. External logo sources are recorded in docs/LOGO-SOURCES.md; they are not locally downloaded or visually verified.
 
 ## Browsing hierarchy
+
+Landing choices are fully clickable bordered cards with persistent blue action labels and arrows. Hover and keyboard focus add a stronger border, shadow and slight lift. Header navigation uses outlined pill links and a filled current-page state. The header can grow when navigation wraps on narrow screens.
 
 Profile and contact -> project group -> compact choices -> details. Five editable group configurations cover Woori, Shinhan, HDC LABS, personal work and research. Woori has four owner-described projects: data mart / AI Analyst, ontology, organizational / work knowledge map Agent, and research Agent. Dates and performance metrics were not supplied and are omitted. The original 33 details remain: research 12, HDC 8, Shinhan 8 including five M365 department children, personal 5.
 
 Group choices use two columns on desktop and one on mobile, mixing text and a small actual project capture. A group representative image may be set explicitly or derived from the first project image. Inner choices use three columns on desktop and two below 900px; below 360px they use one. Full titles remain readable, descriptions are clamped to two lines. Project covers may be changed separately from the body.
 
-Parent-child relationships and all static links work without JavaScript. Local search retains a matching child's parent context. Only the project thumbnail has a slight hover scale; reduced motion removes that transition.
+Parent-child relationships and all static links work without JavaScript. Local search retains a matching child's parent context. Project thumbnails have a slight hover scale, and landing cards have a slight lift. Reduced motion removes the animation and landing transforms.
 
 ## Editing and persistence
 

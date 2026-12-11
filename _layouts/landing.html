@@ -13,7 +13,7 @@ layout: default
   <p>{{ profile_role | escape }}</p>
 </section>
 <div class="destination-list" aria-label="둘러볼 공간 선택">
-  <a class="destination" href="{{ '/portfolio/' | relative_url }}"><div><h2>포트폴리오</h2><p>소개와 경력, 직접 만든 프로젝트와 연구.</p></div><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
-  <a class="destination" href="{{ '/blog/' | relative_url }}"><div><h2>블로그</h2><p>코딩하고 공부하며 남긴 기록.</p></div><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+  <a class="destination" href="{{ '/portfolio/' | relative_url }}"><div><h2>포트폴리오</h2><p>소개와 경력, 직접 만든 프로젝트와 연구.</p></div><span class="destination-action">포트폴리오 보기 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></a>
+  <a class="destination" href="{{ '/blog/' | relative_url }}"><div><h2>블로그</h2><p>코딩하고 공부하며 남긴 기록.</p></div><span class="destination-action">블로그 글 보기 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></a>
 </div>
 <div class="landing-contact"><a href="{{ profile_github | escape }}">GitHub</a><a href="mailto:{{ profile_email | escape }}">Email</a><a href="{{ profile_cv | relative_url }}" download>포트폴리오 PDF</a></div>
