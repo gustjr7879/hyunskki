@@ -12,7 +12,7 @@ tags_text: "Dagster, Cube, Semantic Layer, MCP, LLM, AI Analyst"
 cover_image: "/assets/uploads/1796975860355-3c8693e1-bd23-4f5e-bbe7-592334da8365.png"
 featured: false
 category: "우리투자증권"
-last_modified_at: "2026-12-11T07:57:48.451Z"
+last_modified_at: "2026-12-11T07:58:27.258Z"
 ---
 
 ![스크린샷 2026-12-11 165715.png](/hyunskki/assets/uploads/1796975860355-3c8693e1-bd23-4f5e-bbe7-592334da8365.png)
