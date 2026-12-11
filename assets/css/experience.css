@@ -7,7 +7,7 @@
 body { font-size: 16px; letter-spacing: -.015em; }
 .site-width { max-width: 1120px; width: min(100% - 96px, 1120px); }
 .site-header { height: 84px; }
-.wordmark { font: 750 25px/1.2 var(--sans); letter-spacing: -1px; }
+.wordmark { flex-shrink: 0; font: 750 34px/1.2 var(--sans); letter-spacing: -1px; }
 .wordmark-dot { color: var(--accent); }
 .site-header nav { gap: 32px; font-size: 14px; font-weight: 550; }
 .site-header nav a[aria-current=page]::after { height: 2px; }
@@ -70,6 +70,8 @@ body { font-size: 16px; letter-spacing: -.015em; }
 .experience-logo { display: flex; align-items: center; width: 156px; height: 40px; }
 /* Equal slots and bounded marks; JS trims source-image whitespace before fitting. */
 .experience-logo img, .group-logo img, .page-editor-logo img { display: block; flex: none; width: 144px; height: 32px; max-width: 100%; max-height: 32px; object-fit: contain; object-position: left center; }
+.experience-logo.company-logo--woori, .group-logo.company-logo--woori { width: 176px; height: 48px; }
+.company-logo--woori img { width: 176px; height: 40px; max-height: 40px; }
 .experience-company { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
 .experience-company h3 { font-size: 17px; font-weight: 650; }
 .current-badge { color: #164ec9; background: #edf3ff; border: 1px solid #dae6ff; border-radius: 5px; padding: 2px 7px; font-size: 10px; white-space: nowrap; }
@@ -184,7 +186,7 @@ select:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
   .site-width { width: calc(100% - 40px); }
   .site-header { height: auto; padding-top: 22px; padding-bottom: 15px; }
   .site-header nav { gap: 26px; font-size: 14px; }
-  .wordmark { font-size: 24px; }
+  .wordmark { font-size: 30px; }
   .landing-intro { padding-top: 46px; padding-bottom: 35px; }
   .landing-intro h1 { font-size: 37px; }
   .landing-intro h1 span { font-size: 17px; }
