@@ -9,9 +9,14 @@ year: ""
 role: "개발"
 kind: "사내 프로젝트"
 tags_text: "Ontology, Data Normalization, Relationship Modeling"
-cover_image: ""
+cover_image: "/assets/uploads/1796975770454-57897bf7-e323-49c7-8d35-377fdbfe29d7.png"
 featured: false
+category: "우리투자증권"
+last_modified_at: "2026-12-11T07:56:24.272Z"
 ---
+
+![스크린샷 2026-12-11 165546.png](/hyunskki/assets/uploads/1796975770454-57897bf7-e323-49c7-8d35-377fdbfe29d7.png)
+
 ## 프로젝트 개요
 
 기업을 둘러싼 경제·산업·인물 관계를 함께 살펴볼 수 있도록 데이터 정규화와 관계 도출을 진행했습니다. 기업의 호재·악재가 다른 주체에 미치는 영향을 추적하고, 눈에 잘 드러나지 않는 관계를 분석에 활용할 수 있는 온톨로지 기반을 마련했습니다.
