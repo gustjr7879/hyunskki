@@ -5,13 +5,14 @@ permalink: "/portfolio/"
 excerpt: "Agentic AI와 LLM, 시계열 예측, Graph Neural Networks를 연구하고 개발합니다."
 display_name: "박현석"
 english_name: "Park Hyun Seok"
-professional_role: "AI 개발·연구 · 데이터 사이언스"
+professional_role: "Agent 개발, 연구, 데이터 사이언스, 온톨로지"
 contact_email: "20151741@kookmin.ac.kr"
 github_url: "https://github.com/gustjr7879"
 cv_url: "/assets/notion/b7c558621ed805a7bcf9.pdf"
-contact_phone: "010.9428.9468"
-experience: [{"company":"우리투자증권","role":"","period":"","description":"","current":true,"logo_url":"https://m.wooriib.com/img/img_logo02.png","website":"https://www.wooriib.com/"},{"company":"신한DS","role":"미래성장부문 AX본부 · AI운영팀","period":"2026.03 입사","description":"","current":false,"logo_url":"https://www.shinhands.co.kr/assets/images/about/ci_signature1.png","website":"https://www.shinhands.co.kr/"},{"company":"HDC LABS","role":"기술연구소 AI LAB · Data Science 팀","period":"2024.05–2026.03","description":"","current":false,"logo_url":"https://mir-s3-cdn-cf.behance.net/project_modules/1400/9ba146240180209.69392553b6a89.png","website":"https://www.hdc-labs.com/"}]
-portfolio_groups: [{"id":"woori","title":"우리투자증권","description":"데이터·온톨로지 기반과 업무·리서치 Agent 개발","url":"/portfolio/projects/woori/","logo_url":"https://m.wooriib.com/img/img_logo02.png"},{"id":"shinhan","title":"신한 금융권 AX","description":"금융 업무를 지원하는 AI Agent","url":"/portfolio/projects/shinhan/","logo_url":"https://www.shinhands.co.kr/assets/images/about/ci_signature1.png"},{"id":"hdc","title":"HDC랩스 프로젝트","description":"부동산 AI, 예지보전과 사내 Agent","url":"/portfolio/projects/hdc/","logo_url":"https://mir-s3-cdn-cf.behance.net/project_modules/1400/9ba146240180209.69392553b6a89.png"},{"id":"personal","title":"개인 프로젝트","description":"직접 기획하고 개발한 서비스와 실험","url":"/portfolio/projects/personal/","logo_url":""},{"id":"research","title":"연구·논문","description":"GNN, 시계열, LLM과 RAG 연구","url":"/portfolio/research/","logo_url":""}]
+contact_phone: "010-9428-9468"
+experience: [{"company":"우리투자증권","role":"AI전략본부 AI 인텔리전스팀","period":"2026.10 입사","description":"","current":true,"logo_url":"https://m.wooriib.com/img/img_logo02.png","website":"https://www.wooriib.com/"},{"company":"신한DS","role":"미래성장부문 AX본부 · AI운영팀","period":"2026.03 입사 2026.10 퇴사","description":"","current":false,"logo_url":"https://www.shinhands.co.kr/assets/images/about/ci_signature1.png","website":"https://www.shinhands.co.kr/"},{"company":"HDC LABS","role":"기술연구소 AI LAB · Data Science 팀","period":"2024.05–2026.03","description":"","current":false,"logo_url":"https://mir-s3-cdn-cf.behance.net/project_modules/1400/9ba146240180209.69392553b6a89.png","website":"https://www.hdc-labs.com/"}]
+portfolio_groups: [{"id":"woori","title":"우리투자증권","description":"데이터·온톨로지 기반과 업무·리서치 Agent 개발","url":"/portfolio/projects/woori/","logo_url":"https://m.wooriib.com/img/img_logo02.png","cover_image":""},{"id":"shinhan","title":"신한 금융권 AX","description":"금융 업무를 지원하는 AI Agent","url":"/portfolio/projects/shinhan/","logo_url":"https://www.shinhands.co.kr/assets/images/about/ci_signature1.png","cover_image":""},{"id":"hdc","title":"HDC랩스 프로젝트","description":"부동산 AI, 예지보전과 사내 Agent","url":"/portfolio/projects/hdc/","logo_url":"https://mir-s3-cdn-cf.behance.net/project_modules/1400/9ba146240180209.69392553b6a89.png","cover_image":""},{"id":"personal","title":"개인 프로젝트","description":"직접 기획하고 개발한 서비스와 실험","url":"/portfolio/projects/personal/","logo_url":"","cover_image":""},{"id":"research","title":"연구·논문","description":"GNN, 시계열, LLM과 RAG 연구","url":"/portfolio/research/","logo_url":"","cover_image":""}]
+last_modified_at: "2026-12-11T07:54:15.168Z"
 ---
 ## 소개
 
@@ -33,11 +34,9 @@ portfolio_groups: [{"id":"woori","title":"우리투자증권","description":"데
 
 **Cloud** : AWS Lambda, AWS Glue
 
-
 ## 수상
 
 **2019 농림축산식품부 공공 빅데이터 활용 창업 경진대회(아이디어) 최우수상**
-
 
 ## 학력과 교육
 
@@ -48,7 +47,6 @@ portfolio_groups: [{"id":"woori","title":"우리투자증권","description":"데
 | 2025.07– | HDC랩스 RnD 캠퍼스 4기 |
 | 2024.05–2024.09 | HDC랩스 RnD 캠퍼스 3기 |
 | 2024.01–2024.04 | 천재교육 빅데이터 분석 과정 7기 |
-
 
 ## 대외 활동
 
