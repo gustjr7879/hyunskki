@@ -9,9 +9,15 @@ year: ""
 role: "개발"
 kind: "사내 프로젝트"
 tags_text: "LLM, Interview Agent, Knowledge Map, Workflow, AX"
-cover_image: ""
+cover_image: "/assets/uploads/1796975960422-6b0c976e-e158-4d2b-9303-27dd38c40bcf.png"
 featured: false
+category: "우리투자증권"
+last_modified_at: "2026-12-11T07:59:44.162Z"
 ---
+
+![스크린샷 2026-12-11 165902.png](/hyunskki/assets/uploads/1796975960422-6b0c976e-e158-4d2b-9303-27dd38c40bcf.png)
+
+
 ## 프로젝트 개요
 
 증권업이 수행해야 하는 업무를 지식으로 저장하고, 조직이 실제로 업무를 수행하는 방식을 수집하는 Agent를 개발했습니다. 부서별 업무 배분과 담당자의 구체적인 수행 절차를 연결해, 전사 AX를 위한 업무지식지도를 채우는 데 활용하도록 구성했습니다.
