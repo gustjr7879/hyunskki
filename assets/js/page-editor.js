@@ -33,8 +33,8 @@
     [items[index], items[next]] = [items[next], items[index]];
   }
   class Editor {
-    constructor({ element, onChange, onUpload, baseurl = '' }) {
-      Object.assign(this, { element, onChange, onUpload, baseurl, panel: 'blocks', blocks: [], experience: [], groups: [] });
+    constructor({ element, onChange, onUpload, baseurl = '', renderMarkdown, assetURL }) {
+      Object.assign(this, { element, onChange, onUpload, baseurl, renderMarkdown: renderMarkdown || (body => root.BlogEditor.renderMarkdown(body)), assetURL: assetURL || (url => url.startsWith('/assets/') ? baseurl + url : url), panel: 'blocks', blocks: [], experience: [], groups: [] });
     }
     set({ body, experience = [], portfolio_groups = [] }) {
       this.blocks = splitBlocks(body); this.experience = JSON.parse(JSON.stringify(experience)); this.groups = JSON.parse(JSON.stringify(portfolio_groups)); this.render();
@@ -56,7 +56,7 @@
     logoField(item, key = 'logo_url', label = '로고 주소') {
       const wrapper = this.node('div', 'page-editor-logo');
       if (item[key]) {
-        const img = this.node('img'); img.src = item[key].startsWith('/assets/') ? this.baseurl + item[key] : item[key]; img.alt = item.company || item.title || label; wrapper.append(img);
+        const img = this.node('img'); img.src = this.assetURL(item[key]); img.alt = item.company || item.title || label; this.imagePreviews.push({ img, item, key }); wrapper.append(img);
         if (key === 'logo_url' && root.LogoImages) root.LogoImages.prepare(img);
       }
       wrapper.append(this.field(label, item[key], value => { item[key] = value; }));
@@ -80,8 +80,8 @@
         const title = this.node('input', 'page-edit-block-title'); title.value = block.title; title.setAttribute('aria-label', '섹션 제목'); this.blockTitles.push(title);
         title.addEventListener('input', () => { block.title = title.value; this.emit(); }); header.append(title, this.ordering(this.blocks, index, '섹션'));
         const input = this.node('textarea', 'page-edit-block-body'); input.value = block.body; input.rows = Math.min(15, Math.max(4, block.body.split('\n').length + 1)); input.setAttribute('aria-label', `${block.title} 내용`);
-        const preview = this.node('div', 'prose page-block-preview'); const core = root.BlogEditor;
-        const change = () => { block.body = input.value; preview.innerHTML = core.renderMarkdown(input.value); this.emit(); };
+        const preview = this.node('div', 'prose page-block-preview'); this.blockPreviews.push({ preview, block });
+        const change = () => { block.body = input.value; preview.innerHTML = this.renderMarkdown(input.value); this.emit(); };
         input.addEventListener('input', change);
         const formats = this.node('div', 'page-block-formats');
         for (const [label, before, after, placeholder] of [['굵게', '**', '**', '내용'], ['목록', '\n- ', '', '항목'], ['링크', '[', '](https://example.com)', '링크 이름']]) {
@@ -97,7 +97,7 @@
         input.addEventListener('keydown', event => {
           if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'b') { event.preventDefault(); formats.children[0].click(); }
         });
-        const details = this.node('details', 'page-block-preview-toggle'); details.append(this.node('summary', '', '미리보기')); preview.innerHTML = core.renderMarkdown(block.body); details.append(preview);
+        const details = this.node('details', 'page-block-preview-toggle'); details.append(this.node('summary', '', '미리보기')); preview.innerHTML = this.renderMarkdown(block.body); details.append(preview);
         section.append(header, formats, input, details); container.append(section);
       });
       container.append(this.button('＋ 소개 섹션 추가', () => { this.blocks.push({ title: '새 섹션', body: '' }); this.emit(); this.render(); this.blockTitles.at(-1)?.focus(); }));
@@ -123,6 +123,7 @@
       });
     }
     render() {
+      this.imagePreviews = []; this.blockPreviews = [];
       this.element.replaceChildren(); const tabs = this.node('nav', 'page-editor-tabs'); tabs.setAttribute('aria-label', '페이지 편집 영역');
       for (const [panel, title] of [['blocks', '소개 섹션'], ['experience', '경력·로고'], ['groups', '프로젝트 분류']]) {
         const button = this.button(title, () => { this.panel = panel; this.render(); }); button.setAttribute('aria-pressed', String(this.panel === panel)); tabs.append(button);
@@ -134,6 +135,10 @@
       this.panel = ['experience', 'groups'].includes(panel) ? panel : 'blocks'; this.render();
       if (Number.isInteger(index) && this.blockTitles?.[index]) this.blockTitles[index].focus();
       this.element.scrollIntoView?.({ block: 'start' });
+    }
+    refreshPreviews() {
+      for (const { img, item, key } of this.imagePreviews || []) img.src = this.assetURL(item[key]);
+      for (const { preview, block } of this.blockPreviews || []) preview.innerHTML = this.renderMarkdown(block.body);
     }
   }
   return { splitBlocks, joinBlocks, moveItem, Editor };

@@ -164,3 +164,25 @@ test('portfolio API allows only managed Markdown; the introduction cannot be del
   for (const invalid of ['_data/portfolio.json', 'about/index.md', 'portfolio/projects/../index.md']) await assert.rejects(client.write(invalid, ''), /허용되지/);
   assert.equal(calls.length, 3);
 });
+
+test('deployment uses the existing repository permission and only the configured default branch', async () => {
+  const { client, calls } = clientFor([[204, null]]);
+  await assert.rejects(client.requestDeployment(), /로그인/);
+  client.token = 'fake'; client.user = { login: 'owner' }; client.defaultBranch = 'other';
+  await assert.rejects(client.requestDeployment(), /기본 브랜치/); assert.equal(calls.length, 0);
+  client.defaultBranch = 'main'; await client.requestDeployment();
+  assert.equal(calls.length, 1); assert.equal(calls[0].method, 'POST'); assert.ok(calls[0].url.endsWith('/repos/owner/blog/dispatches'));
+  assert.deepEqual(JSON.parse(calls[0].body), { event_type: 'publish-site', client_payload: { branch: 'main' } });
+});
+
+test('pending changes compare the published revision with a fixed head, including deletions', async () => {
+  const published = 'a'.repeat(40), head = 'b'.repeat(40);
+  const files = [{ filename: '_posts/new.md', status: 'added', sha: 'c'.repeat(40) }, { filename: 'portfolio/index.md', status: 'modified' }, { filename: '_posts/old.md', status: 'removed' }];
+  const { client, calls } = clientFor([[200, { object: { sha: head } }], [200, { status: 'ahead', files }], [200, { object: { sha: published } }]]);
+  client.user = { login: 'owner' }; client.token = 'fake';
+  const pending = await client.deploymentChanges(published);
+  assert.deepEqual(pending.files, files.map(file => ({ path: file.filename, status: file.status, sha: file.sha })));
+  assert.ok(calls[1].url.endsWith(`/compare/${published}...${head}`));
+  assert.deepEqual(await client.deploymentChanges(published), { commit: published, files: [], truncated: false });
+  await assert.rejects(client.deploymentChanges('invalid'), /배포 버전/); assert.equal(calls.length, 3);
+});

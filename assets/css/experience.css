@@ -146,6 +146,14 @@ body { font-size: 16px; letter-spacing: -.015em; }
 .auth-connection-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 14px; font-size: 13px; }
 .auth-connection-tools a { text-decoration: underline; text-underline-offset: 3px; }
 .connection-result { max-width: 710px; padding: 14px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; white-space: pre-line; }
+.deployment-panel { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding: 20px; margin-bottom: 24px; border: 1px solid #cbd4df; border-radius: 2px; }
+.deployment-panel h2 { font-size: 16px; margin-bottom: 4px; }
+.deployment-panel p, .deployment-panel > a { font-size: 13px; }
+.deployment-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-left: auto; }
+.deployment-panel > details, .deployment-panel > .editor-message { flex-basis: 100%; }
+.deployment-panel summary { cursor: pointer; font-size: 13px; }
+.deployment-panel ul { max-height: 180px; overflow: auto; padding-left: 20px; font-size: 12px; overflow-wrap: anywhere; }
+.deployment-panel > a { text-decoration: underline; }
 .button-primary:hover { background: #1d4ed8; }
 .button-quiet { background: none; }
 .content-switch { display: flex; gap: 20px; align-items: center; margin-bottom: 25px; font-size: 14px; color: var(--muted); }

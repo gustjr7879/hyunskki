@@ -4,7 +4,7 @@
   if (!root) return;
   const C = window.BlogEditor;
   const $ = (id) => document.getElementById(id);
-  const editorVersion = '20261211-auth-diagnostics';
+  const editorVersion = '20261211-batch-deploy';
   const fields = { title: $('post-title'), excerpt: $('post-excerpt'), tags: $('post-tags'), date: $('post-date'), slug: $('post-slug'), body: $('post-body') };
   const extraFields = { group_id: $('portfolio-group'), year: $('portfolio-year'), role: $('portfolio-role'), kind: $('portfolio-kind'), cover_image: $('portfolio-cover_image'), featured: $('portfolio-featured'), ...Object.fromEntries(C.profileKeys.map((key) => [key, $(`portfolio-${key}`)])) };
   const params = new URLSearchParams(location.search);
@@ -15,10 +15,50 @@
   const storageKey = `hyunskki:drafts:${root.dataset.owner}/${root.dataset.repo}`;
   let state = { path: '', sha: '', original: '' };
   let busy = false, dirty = false, slugEdited = false, posts = [], timer;
+  let deploymentRequested = false, deploymentKnown = false, deploymentFiles = [];
   let blockMode = true, imageTarget = null, imageIsLogo = false, groupsFromRepository = false;
   let activeGroups = Object.entries(C.portfolioGroups).map(([id, group]) => ({ id, ...group, description: '', logo_url: '' }));
   let pageModel = { experience: [], portfolio_groups: activeGroups };
-  const pageEditor = new window.PageEditor.Editor({ element: $('profile-page-editor'), baseurl: root.dataset.baseurl, onUpload: requestImage, onChange: () => {
+  const uploadPreviews = new Map();
+  function uploadPath(url) {
+    try {
+      const resolved = new URL(url, root.dataset.siteurl), site = new URL(root.dataset.siteurl);
+      if (resolved.origin !== site.origin) return '';
+      const path = resolved.pathname.replace(new RegExp(`^${root.dataset.baseurl.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}/`), '/');
+      return /^\/assets\/uploads\/[^/]+\.(png|jpe?g|gif|webp)$/i.test(path) ? path : '';
+    } catch { return ''; }
+  }
+  function rememberUpload(path, blob) {
+    if (!(blob instanceof Blob) || !URL.createObjectURL) return;
+    const key = uploadPath('/' + path.replace(/^\//, ''));
+    if (!key) return;
+    if (uploadPreviews.has(key)) URL.revokeObjectURL(uploadPreviews.get(key));
+    uploadPreviews.set(key, URL.createObjectURL(blob));
+  }
+  function assetURL(url) { return uploadPreviews.get(uploadPath(url)) || (url.startsWith('/assets/') ? root.dataset.baseurl + url : url); }
+  function renderMarkdown(body, siteurl = root.dataset.siteurl) {
+    return C.renderMarkdown(body, siteurl).replace(/(<img\b[^>]*\bsrc=")([^"]+)(")/g, (match, before, url, after) => {
+      const cached = uploadPreviews.get(uploadPath(url));
+      return cached ? before + C.escape(cached) + after : match;
+    });
+  }
+  async function warmUploadPreviews() {
+    const referenced = new Set([...renderMarkdown(fields.body.value).matchAll(/<img\b[^>]*\bsrc="([^"]+)"/g)].map(match => uploadPath(match[1])));
+    for (const item of [...pageModel.experience, ...pageModel.portfolio_groups]) for (const key of ['logo_url', 'cover_image']) if (item[key]) referenced.add(uploadPath(item[key]));
+    for (const file of deploymentFiles) {
+      const key = '/' + file.path;
+      if (!referenced.has(key) || uploadPreviews.has(key) || file.status === 'removed' || !/^(?:[a-f0-9]{40}|[a-f0-9]{64})$/i.test(file.sha)) continue;
+      try {
+        const data = await client.request(`${client.prefix}/git/blobs/${file.sha}`);
+        if (data.encoding !== 'base64' || !data.content) continue;
+        const bytes = Uint8Array.from(atob(data.content.replace(/\s/g, '')), char => char.charCodeAt(0));
+        const extension = file.path.split('.').pop().toLowerCase();
+        rememberUpload(file.path, new Blob([bytes], { type: `image/${extension === 'jpg' ? 'jpeg' : extension}` }));
+      } catch { /* A missing preview must not block editing or deployment. */ }
+    }
+    preview(); pageEditor.refreshPreviews();
+  }
+  const pageEditor = new window.PageEditor.Editor({ element: $('profile-page-editor'), baseurl: root.dataset.baseurl, renderMarkdown, assetURL, onUpload: requestImage, onChange: () => {
     try { const data = pageEditor.get(); pageModel = { experience: data.experience, portfolio_groups: data.portfolio_groups }; fields.body.value = data.body; activeGroups = data.portfolio_groups; changed(); }
     catch (error) { dirty = true; message(error.message, 'error'); }
   } });
@@ -39,6 +79,7 @@
     $('login-required').hidden = authenticated;
     $('logout').hidden = !authenticated;
     $('reload-posts').hidden = !authenticated;
+    updateDeployButton();
   }
   function updateContext() {
     updateAccess();
@@ -54,7 +95,7 @@
     $('new-post').textContent = isPortfolio() ? '새 포트폴리오 항목' : '새 글 쓰기';
     $('delete-post').textContent = isPortfolio() ? '항목 삭제' : '글 삭제';
     $('editor-search').placeholder = isPortfolio() ? '소개·프로젝트 찾기' : '글 찾기';
-    $('publish-post').textContent = state.sha ? '수정 내용 저장' : (isPortfolio() ? '항목 추가' : '발행하기');
+    $('publish-post').textContent = '배포 대기에 저장';
     $('delete-post').hidden = !state.sha || !client.user || profile;
   }
   function drafts() { try { return JSON.parse(localStorage.getItem(storageKey) || '{}') || {}; } catch { return {}; } }
@@ -77,10 +118,56 @@
     busy = value;
     root.querySelectorAll('button,input,textarea,select').forEach((input) => { input.disabled = value; });
     fields.date.readOnly = !!state.path; fields.slug.readOnly = !!state.path;
+    updateDeployButton();
   }
+  function updateDeployButton() {
+    $('deploy-site').disabled = busy || !client.user || deploymentRequested || (deploymentKnown && deploymentFiles.length === 0);
+    $('deploy-site').textContent = deploymentRequested ? '배포 요청됨' : '배포하기';
+  }
+  async function refreshDeployment({ recheck = false } = {}) {
+    if (!client.user) return;
+    if (recheck) deploymentRequested = false;
+    $('deployment-status').textContent = '배포 대기 변경 사항을 확인하는 중…';
+    const controller = new AbortController(), timeout = setTimeout(() => controller.abort(), 8000);
+    try {
+      const response = await fetch(`${root.dataset.baseurl}/assets/deployment.json`, { credentials: 'omit', cache: 'no-store', signal: controller.signal });
+      const published = response.ok ? await response.json() : null;
+      if (!published || !/^(?:[a-f0-9]{40}|[a-f0-9]{64})$/i.test(published.commit)) throw new Error('공개 사이트의 배포 버전 정보가 없습니다.');
+      const pending = await client.deploymentChanges(published.commit);
+      deploymentFiles = pending.files; deploymentKnown = true;
+      $('deployment-files').replaceChildren();
+      const labels = { added: '추가', modified: '수정', removed: '삭제', renamed: '이름 변경' };
+      for (const file of pending.files) {
+        const row = document.createElement('li'); row.textContent = `${labels[file.status] || '변경'} · ${file.path}`; $('deployment-files').append(row);
+      }
+      $('deployment-files-panel').hidden = pending.files.length === 0;
+      if (!pending.files.length) { deploymentRequested = false; message('', 'info', 'deployment-message'); }
+      $('deployment-status').textContent = pending.files.length ? `배포 대기 ${pending.files.length}${pending.truncated ? '개 이상' : '개'} · 공개 사이트에는 아직 반영되지 않았습니다.` : '저장된 변경 사항이 모두 공개 사이트에 반영되어 있습니다.';
+      await warmUploadPreviews();
+    } catch (error) {
+      deploymentKnown = false; deploymentFiles = [];
+      $('deployment-files-panel').hidden = true;
+      $('deployment-status').textContent = '배포 대기 목록을 확인하지 못했습니다. 저장된 변경 사항은 보관되며 배포하기로 전체 반영할 수 있습니다.';
+    } finally { clearTimeout(timeout); }
+    updateDeployButton();
+  }
+  $('refresh-deployment').addEventListener('click', async () => {
+    if (busy || !client.user) return;
+    setBusy(true); try { await refreshDeployment({ recheck: true }); } finally { setBusy(false); }
+  });
+  $('deploy-site').addEventListener('click', async () => {
+    if (busy || !client.user || deploymentRequested || (deploymentKnown && !deploymentFiles.length)) return;
+    if (dirty) { message('현재 편집 내용을 먼저 배포 대기에 저장해 주세요. 저장된 내용만 배포할 수 있습니다.', 'error', 'deployment-message'); return; }
+    setBusy(true); message('저장된 변경 사항의 배포를 요청하는 중…', 'info', 'deployment-message');
+    try {
+      await client.requestDeployment(); deploymentRequested = true;
+      message('배포를 요청했습니다. 완료 여부는 GitHub의 배포 진행 화면에서 확인해 주세요. 아직 공개 반영이 완료된 것은 아닙니다.', 'info', 'deployment-message');
+    } catch (error) { message(`배포 요청에 실패했습니다. 저장한 변경 사항은 유지됩니다. ${error.message}`, 'error', 'deployment-message'); }
+    finally { setBusy(false); }
+  });
   function preview() {
     // The shared renderer escapes raw HTML and allows only safe URL protocols.
-    $('markdown-preview').innerHTML = C.renderMarkdown(fields.body.value, root.dataset.siteurl);
+    $('markdown-preview').innerHTML = renderMarkdown(fields.body.value);
     $('file-path').textContent = currentPath();
   }
   function changed() {
@@ -155,6 +242,7 @@
       loadFields({ ...parsed, date: parsed.date.slice(0, 10) || path.slice(7, 17), slug: path.replace(/^_posts\/\d{4}-\d{2}-\d{2}-/, '').replace(/\.(md|markdown)$/i, '') }, { path, sha: file.sha, original });
       if (path === 'portfolio/index.md') pageEditor.focusPanel(params.get('panel'), params.has('block') ? Number(params.get('block')) - 2 : undefined);
       message('글을 불러왔습니다. 수정한 뒤 저장해 주세요.'); fields.title.focus();
+      await warmUploadPreviews();
     } catch (error) { message(error.message, 'error'); }
     finally { setBusy(false); }
   }
@@ -205,6 +293,7 @@
       await refreshPosts();
       const edit = new URLSearchParams(location.search).get('edit');
       if (edit && !state.path && !dirty) await openPost(edit);
+      await refreshDeployment();
     } catch (error) {
       client.logout(); updateAccess();
       $('account-state').textContent = '관리자 로그인 필요';
@@ -219,6 +308,9 @@
   $('logout').addEventListener('click', () => {
     saveDraft();
     client.logout(); posts = []; renderPosts();
+    deploymentRequested = false; deploymentKnown = false; deploymentFiles = []; updateDeployButton();
+    for (const url of uploadPreviews.values()) URL.revokeObjectURL(url);
+    uploadPreviews.clear();
     updateAccess();
     $('account-state').textContent = '관리자 로그인 필요';
     $('delete-post').hidden = true;
@@ -318,9 +410,12 @@
     try {
       const upload = logo ? await window.LogoImages.normalizeFile(file) : file;
       await client.write(path, C.bytesToBase64(new Uint8Array(await upload.arrayBuffer())));
+      rememberUpload(path, upload);
       if (target) target('/' + path);
       else insert(`\n![`, `](${root.dataset.baseurl}/${path})\n`, file.name.replace(/[\[\]\n]/g, ''));
-      message('이미지를 업로드했습니다. 페이지도 저장해 주세요.');
+      deploymentRequested = false;
+      message('이미지를 배포 대기에 업로드했습니다. 페이지도 저장한 뒤 배포하기를 눌러 주세요.');
+      await refreshDeployment();
     } catch (error) { message(error.message, 'error'); }
     finally { setBusy(false); }
   });
@@ -335,7 +430,9 @@
     setBusy(true);
     try {
       await client.write(path, C.bytesToBase64(new Uint8Array(await file.arrayBuffer())));
-      extraFields.cv_url.value = '/' + path; changed(); message('PDF를 업로드했습니다. 페이지도 저장해 주세요.');
+      extraFields.cv_url.value = '/' + path; changed(); deploymentRequested = false;
+      message('PDF를 배포 대기에 업로드했습니다. 페이지도 저장한 뒤 배포하기를 눌러 주세요.');
+      await refreshDeployment();
     } catch (error) { message(error.message, 'error'); } finally { setBusy(false); }
   });
   $('publish-post').addEventListener('click', async () => {
@@ -353,26 +450,28 @@
       const oldID = draftID(); const result = await client.write(path, C.toBase64(text), state.sha);
       state = { path, sha: result.content.sha, original: text }; dirty = false; clearTimeout(timer); removeDraft(oldID);
       if (isPortfolio()) knownTitles[path] = fields.title.value;
-      fields.date.readOnly = true; fields.slug.readOnly = true; $('publish-post').textContent = '수정 내용 저장';
+      fields.date.readOnly = true; fields.slug.readOnly = true; deploymentRequested = false;
       updateContext();
-      $('draft-status').textContent = 'GitHub에 저장됨';
-      message('저장했습니다. 사이트 반영까지 잠시 걸릴 수 있습니다. ');
-      const link = document.createElement('a'); link.href = `https://github.com/${encodeURIComponent(root.dataset.owner)}/${encodeURIComponent(root.dataset.repo)}/actions`; link.textContent = '배포 상태 확인'; link.target = '_blank'; link.rel = 'noopener noreferrer'; $('editor-message').append(link);
+      $('draft-status').textContent = '배포 대기에 저장됨';
+      message('배포 대기에 저장했습니다. 여러 항목을 수정한 뒤 상단의 배포하기로 한 번에 공개할 수 있습니다.');
       await refreshPosts();
+      await refreshDeployment();
     } catch (error) { message(error.message, 'error'); }
     finally { setBusy(false); }
   });
   $('delete-post').addEventListener('click', async () => {
     if (busy) return;
     if (!client.user || !state.path || !state.sha || state.path === 'portfolio/index.md') { message('로그인한 뒤 삭제할 기존 상세 항목을 먼저 열어 주세요.', 'error'); return; }
-    if (!window.confirm(`“${fields.title.value || state.path}” 항목을 삭제할까요?\n\n파일과 현재 편집 내용이 제거됩니다. 필요한 내용은 취소 후 .md로 내려받아 주세요.\n이미지는 그대로 남으며, GitHub 커밋 기록에서 이전 내용을 복구할 수 있습니다.`)) return;
+    if (!window.confirm(`“${fields.title.value || state.path}” 항목의 삭제를 저장할까요?\n\n필요한 내용은 취소 후 .md로 내려받아 주세요. 공개 사이트에는 배포하기를 누른 뒤 반영됩니다.\n이미지는 그대로 남으며, GitHub 커밋 기록에서 이전 내용을 복구할 수 있습니다.`)) return;
     saveDraft(); setBusy(true); message('글을 삭제하는 중…');
     try {
       const oldID = draftID(); await client.remove(state.path, state.sha);
       dirty = false; clearTimeout(timer); removeDraft(oldID); loadFields({});
       history.replaceState(null, '', `${location.pathname}?mode=${contentType}`);
-      message('삭제했습니다. 사이트에서 사라지기까지 배포 시간이 조금 걸릴 수 있습니다.');
+      deploymentRequested = false;
+      message('삭제를 배포 대기에 저장했습니다. 상단의 배포하기를 눌러야 공개 사이트에서도 제거됩니다.');
       await refreshPosts();
+      await refreshDeployment();
     } catch (error) { message(`삭제하지 못했습니다. ${error.message}`, 'error'); }
     finally { setBusy(false); }
   });

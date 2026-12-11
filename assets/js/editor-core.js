@@ -254,6 +254,7 @@
         stage = 'repository'; onProgress(stage);
         const repo = await this.request(this.prefix);
         if (!repo.permissions?.push) throw new Error('이 계정에 저장소 쓰기 권한이 없습니다. 토큰 권한을 확인해 주세요.');
+        this.defaultBranch = repo.default_branch || this.branch;
         this.user = user; return user;
       } catch (error) { error.stage = stage; this.logout(); throw error; }
     }
@@ -283,6 +284,22 @@
       if (result.truncated) throw new Error('저장소 파일 목록이 너무 큽니다. GitHub에서 포트폴리오 경로를 확인해 주세요.');
       if (!Array.isArray(result.tree)) throw new Error('포트폴리오 목록을 읽지 못했습니다.');
       return result.tree.filter((file) => file.type === 'blob' && isPortfolioPath(file.path));
+    }
+    async deploymentChanges(publishedCommit) {
+      if (!this.user) throw new Error('먼저 관리자 계정으로 로그인해 주세요.');
+      if (!/^(?:[a-f0-9]{40}|[a-f0-9]{64})$/i.test(publishedCommit)) throw new Error('공개된 사이트의 배포 버전을 확인할 수 없습니다.');
+      const head = await this.request(`${this.prefix}/git/ref/heads/${this.branch.split('/').map(encodeURIComponent).join('/')}`);
+      const commit = head.object.sha;
+      if (commit === publishedCommit) return { commit, files: [], truncated: false };
+      const comparison = await this.request(`${this.prefix}/compare/${publishedCommit}...${commit}`);
+      if (comparison.status === 'diverged' || comparison.status === 'behind' || !Array.isArray(comparison.files)) throw new Error('공개 버전과 저장소의 변경 목록을 비교할 수 없습니다.');
+      return { commit, files: comparison.files.map(file => ({ path: file.filename, status: file.status, sha: file.sha })), truncated: comparison.files.length >= 300 };
+    }
+    async requestDeployment() {
+      if (!this.user) throw new Error('먼저 관리자 계정으로 로그인해 주세요.');
+      if (this.defaultBranch && this.branch !== this.defaultBranch) throw new Error('배포 대상은 저장소의 기본 브랜치여야 합니다. 관리자 설정을 확인해 주세요.');
+      // repository_dispatch uses the existing Contents: write permission.
+      return this.request(`${this.prefix}/dispatches`, { method: 'POST', body: JSON.stringify({ event_type: 'publish-site', client_payload: { branch: this.branch } }) });
     }
   }
   return { escape, safeURL, renderMarkdown, parseDocument, serializeDocument, parsePortfolioDocument, serializePortfolioDocument, isPortfolioPath, profileKeys, portfolioGroups, imageURL, normalizeExperience, normalizeGroups, slugify, toBase64, fromBase64, bytesToBase64, GitHubClient };
