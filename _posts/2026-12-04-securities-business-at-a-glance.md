@@ -2,6 +2,8 @@
 layout: post
 title: "증권사 업무 한눈에 보기: IPO로 연결해 보는 부서와 역할"
 excerpt: "IB, 기관영업, S&T, WM, PI는 어떻게 연결될까. 예시 조직도와 IPO·ELS 흐름으로 증권사의 일을 정리했다."
+seo_title: "증권사 부서별 업무와 역할 | IPO·ELS로 보는 IB·S&T·WM"
+description: "증권사 조직도와 IPO·ELS 업무 연결도를 보며 IB, 기관영업, S&T, WM, PI가 각각 무슨 일을 하고 부서 간에 어떻게 협업하는지 살펴봅니다."
 date: 2026-12-04
 tags: [Finance, Securities, IPO]
 permalink: /securities-business-at-a-glance/

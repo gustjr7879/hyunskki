@@ -2,6 +2,8 @@
 layout: post
 title:  "데이터 분석 - 1"
 excerpt: "Data analysis"
+seo_title: "데이터 분석 프로젝트 절차: 기획·모델링·활용"
+description: "분석 문제를 정의하는 기획 단계부터 데이터 수집·전처리, 모델링과 평가, 결과 활용까지 데이터 분석 프로젝트의 흐름을 정리했습니다."
 
 
 tags:

@@ -2,6 +2,8 @@
 layout: post
 title:  "Github blog 업로드 오류"
 excerpt: "Github blog 업로드 오류"
+seo_title: "GitHub Pages Jekyll 빌드 오류: undefined method excerpt_separator"
+description: "github-pages v229에서 excerpt_separator 오류로 블로그 빌드가 실패한 사례와 당시 Jekyll 빌드 액션 버전을 지정해 해결한 방법을 기록했습니다."
 
 tags:
   - [Blog, jekyll, Github, Error]

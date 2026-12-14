@@ -15,3 +15,25 @@
 }
 </script>
 {% endif %}
+
+{% if seo_profile and page.layout == 'post' %}
+{% assign blog_author_url = '/portfolio/' | absolute_url %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "url": {{ seo_url | jsonify | replace: '<', '\u003c' }},
+  "mainEntityOfPage": {{ seo_url | jsonify | replace: '<', '\u003c' }},
+  "headline": {{ page.title | jsonify | replace: '<', '\u003c' }},
+  "description": {{ seo_description | jsonify | replace: '<', '\u003c' }},
+  "datePublished": {{ page.date | date: '%Y-%m-%d' | jsonify }},
+  {% if page.last_modified_at %}"dateModified": {{ page.last_modified_at | date: '%Y-%m-%d' | jsonify }},{% endif %}
+  "author": {
+    "@type": "Person",
+    "@id": {{ blog_author_url | append: '#person' | jsonify | replace: '<', '\u003c' }},
+    "name": {{ seo_profile.display_name | jsonify | replace: '<', '\u003c' }},
+    "url": {{ blog_author_url | jsonify | replace: '<', '\u003c' }}
+  }
+}
+</script>
+{% endif %}
