@@ -9,6 +9,7 @@ layout: default
 <nav class="portfolio-group-tabs" aria-label="프로젝트 분류">
   {% for group in portfolio_groups %}<a href="{{ group.url | relative_url }}"{% if group.id == page.group_id %} aria-current="page"{% endif %}>{{ group.title | escape }}</a>{% endfor %}
 </nav>
+{% if content and content != '' %}<section class="prose">{{ content }}</section>{% endif %}
 {% assign entries = site.pages | where_exp: 'entry', 'entry.layout == "portfolio-entry"' | where_exp: 'entry', 'entry.group_id == page.group_id' | sort: 'year' | reverse %}
 <section class="project-browser" data-project-browser aria-label="{{ page.title | escape }} 목록">
   <div class="project-browser-toolbar"><p data-project-result role="status" aria-live="polite">{{ entries.size }}개 항목</p><label class="project-search" data-project-search-field hidden><span class="visually-hidden">프로젝트 검색</span><input type="search" data-project-search placeholder="제목·기술로 검색" autocomplete="off"></label></div>

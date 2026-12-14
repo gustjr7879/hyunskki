@@ -1,0 +1,17 @@
+{% assign seo_profile = site.pages | where: 'url', '/portfolio/' | first %}
+{% if seo_profile and page.layout == 'portfolio' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": {{ seo_url | jsonify | replace: '<', '\u003c' }},
+  "mainEntity": {
+    "@type": "Person",
+    "@id": {{ seo_url | append: '#person' | jsonify | replace: '<', '\u003c' }},
+    "name": {{ seo_profile.display_name | jsonify | replace: '<', '\u003c' }},
+    "alternateName": {{ seo_profile.english_name | jsonify | replace: '<', '\u003c' }},
+    "url": {{ seo_url | jsonify | replace: '<', '\u003c' }}
+  }
+}
+</script>
+{% endif %}

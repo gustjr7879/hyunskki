@@ -3,18 +3,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#ffffff">
-  <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
-  <meta name="description" content="{% if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | escape }}{% else %}{{ site.description | escape }}{% endif %}">
+  {% assign seo_title = page.seo_title | default: page.title | default: site.title %}
+  {% assign seo_description = page.description | default: page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 %}
+  {% assign seo_url = page.redirect_to | default: page.url | absolute_url %}
+  {% assign seo_image = page.cover_image | default: page.image | default: site.picture %}
+  <title>{{ seo_title | escape }}{% if seo_title != site.title %} · {{ site.title | escape }}{% endif %}</title>
+  <meta name="description" content="{{ seo_description | escape }}">
   {% if page.noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
   {% if page.redirect_to %}<meta http-equiv="refresh" content="0; url={{ page.redirect_to | relative_url }}">{% endif %}
-  <link rel="canonical" href="{{ page.redirect_to | default: page.url | absolute_url }}">
-  <meta property="og:locale" content="{{ site.locale }}">
+  <link rel="canonical" href="{{ seo_url | escape }}">
+  <meta property="og:locale" content="{{ site.locale | escape }}">
+  <meta property="og:site_name" content="{{ site.title | escape }}">
   <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
-  <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
-  <meta property="og:description" content="{{ page.excerpt | default: site.description | strip_html | escape }}">
-  <meta property="og:url" content="{{ page.url | absolute_url }}">
-  <meta property="og:image" content="{{ site.picture | absolute_url }}">
+  <meta property="og:title" content="{{ seo_title | escape }}">
+  <meta property="og:description" content="{{ seo_description | escape }}">
+  <meta property="og:url" content="{{ seo_url | escape }}">
+  <meta property="og:image" content="{% if seo_image contains 'https://' %}{{ seo_image | escape }}{% else %}{{ seo_image | absolute_url | escape }}{% endif %}">
   <meta name="twitter:card" content="summary">
+  {% include structured-data.html %}
   <link rel="icon" href="{{ '/assets/img/favicon/favicon.png' | relative_url }}" type="image/png">
   <link rel="alternate" type="application/rss+xml" title="{{ site.title | escape }}" href="{{ '/feed.xml' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/notebook.css' | relative_url }}">
